@@ -1,0 +1,704 @@
+﻿kind,category,name,based_on,added_in_coros,updated_in_coros,previous_name,replaces,required_plugin,source_url,plugin_url
+capture_v1,Bass amps,Aggi 700,Aguilar® AG700®,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass amps,Aggi 751,Aguilar® DB751®,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass amps,Aggi Hammer 500,Aguilar® ToneHammer 500®,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass amps,Amped SV Classic,Ampeg® SVT Classic®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass amps,Amped V5B,Ampeg® V-4B®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass amps,CA BassWalk,Mesa® Boogie® Walkabout®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass amps,CA BigBrick750,Mesa® Boogie® Big Block 750®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass amps,CA M6Rifle,Mesa® Boogie® M6 Carbine®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass amps,CA MixBass,Mesa® Boogie® M6 Carbine® & Big Block 750® Mixed,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass amps,Douglas AO900,Darkglass® Alpha·Omega 900®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass amps,Douglas MT900V2,Darkglass® Microtubes 900® V2,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass amps,Pearce Billy,Pearce® BC1® Bass Preamp,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass amps,Range AD200,Orange® AD200 Bass MK3®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass amps,Warwitch ProF5,Warwick® Pro Fet 5.1®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass overdrive,Anima Fuzz,Human Gear® Animato®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass overdrive,Chief Bass Overdrive,Boss® ODB-3®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass overdrive,Douglas AOU,Darkglass® Alpha·Omega Ultra®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass overdrive,Douglas B7K,Darkglass® B7K®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass overdrive,Douglas VMT,Darkglass® Vintage Microtubes®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass overdrive,Douglas VMT+B7K,Darkglass® Vintage Microtubes® & B7K® Mixed,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass overdrive,Douglas VU,Darkglass® Vintage Ultra®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass overdrive,MX BassFuzzDLX,MXR® Bass Fuzz Deluxe®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass overdrive,Tech41 BDDI,Tech21® Bass Driver DI®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass overdrive,Tech41 GED,Tech 21® SansAmp® Geddy Lee YYZ Preamp®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Bass overdrive,Tech41 VTBassDLX,Tech21® VT Bass Deluxe®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,ABA MPre1,ADA® MP1® Preamp,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Bogna Fish,Bogner® Fish®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Bogna Fish+290,Bogner® Fish® + Mesa® Boogie® Stereo Simul-Class® 2:Ninety®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Bogna Uber,Bogner® Überschall®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Bogna X100B Ch1,Bogner® Ecstasy 100B® Ch1,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Bogna X100B Ch2,Bogner® Ecstasy 100B® Ch2,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Bogna X100B Ch3,Bogner® Ecstasy 100B® Ch3,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Bogna X100B PA NEW,Bogner® Ecstasy 100B® Power Amp EL34 New,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Bogna X100B PA NEW+VAR,Bogner® Ecstasy® 100B Power Amp EL34 New+Var,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Bogna X100B PA OLD,Bogner® Ecstasy 100B® Power Amp EL34 Old,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Bogna X100B PA OLD+VAR,Bogner® Ecstasy® 100B Power Amp EL34 Old+Var,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Bogna X100B Pre Ch1,Bogner® Ecstasy 100B® Preamp Ch1,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Bogna X100B Pre Ch2 Hi,Bogner® Ecstasy 100B® Preamp Ch2 High Gain,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Bogna X100B Pre Ch2 Lo,Bogner® Ecstasy 100B® Preamp Ch2 Low Gain,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Bogna X100B Pre Ch3 Lead,Bogner® Ecstasy 100B® Preamp Ch3 Lead,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Bogna X100B Pre Ch3 Plexi,Bogner® Ecstasy 100B® Preamp Ch3 Plexi,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Brit 2210,Marshall® JCM800® 2210,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Brit 2210 PA EL34,Marshall® 2210 Power Amp EL34,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Brit 2555 Clean,Marshall® Silver Jubilee® 2555 Clean,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Brit 2555 Lead,Marshall® Silver Jubilee® 2555 Lead,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Brit 2555 Rhy,Marshall® Silver Jubilee® 2555 Rhythm,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Brit PA-EL34,Marshall® Silver Jubilee 2555®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,CA 3Axe,Mesa® Boogie® Triaxis®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,CA 3Axe+290,Mesa® Boogie® Triaxis® + Mesa® Boogie® Stereo Simul-Class® 2:Ninety®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,CA John's,Mesa Boogie® JP2C® Channels 1-3,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,CA John's Ch1,Mesa Boogie® JP2C® Ch1,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,CA John's Ch2,Mesa Boogie® JP2C® Ch2,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,CA John's Ch3,Mesa Boogie® JP2C® Ch3,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,CA MkCC+,Mesa® Boogie® Mark IIC+®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,CA MkIIIRed,Mesa® Boogie® Mark III Red Stripe®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,CA PA-Sim290,Mesa® Boogie® Stereo Simul-Class® 2:Ninety®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,CA Quad+290,Mesa® Boogie® Quad Preamp® + Mesa® Boogie® Stereo Simul-Class® 2:Ninety®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,CA Studio+290,Mesa® Boogie® Studio Preamp® + Mesa® Boogie® Stereo Simul-Class® 2:Ninety®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Comet 60,Komet® 60,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Corn Vixen,Cornford® Hellcat®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Crank Rev1,Krank® Rev1,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Cravin X100,Carvin® X100B® Series IV,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Custom 3SE,Custom Audio Amplifier® 3+SE®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Custom 3SE+290,Custom Audio Amplifier® 3+SE® + Mesa® Boogie® Stereo Simul-Class® 2:Ninety®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,D-Cell H4 Ch1,Diezel® VH4® Ch1,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,D-Cell H4 Ch2,Diezel® VH4® Ch2,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,D-Cell H4 Ch3,Diezel® VH4® Ch3,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,D-Cell H4 Ch4,Diezel® VH4® Ch4,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,D-Cell Herb,Diezel® Herbert®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,D-Cell PA-6550,Diezel® Herbert® 6550® Power Amp,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,ENG Energy,ENGL® Powerball® Mark I,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,ENG Marty's,ENGL® Inferno® Marty Friedman Signature,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,ENG PA-930,ENGL® Tube Poweramp® 930/60,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,ENG Rainbow,ENGL® Ritchie Blackmore Signature 100®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Fryed Sig10,Fryette® SigX®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,MetalX M1K Clean,Metaltronix® M1000® Clean,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,MetalX M1K Stage1,Metaltronix® M1000® HiGain Stage 1,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,MetalX M1K Stage2,Metaltronix® M1000® HiGain Stage 2,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,NoMatch Chief,Matchless® Chieftain®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,OMG PA-KT66,Omega Ampworks® KT66® Poweramp,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,PV 505Sig,Peavey® 5150® Signature,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Paul's MT16,Paul Reed Smith® MT15,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Range Rock,Orange® Rocker® 30,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Range Rverb,Orange® Rockerverb® 100 MK3,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Range Stormverb,Orange® Thunderverb® 50,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,SCity B120,Sound City® B120®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,TeaBird,Antti® T-Bird®,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Tech41 PSA,Tech21® SansAmp® PSA®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,VHD PA-2502,VHT® Two/Fifty/Two®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Victor Marshal,Victory® Sheriff® 22,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Victor Mega Squid,Victory® Super Kraken®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Watt Custom 1959,Hermansson Hiwatt® Custom PA100® 1959 Channel,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Watt Custom Clean,Hermansson Hiwatt® Custom PA100® Clean Channel,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Watt Custom Jose,Hermansson Hiwatt® Custom PA100® Jose Channel,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Watt Custom LoMid1,Hermansson Hiwatt® Custom PA100® Power Amp EL34 with LoMid1 engaged,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Watt Custom LoMid2,Hermansson Hiwatt® Custom PA100® Power Amp EL34 with LoMid2 engaged,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Watt Custom LoMid3,Hermansson Hiwatt® Custom PA100® Power Amp EL34 with LoMid3 engaged,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Watt Custom Pre 1959,Hermansson Hiwatt® Custom PA100® Preamp 1959,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Watt Custom Pre Clean,Hermansson Hiwatt® Custom PA100® Preamp Clean,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Watt Custom Pre Jose,Hermansson Hiwatt® Custom PA100® Preamp Jose,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Watt Custom Pre VH,Hermansson Hiwatt® Custom PA100® Preamp VH,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar amps,Watt Custom VH,Hermansson Hiwatt® Custom PA100® VH Channel,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar combo amps,CA Tremo Blues,Mesa Boogie® Trem-O-Verb® Red Blues,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar combo amps,CA Tremo Clean,Mesa Boogie® Trem-O-Verb® Orange Clean,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar combo amps,CA Tremo Modern,Mesa Boogie® Trem-O-Verb® Red Modern,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar combo amps,CA Tremo Vintage,Mesa Boogie® Trem-O-Verb® Orange Vintage,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar combo amps,TuneRoyal MK2,Tone King® Imperial MKII®,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar combo amps,US HRDLX ChA,Fender® Hot Rod Deluxe® Channel A,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar combo amps,US HRDLX ChB,Fender® Hot Rod Deluxe® Channel B,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar combo amps,US HRDLX PA 6V6,Fender® Hot Rod Deluxe® Power Amp 6V6,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar combo amps,US Prince 65,Fender® Princeton® 65,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar overdrive,BBD SonicMax,BBE® Sonic Stomp Sonic Maximizer®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar overdrive,Bogna X Blue,Bogner® Ecstasy Blue®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar overdrive,Exotic BB,Xotic Effects® BB Preamp®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar overdrive,Exotic SL,Xotic Effects® SL Drive®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar overdrive,Gametrader Magma,Gamechanger Audio® Plasma®,2.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar overdrive,Iba Green,Ibanez® Tube Screamer 9®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar overdrive,Iba Sonic Dist 9,Ibanez® Sonic Distortion 9®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar overdrive,MX ClassicOD,MXR® Classic Distortion®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar overdrive,MadPro Golden,Mad Professor® Golden Cello®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar overdrive,MadPro SimpleOD,Mad Professor® Simple Overdrive®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar overdrive,Rodent+SV,ProCo® Rat® + Ampeg® SVT Classic®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v1,Guitar overdrive,Rodent+V5B,ProCo® Rat® + Ampeg® V-4B®,1.0.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Bass amps,Amped Super Valve Pro,Ampeg® SVT-2® Pro,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Bass amps,Bass Mark LM3,Markbass® Little Mark® III,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Bass amps,CA 400,Mesa® Boogie® Bass 400®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Bass amps,Peace BC1,Pearce® BC-1®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Bass amps,Tech41 GED12,Tech 21® SansAmp® GED-2112®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Compressor,4-Comp Custom,"Based on a handmade, heavily-modified device inspired by Keeley Electronics® 4 Knob®",3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Compressor,Bogna Bloom,Bogner® Harlow®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Compressor,OC-76 Comp,Origin Effects® Cali76®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Compressor,Symmetrical Comp,Darkglass® Super Symmetry® 115 GeV®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Fuzz pedals,Beehive Wasp Fuzz,Beetronics® Vezzpa®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Fuzz pedals,Iba Basic Fuzz,Ibanez® No. 59 Standard Fuzz®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Fuzz pedals,Love Believer,Lovepedal® Believe®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Fuzz pedals,Love Bender Mk3,Lovepedal® MKIII Tonebender®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Fuzz pedals,Love Fuzz Lord III,Lovepedal® Fuzz Master III®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Fuzz pedals,MKK Bass Lord,Malekko® B:assmaster®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Fuzz pedals,Otso Bender Mk1,Otsola® Mk1,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Fuzz pedals,Reus Bender Mk2,Reuss Musical Instruments® Germanium Bender®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Fuzz pedals,Trademark Fuzz,Hallmark® Guitars Nu-Fuzz®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Fuzz pedals,Unsound Hyper Pozzum,Unsound Circuitry® Hyper Pozzum®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Fuzz pedals,Unsound Kato,Unsound Circuitry® Kato®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar amps,Brit 2203 87,Marshall® JCM800® 1987,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar amps,DC Heavy Crusader,Dean Costello Audio® Heavy Metal Warfare®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar amps,Dovre 50,Dover Amplification® DA-50®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar amps,Drywood Purple Horror,Driftwood Amplifiers® Purple Nightmare®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar amps,Dumbbell ODS,Overdrive Special® by Dumble®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar amps,ENG Feral 120,ENGL® Savage® 120,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar amps,EV101IIIS EL34,EVH® 5150 III®S EL34,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar amps,Fryed Pit Bull 50,Fryette® Pittbull Fifty/CL®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar amps,Nailer Battle 38,Naylor® Duel 38®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar amps,RV Amp G120,Revv Amplification® Generator 120® MK3,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar amps,UK C10 64,Vox® AC10® 1964,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar amps,US DLX 58,Fender® Deluxe 5E2® 1958,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar combo amps,Gibb GA8,Gibson® GA-8®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar combo amps,Super Bolt,Two Notes® Supro® Thunderbolt 15”®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar overdrive,Chief HM2,Boss® HM-2®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar overdrive,Love Champion,Lovepedal® Champ®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar overdrive,Love DLX,Lovepedal® 5E3 Deluxe®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar overdrive,Love Drive 11,Lovepedal® OD Eleven®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar overdrive,Love TM,Lovepedal® JTM®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar overdrive,TW Tube Drive,Tube Works® Tube Driver®,3.3.0,,,,,https://neuraldsp.com/device-list,
+capture_v2,Guitar overdrive,Unsound Shivver,Unsound Circuitry® Shivver®,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Bass amps,Amped Flip-Top 6464,Ampeg® Heritage® B15N®,1.0.0,,Bass Flip-Top 6464,,,https://neuraldsp.com/device-list,
+model,Bass amps,Amped Flip-Top 6466,Ampeg® Heritage® B15N®,1.0.0,,Bass Flip-Top 6466,,,https://neuraldsp.com/device-list,
+model,Bass amps,Amped Flip-Top 6664,Ampeg® Heritage® B15N®,1.0.0,,Bass Flip-Top 6664,,,https://neuraldsp.com/device-list,
+model,Bass amps,Amped Flip-Top 6666,Ampeg® Heritage® B15N®,1.0.0,,Bass Flip-Top 6666,,,https://neuraldsp.com/device-list,
+model,Bass amps,Amped Super Valve,Ampeg® Heritage® SVT-CL®,1.0.0,,Bass Super Valve,,,https://neuraldsp.com/device-list,
+model,Bass amps,Brit Bass 50 Bright,Marshall® Super Bass® 50,1.0.0,,British Bass 50 Bright,,,https://neuraldsp.com/device-list,
+model,Bass amps,Brit Bass 50 Normal,Marshall® Super Bass® 50,1.0.0,,British Bass 50 Normal,,,https://neuraldsp.com/device-list,
+model,Bass amps,Brit Bass 50 Patch,Marshall® Super Bass® 50,1.0.0,,British Bass 50 Patch,,,https://neuraldsp.com/device-list,
+model,Bass amps,CA 400+ Ch1,Mesa® Boogie® Bass 400+®,1.0.0,,California 400+ Ch1,,,https://neuraldsp.com/device-list,
+model,Bass amps,CA 400+ Ch2,Mesa® Boogie® Bass 400+®,1.0.0,,California 400+ Ch2,,,https://neuraldsp.com/device-list,
+model,Bass amps,G800K,Gallien Krueger® 800RB®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Bass amps,Watt Bass Mod Bright,Hiwatt® DR103® Mod,1.0.0,,LoWatt Bass Mod Bright,,,https://neuraldsp.com/device-list,
+model,Bass amps,Watt Bass Mod Normal,Hiwatt® DR103® Mod,1.0.0,,LoWatt Bass Mod Normal,,,https://neuraldsp.com/device-list,
+model,Bass cabinets,115 Amped Modern,Ampeg® SVT® 115HE®,1.0.0,,115 Amped VT Modern,,,https://neuraldsp.com/device-list,
+model,Bass cabinets,210 Douglas Neo,Darkglass® DG212N® with custom Eminence® neodymium drivers,1.3.0,,210 Darkglass® Neo,,,https://neuraldsp.com/device-list,
+model,Bass cabinets,210C Douglas,Darkglass® D210C® with custom Eminence® ceramic drivers,1.0.0,,210C Darkglass®,,,https://neuraldsp.com/device-list,
+model,Bass cabinets,410 Amped B410 90s,Ampeg® B410HE® with 90s Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Bass cabinets,410 US Basslad P10Q ’16,Fender® Bassman® with Jensen® P10Q drivers,1.0.0,,410 Fend Bassnam P10Q '16,,,https://neuraldsp.com/device-list,
+model,Bass cabinets,412 Brit 35A GB55Hz ’75,Marshall® 1935A® with Celestion® G12M25 drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Bass cabinets,810 Amped VT 90s,Ampeg® SVT810® with 90s Eminence® Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Bass cabinets,810 Amped VT Aln 70s,Ampeg® SVT® 810® with custom Eminence® ceramic drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Bass overdrive,BDDI,Tech 21® Bass Driver DI®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Bass overdrive,Douglas MT 3K,Darkglass® Microtubes B3K®,1.0.0,,Microtubes B3K,,,https://neuraldsp.com/device-list,
+model,Bass overdrive,Douglas Vintage MT,Darkglass® Vintage Microtubes®,1.0.0,,Microtubes VMT,,,https://neuraldsp.com/device-list,
+model,Bass overdrive,Exotic Bass Z Boost,Xotic® RC Bass Booster®,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Bass overdrive,Soviet Fuzz,Electro-Harmonix® Russian Big Muff®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Bass overdrive,Soviet Fuzz (Mod),Modded Electro-Harmonix® Russian Big Muff®,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,Chief CS3,BOSS® CS-3® Compression Sustainer,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,Douglas Shining Comp (M),Darkglass Electronics® Hyper Luminal®,4.1.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,Jewel,Diamond® Compressor®,1.0.0,,Jewel Comp,,,https://neuraldsp.com/device-list,
+model,Compressor,Legendary 87,Universal Audio® 1176®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,Legendary 87 (S/C),Universal Audio® 1176®,3.0.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,Legendary 87 (ST S/C),,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,Legendary 87 (ST),Universal Audio® 1176®,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,Opto Comp,,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,Opto Comp (S/C),,3.0.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,Opto Comp (ST S/C),,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,Opto Comp (ST),,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,Solid State Comp,SSL® Bus,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,Solid State Comp (S/C),SSL® Bus,3.0.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,Solid State Comp (ST S/C),SSL® Bus,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,Solid State Comp (ST),SSL® Bus,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,VCA Comp,,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,VCA Comp (S/C),,3.0.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,VCA Comp (ST S/C),,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Compressor,VCA Comp (ST),,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,Delay,Analog Delay,,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Delay,Arpeggio Delay,,4.1.0,,,,,https://neuraldsp.com/device-list,
+model,Delay,Circular Delay,,3.0.0,,,,,https://neuraldsp.com/device-list,
+model,Delay,Crystal Delay,,4.1.0,,,,,https://neuraldsp.com/device-list,
+model,Delay,Digital Delay,,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Delay,Dual Delay,,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,Delay,Dual Reverse Delay,,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Delay,Reverse Delay,,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Delay,Simple Delay,,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Delay,Simple Ping Pong Delay,,1.0.0,,Ping Pong Delay,,,https://neuraldsp.com/device-list,
+model,Delay,Slapback Delay,,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Delay,Tape Delay,,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,EQ,Bass Graphic-9,,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,EQ,Graphic-9,,1.0.0,2.3.0,9 Band Graphic EQ,,,https://neuraldsp.com/device-list,
+model,EQ,Low-High Cut,,1.0.0,,Low-High Cut EQ,,,https://neuraldsp.com/device-list,
+model,EQ,Parametric-3,,1.0.0,,3 Band Parametric EQ,,,https://neuraldsp.com/device-list,
+model,EQ,Parametric-8,,1.0.0,,8 Band Parametric EQ,,,https://neuraldsp.com/device-list,
+model,EQ,Plugin Graphic-9,,3.0.0,,,,,https://neuraldsp.com/device-list,
+model,EQ,Plugin Parametric-4,,4.1.0,,,,,https://neuraldsp.com/device-list,
+model,Filter,Env. Filter,,1.0.0,3.1.0,,,,https://neuraldsp.com/device-list,
+model,Filter,Env. filter (S/C),,3.0.0,3.1.0,,,,https://neuraldsp.com/device-list,
+model,Filter,Foog,Moog® Moogerfooger® MF-101,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Filter,Love Meat,Lovetone® Meatball®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Bogna Uber Clean,Bogner® Uberschall® Rev. Blue,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Bogna Uber Lead,Bogner® Uberschall® Rev. Blue,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Bogna Vishnu 20th Clean,Bogner® Shiva® 20th Anniversary,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Brit 2203,Marshall® JCM800®,1.0.0,,British 2203,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Brit 900 Clean,Marshall® JCM900® 4100,1.0.0,,British 900 Clean,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Brit 900 Lead,Marshall® JCM900® 4100,1.0.0,,British 900 Lead,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Brit Plexi 100 Bright,Marshall® Super Lead 100®,1.0.0,,British Plexi 100 Bright,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Brit Plexi 100 Normal,Marshall® Super Lead 100®,1.0.0,,British Plexi 100 Normal,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Brit Plexi 100 Patch,Marshall® Super Lead 100®,1.0.0,,British Plexi 100 Patch,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Brit Plexi 50 Bright,Marshall® Lead 50®,1.0.0,,British Plexi 50 Bright,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Brit Plexi 50 Normal,Marshall® Lead 50®,1.0.0,,British Plexi 50 Normal,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Brit Plexi 50 Patch,Marshall® Lead 50®,1.0.0,,British Plexi 50 Patch,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Brit TM45 Bright,Marshall® JTM 45®,1.0.0,,British TM45 Bright,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Brit TM45 Normal,Marshall® JTM 45®,1.0.0,,British TM45 Normal,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Brit TM45 Patch,Marshall® JTM 45®,1.0.0,,British TM45 Patch,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Brit UBL Lead,Marshall® Silver Jubilee®,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Brit UBL Lead Clip,Marshall® Silver Jubilee®,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA 1Star Clean 100W Normal,Mesa® Boogie® Lone Star®,1.0.0,,One Star Clean 100W Normal,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA 1Star Clean 100W Tweed,Mesa® Boogie® Lone Star®,1.0.0,,One Star Clean 100W Tweed,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA 1Star Clean 50W Normal,Mesa® Boogie® Lone Star®,1.0.0,,One Star Clean 50W Normal,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA 1Star Clean 50W Tweed,Mesa® Boogie® Lone Star®,1.0.0,,One Star Clean 50W Tweed,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA 1Star Drive 100W Normal,Mesa® Boogie® Lone Star®,1.0.0,,One Star Drive 100W Normal,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA 1Star Drive 100W Tweed,Mesa® Boogie® Lone Star®,1.0.0,,One Star Drive 100W Tweed,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA 1Star Drive 50W Normal,Mesa® Boogie® Lone Star®,1.0.0,,One Star Drive 50W Normal,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA 1Star Drive 50W Tweed,Mesa® Boogie® Lone Star®,1.0.0,,One Star Drive 50W Tweed,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA Duo Ch3 Modern,Mesa® Boogie® Dual Rectifier®,1.0.0,,California Ch3 Modern,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA Duo Ch3 Raw,Mesa® Boogie® Dual Rectifier®,1.0.0,,California Ch3 Raw,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA Duo Ch3 Vintage,Mesa® Boogie® Dual Rectifier®,1.0.0,,California Ch3 Vintage,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA John’s 2C Ch1,Mesa® Boogie® JP2C®,2.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA John’s 2C Ch2,Mesa® Boogie® JP2C®,2.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA John’s 2C Ch3,Mesa® Boogie® JP2C®,2.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA Tremo Orange,Mesa® Boogie® Trem-O-Verb®,1.0.0,,California Tremo Orange,,,https://neuraldsp.com/device-list,
+model,Guitar amps,CA Tremo Red,Mesa® Boogie® Trem-O-Verb®,1.0.0,,California Tremo Red,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Captain 50,Morgan® SW50®,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Corn Vixen,Cornford® Hellcat®,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,D-Cell H4 Ch1 Bright,Diezel® VH4®,1.0.0,2.0.0,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,D-Cell H4 Ch1 Normal,Diezel® VH4®,1.0.0,2.0.0,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,D-Cell H4 Ch2 Bright,Diezel® VH4®,1.0.0,2.0.0,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,D-Cell H4 Ch2 Normal,Diezel® VH4®,1.0.0,2.0.0,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,D-Cell H4 Ch3,Diezel® VH4®,1.0.0,2.0.0,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,D-Cell H4 Ch4,Diezel® VH4®,1.0.0,2.0.0,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,D-Cell Hisbert Ch1,Diezel® Herbert®,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,D-Cell Hisbert Ch2,Diezel® Herbert®,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,D-Cell Hisbert Ch3,Diezel® Herbert®,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Dumbbell ODS,Dumble® Overdrive Special®,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,EV101IIIS Blue 6L6 100W,EVH® 5150 III® 100S® 6L6,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,EV101IIIS Blue EL34 100W,EVH® 5150 III®S EL34,1.0.0,2.0.0,EV101 III Blue,,,https://neuraldsp.com/device-list,
+model,Guitar amps,EV101IIIS Red 6L6 100W,EVH® 5150 III® 100S® 6L6,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,EV101IIIS Red EL34 100W,EVH® 5150 III®S EL34,1.0.0,2.0.0,EV101 III Red,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Freeman 100 Clean,Friedman® HBE100®,1.0.0,,FreeBe 100 Clean,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Freeman 100 Lead,Friedman® HBE100®,1.0.0,,FreeBe 100 Lead,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Freeman 100 Rhythm,Friedman® HBE100®,1.0.0,,FreeBe 100 Rhythm,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Matchmore D30 Ch1,Matchless Amplifiers® DC30® Ch1,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Matchmore D30 Ch2,Matchless Amplifiers® DC30® Ch2,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Matchmore Jefe,Matchless Amplifiers® Chieftain®,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,PV-505 Lead,Peavey® 6505®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,PV-505 Rhythm,Peavey® 6505®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Rocklad 100,Scholz Research & Development® Rockman X100®,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Rols Jazz CH120,Roland® Jazz Chorus 120®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Solo 100 Crunch Bright,Soldano® SLO® 100®,1.0.0,2.0.0,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Solo 100 Crunch Normal,Soldano® SLO® 100®,1.0.0,2.0.0,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Solo 100 Lead,Soldano® SLO® 100®,1.0.0,2.0.0,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,UK C15 Normal,Vox® AC15®,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,UK C15 TopBoost,Vox® AC15®,1.3.0,,UK C15 Boost,,,https://neuraldsp.com/device-list,
+model,Guitar amps,UK C30 Normal,Vox® AC30®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,UK C30 TopBoost,Vox® AC30®,1.0.0,,UK C30 Top Boost,,,https://neuraldsp.com/device-list,
+model,Guitar amps,US DLX 64 Vintage,Fender® Deluxe Reverb ‘64 Vintage®,3.1.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,US DLX 65 Reissue,Fender® Deluxe Reverb ‘65 Reissue®,3.1.0,,,US DLX Normal & US DLX Vibrato,,https://neuraldsp.com/device-list,
+model,Guitar amps,US DLX Tweed 57,Fender® Tweed Deluxe® '57,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,US HP Tweed TWN Bright,Fender® High Power Tweed Twin 5F8-A®,1.4.0,,US HP Tweed TWIN Bright,,,https://neuraldsp.com/device-list,
+model,Guitar amps,US HP Tweed TWN Bright Patch,Fender® High Power Tweed Twin 5F8-A®,1.4.0,,US HP Tweed TWIN Bright Jumped,,,https://neuraldsp.com/device-list,
+model,Guitar amps,US HP Tweed TWN Normal,Fender® High Power Tweed Twin 5F8-A®,1.4.0,,US HP Tweed TWIN Normal,,,https://neuraldsp.com/device-list,
+model,Guitar amps,US HP Tweed TWN Normal Patch,Fender® High Power Tweed Twin 5F8-A®,1.4.0,,US HP Tweed TWIN Normal Jumped,,,https://neuraldsp.com/device-list,
+model,Guitar amps,US Prince,Fender® Blackface Princeton Reverb®,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,US SPR Normal,Fender® Super Reverb® ‘65,1.0.0,,SUP RVB Normal,,,https://neuraldsp.com/device-list,
+model,Guitar amps,US SPR Vibrato,Fender® Super Reverb® ‘65,1.0.0,,SUP RVB Vibrato,,,https://neuraldsp.com/device-list,
+model,Guitar amps,US TWN Normal,Fender® Twin Reverb®,1.0.0,,Double RVB Normal,,,https://neuraldsp.com/device-list,
+model,Guitar amps,US TWN Vibrato,Fender® Twin Reverb®,1.0.0,,Double RVB Vibrato,,,https://neuraldsp.com/device-list,
+model,Guitar amps,US Tweed Basslad Reissue,Fender® Bassman Tweed®,4.2.0,,,"US Tweed Basslad Bright, Bright Patch, Normal & Normal Patch",,https://neuraldsp.com/device-list,
+model,Guitar amps,Victor Squid Ch1,Victory Amps® Kraken® Ch1,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Victor Squid Ch2,Victory Amps® Kraken® Ch2,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Watt D103 Bright,Hiwatt® DR103®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar amps,Watt D103 Normal,Hiwatt® DR103®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,110 US PRN Brown FatJ 10s,Fender® Princeton® with FatJimmy® C1060 Drivers,1.0.0,,110 Fend Prince Brown FatJ 10s,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,110 US PRN C10R,Fender® Princeton® with Jensen® C10R drivers,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,110 US PRN Gold G10,Fender® Princeton® “Brownface” with Celestion® G10 Alnico Gold Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,112 Brit P-Series TX 33,Marshall® 1933 with Eminence® Patriot Series® Texas Heat® Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,112 UK C15 Blue,Vox® AC15® with Celestion® Alnico Blue drivers,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,112 US DLX Black C12K 00s,Fender® Deluxe® “Blackface” with Jensen® C12K drivers,1.0.0,,112 Fend Dlx Black C12K 00s,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,112 US DLX SC64,Fender® Deluxe® 1x12 Eminence® GA-SC64,1.0.2,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,112 US DLX Tweed WGS-Q 10s,Fender® Deluxe® “Tweed” with WGS® G12Q drivers,1.0.0,,112 Fend Dlx Tweed WGS-Q 10s,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,112 Zila MiniMod RB ’17,Zilla® Mini Modern with Celestion® G12H150 Redback drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,210 US TRMLX Oxf ’63,Fender® Tremolux® with Oxford® Alnico drivers,1.0.0,,210 Fend Tremolucs Oxf '63,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 CA Recto Legend V12,Mesa® Rectifier® 2x12 Legend V12,1.0.2,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 CA Recto V30 ’98,Mesa® Rectifier® with Celestion® Vintage 30 drivers,1.0.0,,212 Cali Recto V30 '98,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 Rols Jazz ’87,Roland® JC-120®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 Sur V-type 10,Suhr® Cab with Celestion® V-Type drivers,1.0.0,,212 Sur V-type 10s,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 Too Rock EV,Two Rock® Open Back with ElectroVoice® EVM12L Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 Too Rock G65,Two Rock® Open Back with Celestion® G12-65 Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 Too Rock KM65,Two Rock® Open Back with K&M® 65 Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 UK C30 GB ’69,VOX® AC30® with Celestion® Pre-Rola Greenback Pulsonic drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 UK C30 ’65,VOX® AC30® Top Boost with Celestion® Alnico “Silver Bell” drivers,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 US A-type 00s,Fender® Cab with Celestion® A-Type 12” drivers,1.0.0,,212 Fend A-type 00’s,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 US Bleached Basslad V30 01,Fender Blonde Bassman® with Celestion® Vintage 30® Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 US TWN C12Q 00s,Fender® Twin Reverb® with Jensen® C12K-2 drivers,1.0.0,,212 Fend TwinRev C12Q 00s,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 US TWN CK2,Fender® Twin Reverb® 2x12 Jensen C12K-2,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 US TWN Web Classic 08,Fender Tweed Twin® with Weber® Classic Alnico® Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 Zila CB ’16,Zilla® Cab with Celestion® Creamback G12H-75 drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 Zila Fatboy V30 '02,Zilla® Fatboy 2x12 2002 with Celestion® UK Vintage 30,1.0.2,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 Zila Open CL80 19,Zilla® Open with Celestion® Classic Lead 80® Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 Zila Open G65 82,Zilla® Open with Celestion® G12-65® Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,212 Zila Open Gold ’19,Zilla® Open with Celestion® Alnico Gold drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,410 US Basslad PR10,Fender® Bassman® Tweed with Jensen® P10R drivers,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Bogna Uber T75 00s,Bogner® Ubercab® with Celestion® T75 drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Bogna Uber V30 00s,Bogner® Ubercab® with Celestion® Vintage 30 drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Brit 35B Alnico Cream,Marshall® 1935B® Alnico Cream,1.0.2,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Brit 60A G75 80s,Marshall® 1960A® with Celestion® G12T-75® 80s Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Brit 60A GB75Hz ’89,Marshall® 1960A® with Celestion® G12M25 drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Brit 60A LB50 12,Marshall® 1960A® with Celestion® G12-50GL® Lynchback® Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Brit 60B GB 90s,Marshall® 1960B® with Celestion® Greenback drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Brit 60B GB ’71,Marshall® 1960B® with Celestion® Pulsonic Greenback drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Brit 60B V30 ’95,Marshall® 1960B® with Celestion® Marshall® Vintage 30 drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Brit Silver B 70w ’87,Marshall® 2551B® with Celestion® drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Brit TV GB75Hz ’69,Marshall® 1960TV® with Celestion® G12M25 drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 CA Custom A Shadow 87,Mesa® Boogie® Custom with Celestion® Black Shadow® Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 CA Dagger A V30 01,Mesa® Boogie® Stiletto® with Celestion® Vintage 30® Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 CA Stand OS A V30 '03,Mesa® Oversize Angle 2003 with Celestion® UK Vintage 30,1.0.2,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 CA Stand OS A V30 ’01,Mesa® Standard OS Angled with Celestion® Vintage 30 drivers,1.0.0,,412 Cali Stand OS A V30 '01,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 CA Stand OS S V30 90s,Mesa® Standard OS Straight with Celestion® Vintage 30 drivers,1.0.0,,412 Cali Stand OS S V30 90s,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 CA Trad A V30 ’92,Mesa® Traditional Angled with Celestion® Vintage 30 drivers,1.0.0,,412 Cali Trad A V30 '92,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 CA Trad S H30 ’15,Mesa® Traditional Straight with Celestion® G12H30 drivers,1.0.0,,412 Cali Trad S H30 '15,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 CA Trad S UKV30 90s,Mesa® Traditional Straight with Celestion® Vintage 30 drivers,1.0.0,,412 Cali Trad S UKV30 90s,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Cornfield V30,Cornford® RK412® with Celestion® Vintage 30 Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 D-Cell Front V30 ’04,Diezel® Front Loaded with Celestion® Vintage 30 drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 ENG Pro V30 18,ENGL® V30®,1.0.0,,412 NGL Pro V30 '18,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 EV Straight G12 00s,EVH® Straight with Celestion® G12EVH drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Range PPC V30 ’02,Orange® PPC412 with Celestion® Vintage 30 drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Range PPC V30 ’03,Orange® PPC412 with Celestion® Vintage 30 drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 VH Fat P50,VHT® FatBottom® with Eminence® P50e® Speakers,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Watt S4123,Hiwatt® SE4123® 4x12,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,412 Zila Cust V30 ’12 V2,Zilla® Custom with Celestion® Vintage 30 drivers,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,Match D30 Sig A,Matchless Amplifiers® DC30® Sig A,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,Match D30 Sig B,Matchless Amplifiers® DC30® Sig B,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,Match Jefe Sig 02,Matchless Amplifiers® Chieftain® Sig 02,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar cabinets,Match Jefe V30 02,Matchless Amplifiers® Chieftain® V30 02,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,81 Creations Drive,1981 Inventions® DRV®,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Brit Blues,Marshall® BluesBreaker®,1.0.0,,British Blues,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Brit Governor,Marshall® Guv’nor®,1.0.0,,British Governor,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Chief BD2,BOSS® BD-2®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Chief DS1,BOSS® DS-1®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Chief MT,BOSS® MT-2®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Chief OD1,BOSS® OD-1®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Chief SD1,BOSS® SD-1®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Exotic,Xotic® BB Preamp®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Exotic Z Boost,Xotic® RC Booster®,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Facial Fuzz,Dunlop® Fuzzface®,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Freeman BOD,Friedman® BE-OD®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Fuzz Pi,Electro-Harmonix® Big Muff Pi®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Green 808,Ibanez® TS808®,1.0.0,2.0.0,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,MK3 Silicon Fuzz,JHS® Bender® 1973 London®,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Myth Drive,Klon® Centaur®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,No-Bell OD1,Nobels® ODR-1®,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,OD250,DOD® Overdrive Preamp 250®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Obsessive Drive,Fulltone® OCD®,1.0.0,,Compulsive Drive,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Rage Booster,Dallas® Rangemaster®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Red Drive,Keeley Electronics® Red Dirt®,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Rodent Drive,ProCo® Rat®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Thunderpaw,Mr Black® Thunderclaw®,2.0.0,,,,,https://neuraldsp.com/device-list,
+model,Guitar overdrive,Vemural Ray,Vemuram® Jan Ray®,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,IR loader,Dual (M),,2.0.0,,,,,https://neuraldsp.com/device-list,
+model,IR loader,Dual (M) Lite,,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,IR loader,Dual (ST),,2.0.0,,,,,https://neuraldsp.com/device-list,
+model,IR loader,Dual (ST) Lite,,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,IR loader,Single (M),,2.0.0,,,,,https://neuraldsp.com/device-list,
+model,IR loader,Single (M) Lite,,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,IR loader,Single (ST),,2.0.0,,,,,https://neuraldsp.com/device-list,
+model,IR loader,Single (ST) Lite,,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Looper,Looper X,,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Chief CE2 (Bass Mod),Modded BOSS® CE-2®,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Chief CE2W,BOSS® CE-2W®,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Chief CE2W (M),BOSS® CE-2W®,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Chief DC2W,BOSS® DC-2W® Dimension,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Chief DC2W (M),BOSS® DC-2W® Dimension,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Chorus 229T,TC Electronic® TC-2290®,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Chorus Engine,,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Digital Flanger,,1.1.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Dream Chorus,TC Electronic® Dreamscape®,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Dream Chorus (M),TC Electronic® Dreamscape®,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Dual Chorus,,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Flanger Engine,,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Flangerish,,1.1.0,,Flanger,,,https://neuraldsp.com/device-list,
+model,Modulation,Harmonic Tremolo,,3.1.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,MX Flanger,MXR® Flanger M117R®,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,MX Phase 95,MXR® Phase 95®,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,MX Vibes,MXR® UniVibe®,1.0.0,2.0.0,NuVibes,,,https://neuraldsp.com/device-list,
+model,Modulation,Micro Processor (ST),Eventide® Micropitch Delay®,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Pattern Tremolo,,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Phaser,,1.0.0,2.0.0,,,,https://neuraldsp.com/device-list,
+model,Modulation,Rotary,,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Timefall,JAM Pedals® WaterFall®,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Tremolo,,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Vibrato,,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Modulation,Vintage Chorus,,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Morph,Bit-Crusher (ST),,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Morph,Bit-Crusher Engine (M),,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Morph,Freeze,,1.3.0,,,,,https://neuraldsp.com/device-list,
+model,Morph,Glitch,A free version of Glitch from Archetype: Misha Mansoor X,4.1.0,,,,,https://neuraldsp.com/device-list,
+model,Morph,Phase-Locked Loop,EarthQuaker Devices® Data Corrupter®,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Morph,Ring Modulator,,4.1.0,,,,,https://neuraldsp.com/device-list,
+model,Pitch,Aggi Sub Octaver,Aguilar® Octamizer®,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Pitch,Chief OC2,BOSS® OC-2®,3.1.0,,,,,https://neuraldsp.com/device-list,
+model,Pitch,Minivoicer,,1.4.0,,,,,https://neuraldsp.com/device-list,
+model,Pitch,Multivoicer,A free version of the Multivoicer from Archetype: Tim Henson X,4.1.0,,,,,https://neuraldsp.com/device-list,
+model,Pitch,Pitch Correction,,3.0.0,,,,,https://neuraldsp.com/device-list,
+model,Pitch,Pitch Shifter,,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Pitch,Poly Octaver,Electro-Harmonix® POG®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Pitch,Poly Octaver Ensemble,Electro-Harmonix® POG2®,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Pitch,Subharmonic Synth,Digitech® DOD® Meatbox SubSynth®,3.1.0,,,,,https://neuraldsp.com/device-list,
+model,Pitch,Transpose,,3.0.0,,,,,https://neuraldsp.com/device-list,
+model,Pitch,Wham,Digitech® Whammy®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Reverb,Ambience,,1.0.0,,Ambience Reverb,,,https://neuraldsp.com/device-list,
+model,Reverb,Blossom (ST),Inspired by Strymon® BigSky® Bloom mode,4.0.0,,,,,https://neuraldsp.com/device-list,
+model,Reverb,Cave,,1.0.0,,Cave Reverb,,,https://neuraldsp.com/device-list,
+model,Reverb,Cielo (ST) ,Strymon® BigSky® Cloud mode,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Reverb,Hall,,1.0.0,,Hall Reverb,,,https://neuraldsp.com/device-list,
+model,Reverb,Harmony Reverb,,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Reverb,Mind Hall,,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Reverb,Modulated,,1.0.0,,Modulated Reverb,,,https://neuraldsp.com/device-list,
+model,Reverb,Nordic Concert Hall (ST),Inspired by Valhalla VintageVerb® Concert Hall mode,4.0.0,,,,,https://neuraldsp.com/device-list,
+model,Reverb,Plate,,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Reverb,Plate Lush,,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Reverb,Plate Tight,,1.2.0,,,,,https://neuraldsp.com/device-list,
+model,Reverb,Room,,1.0.0,,Room Reverb,,,https://neuraldsp.com/device-list,
+model,Reverb,Shimmer,,1.1.0,,,,,https://neuraldsp.com/device-list,
+model,Reverb,Spring (M),,1.0.0,,Spring Reverb,,,https://neuraldsp.com/device-list,
+model,Reverb,Spring (ST),,1.0.0,,Spring Reverb,,,https://neuraldsp.com/device-list,
+model,Reverb,Spring Reverb Engine (M),,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Reverb,Spring Reverb Engine (ST),,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Reverb,Studio Plate 70 (ST),Lexicon® PCM70® Rich Plate programs,4.0.0,,,,,https://neuraldsp.com/device-list,
+model,Reverb,Vintage Digital,Oto Machines® Bam Space Generator,4.1.0,,,,,https://neuraldsp.com/device-list,
+model,Synth,Drawbar Organ Synth,,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Synth,Mono Synth,A free and enhanced version of the Overlord Synth from Archetype: Rabea X,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Utility,Adaptive Gate,,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Utility,Adaptive Gate (S/C),,3.0.0,,,,,https://neuraldsp.com/device-list,
+model,Utility,Adaptive Gate (ST S/C),,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Utility,Doubler,,3.0.0,,,,,https://neuraldsp.com/device-list,
+model,Utility,Gain,,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Utility,Phase Doctor,Inspired by the Little Labs® IBP Phase Alignment Tool®,4.0.0,,,,,https://neuraldsp.com/device-list,
+model,Utility,Plugin Blend,,3.0.0,,,,,https://neuraldsp.com/device-list,
+model,Utility,Plugin Doubler,,3.0.0,,,,,https://neuraldsp.com/device-list,
+model,Utility,Plugin Gate,,3.0.0,,,,,https://neuraldsp.com/device-list,
+model,Utility,Simple Gate,,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Utility,Transparent Blend,,3.0.0,,,,,https://neuraldsp.com/device-list,
+model,Utility,Utility Gate,,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Utility,Volume,,2.1.0,,,,,https://neuraldsp.com/device-list,
+model,Wah,Auto Wah,,3.3.0,,,,,https://neuraldsp.com/device-list,
+model,Wah,Bad Horse,Morley® Bad Horsie®,1.0.0,2.0.0,,,,https://neuraldsp.com/device-list,
+model,Wah,Bass Auto Wah,,4.2.0,,,,,https://neuraldsp.com/device-list,
+model,Wah,Bass Wah,,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Wah,Bubba Wah,Dunlop® Budda Budwah®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Wah,Crying Clyde Wah,Dunlop® Cry Baby® Clyde McCoy®,1.0.0,2.0.0,McWah,,,https://neuraldsp.com/device-list,
+model,Wah,Crying Wah,Dunlop® Cry Baby® GCB-95®,1.0.0,,,,,https://neuraldsp.com/device-list,
+model,Wah,Crying Wah From Hell,Dunlop® Crybaby from Hell®,3.1.0,,,,,https://neuraldsp.com/device-list,
+plugin,Bass cabinets,Parallax Cab (M) & (ST),,3.2.0,,,,Parallax X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/parallax
+plugin,Bass overdrive,Parallax,,3.2.0,,,,Parallax X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/parallax
+plugin,Compressor,Compressor,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Compressor,Compressor,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+plugin,Compressor,Compressor,,4.1.0,,,,Archetype: Tim Henson X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-tim-henson
+plugin,Compressor,Cory Wong The 4th Position Compressor,,3.2.0,,,,Archetype: Cory Wong X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-cory-wong
+plugin,Compressor,Horizon Devices® Compressor™,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Compressor,Nolly Compressor,,3.2.0,,,,Archetype: Nolly X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-nolly
+plugin,Compressor,Plini Comp,,3.0.0,,,,Archetype: Plini X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-plini
+plugin,Compressor,SLO-100 Compressor,,3.1.0,,,,Soldano SLO-100 X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/soldano-slo-100
+plugin,Compressor,Twin Blade Dual Compressor,,4.1.0,,,,Archetype: Rabea X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-rabea
+plugin,Delay,Atlas Delay,,4.1.0,,,,Archetype: Rabea X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-rabea
+plugin,Delay,Cory Wong Delay-y-y,,3.2.0,,,,Archetype: Cory Wong X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-cory-wong
+plugin,Delay,Delay,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+plugin,Delay,Diffusion Delay,,4.1.0,,,,Archetype: Tim Henson X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-tim-henson
+plugin,Delay,Dream Delay (ST),,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Delay,Gojira DLY (ST),,3.0.0,,,,Archetype: Gojira X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-gojira
+plugin,Delay,Millipede Delay,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Delay,Modern Delay,,4.1.0,,,,Archetype: Tim Henson X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-tim-henson
+plugin,Delay,Nameless Delay,,3.1.0,,,,Fortin Nameless Suite X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/fortin-nameless-suite
+plugin,Delay,Nolly Delay-1 (M),,3.2.0,,,,Archetype: Nolly X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-nolly
+plugin,Delay,Nolly Delay-2,,3.2.0,,,,Archetype: Nolly X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-nolly
+plugin,Delay,Plini Delay (ST),,3.0.0,,,,Archetype: Plini X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-plini
+plugin,Delay,Plini Pre Delay (M),,3.0.0,,,,Archetype: Plini X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-plini
+plugin,Delay,SLO-100 Delay,,3.1.0,,,,Soldano SLO-100 X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/soldano-slo-100
+plugin,Delay,Stereo Delay,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Delay,Tape Echo,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Delay,Vintage Digital Delay,,4.1.0,,,,Archetype: Tim Henson X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-tim-henson
+plugin,EQ,Nolly Graphic-9,,3.2.0,,,,Archetype: Nolly X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-nolly
+plugin,Filter,Antelope Filter,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Filter,Cory Wong The Postal Service,,3.2.0,,,,Archetype: Cory Wong X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-cory-wong
+plugin,Guitar amps,Acoustic Amp,,4.1.0,,,,Archetype: Tim Henson X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-tim-henson
+plugin,Guitar amps,Clean,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+plugin,Guitar amps,Clean Amp,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Guitar amps,Clean Amp,,4.1.0,,,,Archetype: Rabea X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-rabea
+plugin,Guitar amps,Cory Wong D.I. Funk Console,,3.2.0,,,,Archetype: Cory Wong X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-cory-wong
+plugin,Guitar amps,Cory Wong The Amp Snob,,3.2.0,,,,Archetype: Cory Wong X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-cory-wong
+plugin,Guitar amps,Cory Wong The Clean Machine,,3.2.0,,,,Archetype: Cory Wong X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-cory-wong
+plugin,Guitar amps,Crunch Amp,,4.1.0,,,,Archetype: Rabea X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-rabea
+plugin,Guitar amps,Crunch Amp Ch1,,4.1.0,,,,Archetype: Tim Henson X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-tim-henson
+plugin,Guitar amps,Crunch Amp Ch2,,4.1.0,,,,Archetype: Tim Henson X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-tim-henson
+plugin,Guitar amps,Fortin® Nameless,,3.1.0,,,,Fortin Nameless Suite X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/fortin-nameless-suite
+plugin,Guitar amps,Gojira CLN,,3.0.0,,,,Archetype: Gojira X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-gojira
+plugin,Guitar amps,Gojira HOT,,3.0.0,,,,Archetype: Gojira X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-gojira
+plugin,Guitar amps,Gojira RST,,3.0.0,,,,Archetype: Gojira X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-gojira
+plugin,Guitar amps,Headroom Hero,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Guitar amps,Lead,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+plugin,Guitar amps,Lead Amp,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Guitar amps,Lead Amp,,4.1.0,,,,Archetype: Rabea X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-rabea
+plugin,Guitar amps,Lead Amp,,4.1.0,,,,Archetype: Tim Henson X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-tim-henson
+plugin,Guitar amps,Nolly Clean,,3.2.0,,,,Archetype: Nolly X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-nolly
+plugin,Guitar amps,Nolly Crunch,,3.2.0,,,,Archetype: Nolly X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-nolly
+plugin,Guitar amps,Nolly Lead,,3.2.0,,,,Archetype: Nolly X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-nolly
+plugin,Guitar amps,Nolly Rhythm,,3.2.0,,,,Archetype: Nolly X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-nolly
+plugin,Guitar amps,Piezo,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+plugin,Guitar amps,Plini Clean,,3.0.0,,,,Archetype: Plini X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-plini
+plugin,Guitar amps,Plini Crunch,,3.0.0,,,,Archetype: Plini X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-plini
+plugin,Guitar amps,Plini Lead,,3.0.0,,,,Archetype: Plini X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-plini
+plugin,Guitar amps,Rhythm,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+plugin,Guitar amps,Rhythm Amp,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Guitar amps,Signature 83,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Guitar amps,Smooth Operator,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Guitar amps,Soldano® SLO-100®,,3.1.0,,,,Soldano SLO-100 X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/soldano-slo-100
+plugin,Guitar amps,Three-In-One,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Guitar cabinets,Cab,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+plugin,Guitar cabinets,Cab 1,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Guitar cabinets,Cab 1,,4.1.0,,,,Archetype: Rabea X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-rabea
+plugin,Guitar cabinets,Cab 1,,4.1.0,,,,Archetype: Tim Henson X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-tim-henson
+plugin,Guitar cabinets,Cab 2,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Guitar cabinets,Cab 2,,4.1.0,,,,Archetype: Rabea X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-rabea
+plugin,Guitar cabinets,Cab 2,,4.1.0,,,,Archetype: Tim Henson X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-tim-henson
+plugin,Guitar cabinets,Cab 3,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Guitar cabinets,Cab 3,,4.1.0,,,,Archetype: Rabea X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-rabea
+plugin,Guitar cabinets,Cory Wong Cab 1 (M) & (ST),,3.2.0,,,,Archetype: Cory Wong X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-cory-wong
+plugin,Guitar cabinets,Cory Wong Cab 2 (M) & (ST),,3.2.0,,,,Archetype: Cory Wong X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-cory-wong
+plugin,Guitar cabinets,Cory Wong Cab 3 (M) & (ST),,3.2.0,,,,Archetype: Cory Wong X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-cory-wong
+plugin,Guitar cabinets,Gojira Cab 1 (M) & (ST),,3.0.0,,,,Archetype: Gojira X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-gojira
+plugin,Guitar cabinets,Gojira Cab 2 (M) & (ST),,3.0.0,,,,Archetype: Gojira X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-gojira
+plugin,Guitar cabinets,Gojira Cab 3 (M) & (ST),,3.0.0,,,,Archetype: Gojira X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-gojira
+plugin,Guitar cabinets,Headroom Hero Cab,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Guitar cabinets,Nameless Cab (M) & (S),,3.1.0,,,,Fortin Nameless Suite X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/fortin-nameless-suite
+plugin,Guitar cabinets,Nolly Cab 1 (M) & (ST),,3.2.0,,,,Archetype: Nolly X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-nolly
+plugin,Guitar cabinets,Nolly Cab 2 (M) & (ST),,3.2.0,,,,Archetype: Nolly X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-nolly
+plugin,Guitar cabinets,Nolly Cab 3 (M) & (ST),,3.2.0,,,,Archetype: Nolly X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-nolly
+plugin,Guitar cabinets,Nolly Cab 4 (M) & (ST),,3.2.0,,,,Archetype: Nolly X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-nolly
+plugin,Guitar cabinets,Plini Cab (M) & (ST),,3.0.0,,,,Archetype: Plini X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-plini
+plugin,Guitar cabinets,SLO-100 Cab (M) & (ST),,3.1.0,,,,Soldano SLO-100 X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/soldano-slo-100
+plugin,Guitar cabinets,Signature 83 Cab,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Guitar cabinets,Smooth Operator Cab,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Guitar overdrive,Boost,,4.1.0,,,,Archetype: Tim Henson X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-tim-henson
+plugin,Guitar overdrive,Chaos,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Guitar overdrive,Colossus Fuzz,,4.1.0,,,,Archetype: Rabea X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-rabea
+plugin,Guitar overdrive,Cory Wong The Big Rig Overdrive,,3.2.0,,,,Archetype: Cory Wong X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-cory-wong
+plugin,Guitar overdrive,Cory Wong The Tuber,,3.2.0,,,,Archetype: Cory Wong X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-cory-wong
+plugin,Guitar overdrive,Gojira DRT,,3.0.0,,,,Archetype: Gojira X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-gojira
+plugin,Guitar overdrive,Gojira OD,,3.0.0,,,,Archetype: Gojira X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-gojira
+plugin,Guitar overdrive,Halfman OD,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Guitar overdrive,Horizon Devices® Precision Drive™,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Guitar overdrive,Justa Boost,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Guitar overdrive,Nameless Grind,,3.1.0,,,,Fortin Nameless Suite X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/fortin-nameless-suite
+plugin,Guitar overdrive,Nameless Hexdrive,,3.1.0,,,,Fortin Nameless Suite X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/fortin-nameless-suite
+plugin,Guitar overdrive,Nolly Overdrive-1,,3.2.0,,,,Archetype: Nolly X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-nolly
+plugin,Guitar overdrive,Nolly Overdrive-2,,3.2.0,,,,Archetype: Nolly X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-nolly
+plugin,Guitar overdrive,Overdrive,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+plugin,Guitar overdrive,Overdrive,,4.1.0,,,,Archetype: Tim Henson X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-tim-henson
+plugin,Guitar overdrive,Paragon Overdrive,,4.1.0,,,,Archetype: Rabea X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-rabea
+plugin,Guitar overdrive,Plini Drive,,3.0.0,,,,Archetype: Plini X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-plini
+plugin,Guitar overdrive,SLO-100 Overdrive-1,,3.1.0,,,,Soldano SLO-100 X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/soldano-slo-100
+plugin,Guitar overdrive,SLO-100 Overdrive-2,,3.1.0,,,,Soldano SLO-100 X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/soldano-slo-100
+plugin,Guitar overdrive,Tealbreaker,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Modulation,Chorus,,4.1.0,,,,Archetype: Tim Henson X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-tim-henson
+plugin,Modulation,Chorus 1,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+plugin,Modulation,Chorus 2,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+plugin,Modulation,Cory Wong The 80s,,3.2.0,,,,Archetype: Cory Wong X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-cory-wong
+plugin,Modulation,Flanger,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+plugin,Modulation,Gojira CHR,,3.0.0,,,,Archetype: Gojira X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-gojira
+plugin,Modulation,Gojira PHSR,,3.0.0,,,,Archetype: Gojira X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-gojira
+plugin,Modulation,Harmonic Tremolo,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Modulation,Modulator,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Modulation,Phaser,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+plugin,Modulation,Plini Chorus,,3.0.0,,,,Archetype: Plini X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-plini
+plugin,Modulation,SLO-100 Chorus,,3.1.0,,,,Soldano SLO-100 X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/soldano-slo-100
+plugin,Pitch,Chaos Bed Octaver,,4.1.0,,,,Archetype: Rabea X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-rabea
+plugin,Pitch,Dual Octaver,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Pitch,Gojira OCT,,3.0.0,,,,Archetype: Gojira X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-gojira
+plugin,Pitch,Gojira WOW,,3.0.0,,,,Archetype: Gojira X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-gojira
+plugin,Pitch,Laser,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Pitch,Plini Octaver,,3.0.0,,,,Archetype: Plini X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-plini
+plugin,Reverb,Aeons Reverb,,4.1.0,,,,Archetype: Rabea X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-rabea
+plugin,Reverb,Cory Wong The Wash,,3.2.0,,,,Archetype: Cory Wong X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-cory-wong
+plugin,Reverb,Cory Wong The Wash Shimmer,,3.2.0,,,,Archetype: Cory Wong X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-cory-wong
+plugin,Reverb,Gojira REV,,3.0.0,,,,Archetype: Gojira X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-gojira
+plugin,Reverb,Gojira REV Shimmer,,3.0.0,,,,Archetype: Gojira X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-gojira
+plugin,Reverb,Nameless Reverb,,3.1.0,,,,Fortin Nameless Suite X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/fortin-nameless-suite
+plugin,Reverb,Nolly Reverb,,3.2.0,,,,Archetype: Nolly X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-nolly
+plugin,Reverb,Plini Reverb,,3.0.0,,,,Archetype: Plini X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-plini
+plugin,Reverb,Reverb,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Reverb,Reverb,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+plugin,Reverb,Reverb,,4.1.0,,,,Archetype: Tim Henson X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-tim-henson
+plugin,Reverb,Reverb Shimmer,,4.1.0,,,,Archetype: Misha Mansoor X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-misha-mansoor
+plugin,Reverb,Reverb Shimmer,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+plugin,Reverb,Reverb Shimmer,,4.1.0,,,,Archetype: Tim Henson X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-tim-henson
+plugin,Reverb,SLO-100 Reverb,,3.1.0,,,,Soldano SLO-100 X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/soldano-slo-100
+plugin,Reverb,Spring Reverb,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Reverb,Studio Verb Hall,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Reverb,Studio Verb Plate,,4.1.0,,,,Archetype: John Mayer X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-john-mayer
+plugin,Utility,Nameless Zuul,,3.1.0,,,,Fortin Nameless Suite X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/fortin-nameless-suite
+plugin,Utility,Volume,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+plugin,Wah,Cory Wong Wah,,3.2.0,,,,Archetype: Cory Wong X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-cory-wong
+plugin,Wah,Wah,,4.1.0,,,,Archetype: Petrucci X,https://neuraldsp.com/device-list,https://neuraldsp.com/plugins/archetype-petrucci
+unreleased,Bass amps,Bass 360,Acoustic® 360,,,,,,https://neuraldsp.com/device-list,
+unreleased,Bass amps,Bass Flip-Top Patch,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Bass amps,G400K,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Bass cabinets,410 Bass CL,Ampeg® SVT-410HE 4×10 bass cabinet,,,,,,https://neuraldsp.com/device-list,
+unreleased,Bass cabinets,D410C Darkglass®,Darkglass® D410C loaded with custom Eminence® ceramic drivers,,,,,,https://neuraldsp.com/device-list,
+unreleased,Bass overdrive,Brass Matters,Maestro® Brass Master®,,,,,,https://neuraldsp.com/device-list,
+unreleased,Compressor,Dynamic Comp,MXR® Dynacomp®,,,,,,https://neuraldsp.com/device-list,
+unreleased,Compressor,Hairlow,Bogner® Harlow®,,,,,,https://neuraldsp.com/device-list,
+unreleased,Compressor,Neural Compressor,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Compressor,Super Symmetry,Darkglass® Super Symmetry®,,,,,,https://neuraldsp.com/device-list,
+unreleased,Delay,Multi Tap Delay,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Delay,Multitap,,,,,,,https://neuraldsp.com/device-list,
+unreleased,EQ,Graphic 10 Band,,,,,,,https://neuraldsp.com/device-list,
+unreleased,EQ,Peak/Notch,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar amps,6L6 PWR,Mesa® Boogie® Poweramp,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar amps,BF Super RVB Normal,Fender® Blackface Super Reverb®,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar amps,BF Super RVB Vibrato,Fender® Blackface Super Reverb®,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar amps,British Bass 100 Bright,Marshall® Super Bass 100 Bright,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar amps,British Bass 100 Normal,Marshall® Super Bass 100 Normal,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar amps,British Bass 100 Patch,Marshall® Super Bass 100 Jumpered,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar amps,EV III Green,EVH® 5150® III Green,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar amps,NGL 530 Pre,Engl® 530,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar amps,Sonn Mod T CH1,Sunn® Model T® – Channel One,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar amps,Sonn Mod T CH2,Sunn® Model T® – Channel Two,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar amps,Tweed DLX,Fender® Tweed Deluxe,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar amps,XTC Green,Bogner® Ecstasy,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar amps,XTC Red,Bogner® Ecstasy,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar cabinets,410 Darkglass,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar cabinets,412 Brit 60B BB '77,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar cabinets,412 Zila Cust V30 '12 V1,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar overdrive,Octofuzz,Octa Fuzz®,,,,,,https://neuraldsp.com/device-list,
+unreleased,Guitar overdrive,Round Fuzz Ge,Dallas Arbiter® Fuzz Face®,,,,,,https://neuraldsp.com/device-list,
+unreleased,Modulation,8 Voice Chorus,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Modulation,Tremolo/Panner,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Neural Captures,ADA® MP1® + VHT® Two Fifty Two®,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Neural Captures,Ampeg® SVT® Heritage,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Neural Captures,Tech21® GED2112® (Rack Version),,,,,,,https://neuraldsp.com/device-list,
+unreleased,Other third party IRs,212 Omg Stand CB M65 '18,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Other third party IRs,212 Omg Stand VM65 '18,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Other third party IRs,410 Amped SVT 00s,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Pitch,Analog Octave,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Pitch,Detune,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Pitch,Digital Octave,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Pitch,Drop,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Pitch,Grain Wham,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Pitch,Thicc,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Reverb,Interstellar Reverb,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Reverb,Reverse Reverb,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Reverb,Singularity Reverb,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Reverb,Swell Reverb,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Utility,Slow Gear / Swell,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Wah,British Wah,Vox® Wah,,,,,,https://neuraldsp.com/device-list,
+unreleased,Wah,Crying Bass Wah,Dunlop® Bass Wah,,,,,,https://neuraldsp.com/device-list,
+unreleased,Wah,Fuller’s Bonnie,Fulltone® Clyde,,,,,,https://neuraldsp.com/device-list,
+unreleased,Wah,Guitar Auto Wah,,,,,,,https://neuraldsp.com/device-list,
+unreleased,Wah,MXC404 Wah,MXR® MC404 CAE,,,,,,https://neuraldsp.com/device-list,
+unreleased,Wah,uTron Auto Wah,Mu-Tron®,,,,,,https://neuraldsp.com/device-list,

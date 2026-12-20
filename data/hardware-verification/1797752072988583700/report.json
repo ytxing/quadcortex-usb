@@ -1,0 +1,967 @@
+{
+  "run_id": "1797752072988583700",
+  "started": "2026-12-20T07:34:32+00:00",
+  "tests": [
+    {
+      "name": "build_disabled_outputs_save_recall_full_compare",
+      "passed": true,
+      "result": {
+        "build_result": {
+          "created_at": "2026-12-20T07:34:58+00:00",
+          "name": "SDK Hardware Verify",
+          "position": 255,
+          "folder_key": "/media/p4/Presets/My Presets",
+          "content_recall_verified": true,
+          "confirmation_date_ms": 1797752095643,
+          "final_date_ms": 1797752096112,
+          "allowed_metadata_changes": {
+            "author_name": {
+              "source": "Neural DSP",
+              "saved": "sheena"
+            },
+            "author_id": {
+              "source": "116acc84-4a33-4fb1-9dda-5d6dd69fb64b",
+              "saved": "9ac5b500-8013-4702-ae90-8fb341a14109"
+            },
+            "tags": {
+              "source": [
+                "Guitar",
+                "Clean",
+                "Crunch",
+                "Freeman",
+                "100",
+                "Roope"
+              ],
+              "saved": []
+            }
+          },
+          "staged_factory_name_lost": {
+            "source": "Swiss Knife",
+            "staged": ""
+          },
+          "blocks": 1,
+          "scene_parameters": 1,
+          "backup": {
+            "path": "E:\\Users\\ytxing\\Documents\\ChatGPT\\QUADCORTEX\\data\\snapshots\\1797752082528609600.json",
+            "scope": "working preset, not a whole-device backup"
+          },
+          "save_and_recall_verified": true,
+          "problems": []
+        },
+        "live_pointer": {
+          "folder_key": "/media/p4/Presets/My Presets",
+          "position": 255,
+          "is_factory": false,
+          "is_downloads": false,
+          "downloads_key": "",
+          "is_plugin": false,
+          "plugin_key": ""
+        },
+        "live_scene": 0,
+        "outputs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "inputs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "inspect_problems": [],
+        "inherited_midi_active": [],
+        "test_midi_cleared": [],
+        "recalled_midi_active": [],
+        "recalled_pb_sha256": "f60e490f5688de9b576570f5e9a2a5feee7020b6ee0350317ad52e0615e0ae38"
+      },
+      "restoration": {
+        "ok": true,
+        "cleanup_errors": [],
+        "verification": {
+          "checks": {
+            "preset_exact": true,
+            "snapshot_pb_equal": true,
+            "_require_content": true,
+            "pointer_exact": true,
+            "scene_exact": true,
+            "mode_exact": true,
+            "globals_exact": true
+          },
+          "live_name": "Swiss Knife",
+          "live_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+          "live_pb_bytes": 22694,
+          "pointer": {
+            "folder_key": "/opt/neuraldsp/Factory Library",
+            "position": 38,
+            "is_factory": true,
+            "is_downloads": false,
+            "downloads_key": "",
+            "is_plugin": false,
+            "plugin_key": ""
+          },
+          "scene": 0,
+          "mode": {
+            "mode": 1,
+            "available_modes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "ok": true
+        }
+      }
+    },
+    {
+      "name": "direct_save_full_recalled_protobuf_compare",
+      "passed": true,
+      "result": {
+        "starting_pointer": {
+          "folder_key": "/media/p4/Presets/My Presets",
+          "position": 255,
+          "is_factory": false,
+          "is_downloads": false,
+          "downloads_key": "",
+          "is_plugin": false,
+          "plugin_key": ""
+        },
+        "save_result": {
+          "name": "SDK Hardware Verify",
+          "position": 255,
+          "folder_key": "/media/p4/Presets/My Presets",
+          "replaced": "SDK Hardware Verify"
+        },
+        "working_equals_expected_after_save": false,
+        "expected_pb_sha256": "8ae49b14b81b9abe8c199c79d30d8b12beff85b581ffb959d09a5c4dffb90186",
+        "recalled_pb_sha256": "f0a50418b34d04bae4a16b5d585cf6f0a1de7b776673bb3e520660c4f73267d3",
+        "require_content_saved": true,
+        "independent_normalized_protobuf_equal": true,
+        "allowed_metadata_differences": {
+          "name": {
+            "expected": "SDK Hardware Verify",
+            "recalled": "SDK Hardware Verify"
+          },
+          "date": {
+            "expected": "2026-12-20T07:34:56Z",
+            "recalled": "2026-12-20T07:35:05Z"
+          },
+          "hash": {
+            "expected": "3766171959",
+            "recalled": "3766171959"
+          }
+        },
+        "recalled_pointer": {
+          "folder_key": "/media/p4/Presets/My Presets",
+          "position": 255,
+          "is_factory": false,
+          "is_downloads": false,
+          "downloads_key": "",
+          "is_plugin": false,
+          "plugin_key": ""
+        },
+        "recalled_name": "SDK Hardware Verify",
+        "outputs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "midi_active": [],
+        "factory_detour_pointer": {
+          "folder_key": "/opt/neuraldsp/Factory Library",
+          "position": 38,
+          "is_factory": true,
+          "is_downloads": false,
+          "downloads_key": "",
+          "is_plugin": false,
+          "plugin_key": ""
+        },
+        "factory_stored_equals_original": true,
+        "original_differs_from_stored_factory": false,
+        "differing_fields_vs_stored_factory": []
+      },
+      "restoration": {
+        "ok": true,
+        "cleanup_errors": [],
+        "verification": {
+          "checks": {
+            "preset_exact": true,
+            "snapshot_pb_equal": true,
+            "_require_content": true,
+            "pointer_exact": true,
+            "scene_exact": true,
+            "mode_exact": true,
+            "globals_exact": true
+          },
+          "live_name": "Swiss Knife",
+          "live_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+          "live_pb_bytes": 22694,
+          "pointer": {
+            "folder_key": "/opt/neuraldsp/Factory Library",
+            "position": 38,
+            "is_factory": true,
+            "is_downloads": false,
+            "downloads_key": "",
+            "is_plugin": false,
+            "plugin_key": ""
+          },
+          "scene": 0,
+          "mode": {
+            "mode": 1,
+            "available_modes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "ok": true
+        }
+      }
+    },
+    {
+      "name": "restore_snapshot_from_saved_pointer",
+      "passed": true,
+      "result": {
+        "starting_pointer": {
+          "folder_key": "/media/p4/Presets/My Presets",
+          "position": 255,
+          "is_factory": false,
+          "is_downloads": false,
+          "downloads_key": "",
+          "is_plugin": false,
+          "plugin_key": ""
+        },
+        "restore_result": {
+          "restored": "Swiss Knife",
+          "scene": 0,
+          "saved": false
+        },
+        "verification": {
+          "checks": {
+            "preset_exact": true,
+            "snapshot_pb_equal": true,
+            "_require_content": true,
+            "pointer_exact": true,
+            "scene_exact": true,
+            "mode_exact": true,
+            "globals_exact": true
+          },
+          "live_name": "Swiss Knife",
+          "live_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+          "live_pb_bytes": 22694,
+          "pointer": {
+            "folder_key": "/opt/neuraldsp/Factory Library",
+            "position": 38,
+            "is_factory": true,
+            "is_downloads": false,
+            "downloads_key": "",
+            "is_plugin": false,
+            "plugin_key": ""
+          },
+          "scene": 0,
+          "mode": {
+            "mode": 1,
+            "available_modes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "ok": true
+        }
+      },
+      "restoration": {
+        "ok": true,
+        "cleanup_errors": [],
+        "verification": {
+          "checks": {
+            "preset_exact": true,
+            "snapshot_pb_equal": true,
+            "_require_content": true,
+            "pointer_exact": true,
+            "scene_exact": true,
+            "mode_exact": true,
+            "globals_exact": true
+          },
+          "live_name": "Swiss Knife",
+          "live_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+          "live_pb_bytes": 22694,
+          "pointer": {
+            "folder_key": "/opt/neuraldsp/Factory Library",
+            "position": 38,
+            "is_factory": true,
+            "is_downloads": false,
+            "downloads_key": "",
+            "is_plugin": false,
+            "plugin_key": ""
+          },
+          "scene": 0,
+          "mode": {
+            "mode": 1,
+            "available_modes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "ok": true
+        }
+      }
+    },
+    {
+      "name": "restore_snapshot_at_same_factory_pointer",
+      "passed": true,
+      "result": {
+        "before_pointer": {
+          "folder_key": "/opt/neuraldsp/Factory Library",
+          "position": 38,
+          "is_factory": true,
+          "is_downloads": false,
+          "downloads_key": "",
+          "is_plugin": false,
+          "plugin_key": ""
+        },
+        "restore_result": {
+          "restored": "Swiss Knife",
+          "scene": 0,
+          "saved": false
+        },
+        "verification": {
+          "checks": {
+            "preset_exact": true,
+            "snapshot_pb_equal": true,
+            "_require_content": true,
+            "pointer_exact": true,
+            "scene_exact": true,
+            "mode_exact": true,
+            "globals_exact": true
+          },
+          "live_name": "Swiss Knife",
+          "live_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+          "live_pb_bytes": 22694,
+          "pointer": {
+            "folder_key": "/opt/neuraldsp/Factory Library",
+            "position": 38,
+            "is_factory": true,
+            "is_downloads": false,
+            "downloads_key": "",
+            "is_plugin": false,
+            "plugin_key": ""
+          },
+          "scene": 0,
+          "mode": {
+            "mode": 1,
+            "available_modes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "ok": true
+        }
+      },
+      "restoration": {
+        "ok": true,
+        "cleanup_errors": [],
+        "verification": {
+          "checks": {
+            "preset_exact": true,
+            "snapshot_pb_equal": true,
+            "_require_content": true,
+            "pointer_exact": true,
+            "scene_exact": true,
+            "mode_exact": true,
+            "globals_exact": true
+          },
+          "live_name": "Swiss Knife",
+          "live_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+          "live_pb_bytes": 22694,
+          "pointer": {
+            "folder_key": "/opt/neuraldsp/Factory Library",
+            "position": 38,
+            "is_factory": true,
+            "is_downloads": false,
+            "downloads_key": "",
+            "is_plugin": false,
+            "plugin_key": ""
+          },
+          "scene": 0,
+          "mode": {
+            "mode": 1,
+            "available_modes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "ok": true
+        }
+      }
+    },
+    {
+      "name": "restore_working_explicit_factory_pointer",
+      "passed": true,
+      "result": {
+        "starting_pointer": {
+          "folder_key": "/media/p4/Presets/My Presets",
+          "position": 255,
+          "is_factory": false,
+          "is_downloads": false,
+          "downloads_key": "",
+          "is_plugin": false,
+          "plugin_key": ""
+        },
+        "starting_scene": 3,
+        "target_pointer": {
+          "folder_key": "/opt/neuraldsp/Factory Library",
+          "position": 38,
+          "is_factory": true,
+          "is_downloads": false,
+          "downloads_key": "",
+          "is_plugin": false,
+          "plugin_key": ""
+        },
+        "verification": {
+          "checks": {
+            "preset_exact": true,
+            "snapshot_pb_equal": true,
+            "_require_content": true,
+            "pointer_exact": true,
+            "scene_exact": true,
+            "mode_exact": true,
+            "globals_exact": true
+          },
+          "live_name": "Swiss Knife",
+          "live_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+          "live_pb_bytes": 22694,
+          "pointer": {
+            "folder_key": "/opt/neuraldsp/Factory Library",
+            "position": 38,
+            "is_factory": true,
+            "is_downloads": false,
+            "downloads_key": "",
+            "is_plugin": false,
+            "plugin_key": ""
+          },
+          "scene": 0,
+          "mode": {
+            "mode": 1,
+            "available_modes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "ok": true
+        }
+      },
+      "restoration": {
+        "ok": true,
+        "cleanup_errors": [],
+        "verification": {
+          "checks": {
+            "preset_exact": true,
+            "snapshot_pb_equal": true,
+            "_require_content": true,
+            "pointer_exact": true,
+            "scene_exact": true,
+            "mode_exact": true,
+            "globals_exact": true
+          },
+          "live_name": "Swiss Knife",
+          "live_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+          "live_pb_bytes": 22694,
+          "pointer": {
+            "folder_key": "/opt/neuraldsp/Factory Library",
+            "position": 38,
+            "is_factory": true,
+            "is_downloads": false,
+            "downloads_key": "",
+            "is_plugin": false,
+            "plugin_key": ""
+          },
+          "scene": 0,
+          "mode": {
+            "mode": 1,
+            "available_modes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "ok": true
+        }
+      }
+    },
+    {
+      "name": "restore_working_without_position_preserves_pointer",
+      "passed": true,
+      "result": {
+        "pointer_before_and_after": {
+          "folder_key": "/opt/neuraldsp/Factory Library",
+          "position": 38,
+          "is_factory": true,
+          "is_downloads": false,
+          "downloads_key": "",
+          "is_plugin": false,
+          "plugin_key": ""
+        },
+        "verification": {
+          "checks": {
+            "preset_exact": true,
+            "snapshot_pb_equal": true,
+            "_require_content": true,
+            "pointer_exact": true,
+            "scene_exact": true,
+            "mode_exact": true,
+            "globals_exact": true
+          },
+          "live_name": "Swiss Knife",
+          "live_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+          "live_pb_bytes": 22694,
+          "pointer": {
+            "folder_key": "/opt/neuraldsp/Factory Library",
+            "position": 38,
+            "is_factory": true,
+            "is_downloads": false,
+            "downloads_key": "",
+            "is_plugin": false,
+            "plugin_key": ""
+          },
+          "scene": 0,
+          "mode": {
+            "mode": 1,
+            "available_modes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "ok": true
+        }
+      },
+      "restoration": {
+        "ok": true,
+        "cleanup_errors": [],
+        "verification": {
+          "checks": {
+            "preset_exact": true,
+            "snapshot_pb_equal": true,
+            "_require_content": true,
+            "pointer_exact": true,
+            "scene_exact": true,
+            "mode_exact": true,
+            "globals_exact": true
+          },
+          "live_name": "Swiss Knife",
+          "live_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+          "live_pb_bytes": 22694,
+          "pointer": {
+            "folder_key": "/opt/neuraldsp/Factory Library",
+            "position": 38,
+            "is_factory": true,
+            "is_downloads": false,
+            "downloads_key": "",
+            "is_plugin": false,
+            "plugin_key": ""
+          },
+          "scene": 0,
+          "mode": {
+            "mode": 1,
+            "available_modes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "ok": true
+        }
+      }
+    },
+    {
+      "name": "restore_working_unsaved_factory_staging_name_only",
+      "passed": true,
+      "result": {
+        "source_name": "Swiss Knife",
+        "staged_name": "",
+        "staged_scene": 0,
+        "staged_pointer": {
+          "folder_key": "/opt/neuraldsp/Factory Library",
+          "position": 38,
+          "is_factory": true,
+          "is_downloads": false,
+          "downloads_key": "",
+          "is_plugin": false,
+          "plugin_key": ""
+        },
+        "diff_fields_vs_source": [
+          "name"
+        ],
+        "content_equal_after_name_normalization": true
+      },
+      "restoration": {
+        "ok": true,
+        "cleanup_errors": [],
+        "verification": {
+          "checks": {
+            "preset_exact": true,
+            "snapshot_pb_equal": true,
+            "_require_content": true,
+            "pointer_exact": true,
+            "scene_exact": true,
+            "mode_exact": true,
+            "globals_exact": true
+          },
+          "live_name": "Swiss Knife",
+          "live_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+          "live_pb_bytes": 22694,
+          "pointer": {
+            "folder_key": "/opt/neuraldsp/Factory Library",
+            "position": 38,
+            "is_factory": true,
+            "is_downloads": false,
+            "downloads_key": "",
+            "is_plugin": false,
+            "plugin_key": ""
+          },
+          "scene": 0,
+          "mode": {
+            "mode": 1,
+            "available_modes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "ok": true
+        }
+      }
+    },
+    {
+      "name": "split_equal_endpoints_5_5_on_unused_row",
+      "passed": true,
+      "result": {
+        "cleared_blocks": 14,
+        "route_results": [
+          {
+            "row": 0,
+            "input": 0,
+            "output": 0
+          },
+          {
+            "row": 1,
+            "input": 0,
+            "output": 0
+          },
+          {
+            "row": 2,
+            "input": 0,
+            "output": 0
+          },
+          {
+            "row": 3,
+            "input": 0,
+            "output": 0
+          }
+        ],
+        "row2_before_models": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "row2_before_split_points": [
+          [
+            -1,
+            -1
+          ]
+        ],
+        "row2_split_points": [
+          [
+            5,
+            5
+          ]
+        ],
+        "row2_active_split_points": [
+          [
+            5,
+            5
+          ]
+        ],
+        "row2_splitter_hashes": [
+          10002
+        ],
+        "row2_mixer_hashes": [
+          11000
+        ],
+        "row2_combined_splitter_hashes": [
+          10004
+        ],
+        "row2_models": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "outputs_after": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "restoration": {
+        "ok": true,
+        "cleanup_errors": [],
+        "verification": {
+          "checks": {
+            "preset_exact": true,
+            "snapshot_pb_equal": true,
+            "_require_content": true,
+            "pointer_exact": true,
+            "scene_exact": true,
+            "mode_exact": true,
+            "globals_exact": true
+          },
+          "live_name": "Swiss Knife",
+          "live_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+          "live_pb_bytes": 22694,
+          "pointer": {
+            "folder_key": "/opt/neuraldsp/Factory Library",
+            "position": 38,
+            "is_factory": true,
+            "is_downloads": false,
+            "downloads_key": "",
+            "is_plugin": false,
+            "plugin_key": ""
+          },
+          "scene": 0,
+          "mode": {
+            "mode": 1,
+            "available_modes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "ok": true
+        }
+      }
+    },
+    {
+      "name": "exception_path_restores_original",
+      "passed": true,
+      "result": {
+        "sentinel_raised": true,
+        "sentinel_caught": true,
+        "cleanup_errors": [],
+        "verification": {
+          "checks": {
+            "preset_exact": true,
+            "snapshot_pb_equal": true,
+            "_require_content": true,
+            "pointer_exact": true,
+            "scene_exact": true,
+            "mode_exact": true,
+            "globals_exact": true
+          },
+          "live_name": "Swiss Knife",
+          "live_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+          "live_pb_bytes": 22694,
+          "pointer": {
+            "folder_key": "/opt/neuraldsp/Factory Library",
+            "position": 38,
+            "is_factory": true,
+            "is_downloads": false,
+            "downloads_key": "",
+            "is_plugin": false,
+            "plugin_key": ""
+          },
+          "scene": 0,
+          "mode": {
+            "mode": 1,
+            "available_modes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "ok": true
+        }
+      },
+      "restoration": {
+        "ok": true,
+        "cleanup_errors": [],
+        "verification": {
+          "checks": {
+            "preset_exact": true,
+            "snapshot_pb_equal": true,
+            "_require_content": true,
+            "pointer_exact": true,
+            "scene_exact": true,
+            "mode_exact": true,
+            "globals_exact": true
+          },
+          "live_name": "Swiss Knife",
+          "live_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+          "live_pb_bytes": 22694,
+          "pointer": {
+            "folder_key": "/opt/neuraldsp/Factory Library",
+            "position": 38,
+            "is_factory": true,
+            "is_downloads": false,
+            "downloads_key": "",
+            "is_plugin": false,
+            "plugin_key": ""
+          },
+          "scene": 0,
+          "mode": {
+            "mode": 1,
+            "available_modes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "ok": true
+        }
+      }
+    }
+  ],
+  "restored": true,
+  "snapshot": {
+    "path": "E:\\Users\\ytxing\\Documents\\ChatGPT\\QUADCORTEX\\data\\hardware-verification\\1797752072988583700\\original.json"
+  },
+  "report_path": "E:\\Users\\ytxing\\Documents\\ChatGPT\\QUADCORTEX\\data\\hardware-verification\\1797752072988583700\\report.json",
+  "firmware": {
+    "coros": "4.2.0",
+    "protocol": "4.2",
+    "protocol_verified": true,
+    "device_id": "usb:152a:880a:\\\\?\\hid#vid_152a&pid_880a&rev_0100&mi_05#8&365d4644&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}"
+  },
+  "original_pointer": {
+    "folder_key": "/opt/neuraldsp/Factory Library",
+    "position": 38,
+    "is_factory": true,
+    "is_downloads": false,
+    "downloads_key": "",
+    "is_plugin": false,
+    "plugin_key": ""
+  },
+  "original_scene": 0,
+  "original_mode": {
+    "mode": 1,
+    "available_modes": [
+      0,
+      1,
+      2
+    ]
+  },
+  "original_preset_name": "Swiss Knife",
+  "original_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+  "original_pb_bytes": 22694,
+  "snapshot_consistent": true,
+  "baseline_path": "E:\\Users\\ytxing\\Documents\\ChatGPT\\QUADCORTEX\\data\\hardware-verification\\1797752072988583700\\baseline.json",
+  "test_slot": 255,
+  "test_slot_existed_before": true,
+  "test_slot_name": "SDK Hardware Verify",
+  "global_state_before": {
+    "midi_settings": {
+      "midi_over_usb": true,
+      "midi_channel": 1,
+      "ignore_duplicate_pc": false,
+      "internal_midi_clock_enabled": true,
+      "midi_clock_in_enabled": false,
+      "midi_clock_out": 0,
+      "midi_thru": 0
+    },
+    "tuner": {
+      "action": "UPDATE",
+      "input_port_id": 1,
+      "frequency": 0.0,
+      "mute": true
+    }
+  },
+  "preconditions": {
+    "firmware_4_2_0": true,
+    "protocol_4_2_verified": true,
+    "factory_pointer_slot_38": true,
+    "preset_swiss_knife": true,
+    "scene_0": true,
+    "snapshot_matches_state": true
+  },
+  "restoration": {
+    "ok": true,
+    "cleanup_errors": [],
+    "verification": {
+      "checks": {
+        "preset_exact": true,
+        "snapshot_pb_equal": true,
+        "_require_content": true,
+        "pointer_exact": true,
+        "scene_exact": true,
+        "mode_exact": true,
+        "globals_exact": true
+      },
+      "live_name": "Swiss Knife",
+      "live_pb_sha256": "e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31",
+      "live_pb_bytes": 22694,
+      "pointer": {
+        "folder_key": "/opt/neuraldsp/Factory Library",
+        "position": 38,
+        "is_factory": true,
+        "is_downloads": false,
+        "downloads_key": "",
+        "is_plugin": false,
+        "plugin_key": ""
+      },
+      "scene": 0,
+      "mode": {
+        "mode": 1,
+        "available_modes": [
+          0,
+          1,
+          2
+        ]
+      },
+      "ok": true
+    }
+  },
+  "directory_check": {
+    "other_named_presets_unchanged": true,
+    "changes_except_test_slot": [],
+    "test_slot_final": {
+      "index": 255,
+      "name": "SDK Hardware Verify",
+      "key": "/media/p4/Presets/My Presets/SDK Hardware Verify.pb",
+      "cloud_id": "",
+      "author": "sheena",
+      "version": "4.2.0",
+      "file_version": "",
+      "instrument": 0,
+      "is_readonly": false,
+      "date_ms": 1797752105010
+    },
+    "test_slot_is_readonly": false,
+    "test_slot_name_exact": true
+  },
+  "completed": "2026-12-20T07:35:27+00:00",
+  "checks": {
+    "all_tests_passed": true,
+    "restored_exact": true,
+    "globals_unchanged": true,
+    "other_named_presets_unchanged": true,
+    "final_require_content": true
+  },
+  "passed": true
+}

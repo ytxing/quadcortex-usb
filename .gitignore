@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.qc.lock
+.deps/
+build/
+*.egg-info/
+.build-wheels/
+
+# Local device state, recordings and external datasets
+.qc-opencode-*.jsonl
+rig.json
+tones/
+data/*
+!data/device-models.json
+!data/device-mappings.json
+!data/official-devices.json
+!data/official-devices.csv
+!data/hardware-verification/
+data/hardware-verification/*
+!data/hardware-verification/*/
+data/hardware-verification/*/*
+!data/hardware-verification/*/report.json

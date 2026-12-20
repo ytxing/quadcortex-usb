@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quadcortex-usb"
+version = "0.1.0"
+description = "Python SDK and CLI for direct Quad Cortex USB control and verified CorOS 4.2 workflows"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pyquadcortex==0.40.0",
+    "qc-mcp[midi] @ git+https://github.com/lexasoft123/qc-mcp.git@00132d284c34e5ef472a2559d7c14201005e9982",
+]
+
+[project.optional-dependencies]
+audio = ["numpy>=1.26", "sounddevice>=0.5"]
+
+[project.scripts]
+qc = "qc_tool:cli"
+qc-control = "qc_control:cli"
+
+[tool.setuptools]
+packages = ["quadcortex"]
+py-modules = [
+    "qc_bypass", "qc_catalog", "qc_control", "qc_device", "qc_extended",
+    "qc_extended_build", "qc_render", "qc_tone", "qc_tool",
+]
+
+[tool.setuptools.package-data]
+quadcortex = ["data/*.json", "native/*.dll"]
+
+[tool.unittest]
+start-directory = "tests"

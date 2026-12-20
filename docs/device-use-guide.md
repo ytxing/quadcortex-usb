@@ -1,0 +1,160 @@
+# Device use guide: guitar and bass
+
+This guide applies to both guitar and bass. It is not a list of fixed knob presets. Use the Manual for category and routing semantics, the live ModelRepo for exact parameter names/ranges/tooltips, and Factory presets for placement and scene precedent.
+
+## The three evidence layers
+
+- **Manual:** explains what an AMP, CAB, OVERDRIVE, COMPRESSOR, EQ, MODULATION, DELAY, REVERB, PITCH, FILTER, WAH, SPLITTER, MIXER and UTILITY category means; it also defines rows, side-chain limits, split/mixer behavior and parameter-editor behavior.
+- **Live ModelRepo:** gives the model ID, category, parameter names, ranges, units, steps and skew. Use it for code and numeric conversion.
+- **Factory preset:** shows how the device designers actually place the block and use it in scenes. It is a strong precedent for structure, not proof that the same values suit another instrument.
+
+The Manual does not document every model's complete knob recipe. When a device parameter is called `BLEND`, `MIX`, `ROOM MIX`, `DRY/WET`, or `MIX LAW`, read that exact live model metadata and the block's tooltip rather than treating the words as interchangeable.
+
+## Core signal-chain categories
+
+### Input, gate and noise control
+
+Use an input gate only when the instrument, high-gain chain, wah, fuzz or noisy environment needs it. The Manual states that input blocks expose input gate control and gain, and that red I/O blocks indicate clipping. `Adaptive Gate`, `Simple Gate`, `Utility Gate`, and side-chain gate variants have different control surfaces; use the live parameter list.
+
+Factory patterns:
+
+- Bass often uses `Adaptive Gate` or `Low-High Cut` after the amp/cab path when the goal is controlled low-end noise.
+- Guitar high-gain chains may place a gate before or after drive depending on whether pickup noise or amp hiss is the problem.
+
+Do not gate by habit. Verify that attack, hold, release and range do not remove pick/finger transients.
+
+### Compressor
+
+Compressor blocks control dynamics before or after gain. The live catalog includes mono, stereo and side-chain compressors, with parameters such as threshold/input, ratio, attack, release, makeup, mix and gain reduction.
+
+Use compressor placement by goal:
+
+- Before the amp: even out picking, tighten bass fundamentals, or push a consistent signal into the amp.
+- After the amp/cab: control the complete tone and sustain without changing amp drive as much.
+- Side-chain compressor: duck or control one path from an earlier input/block source; Manual limits side-chain devices to two per row pair.
+- `MIX` on a compressor is parallel compression: blend compressed and dry signal. It is especially useful when preserving bass attack or guitar pick transients.
+
+Factory bass examples use 1176-style, Opto, VCA and Jewel compressors. Factory guitar examples use VCA/Opto/Jewel and scene-specific compressor changes. Treat `MIX=100` as model-specific full processed path, not a universal target.
+
+### Overdrive, distortion and fuzz
+
+Overdrive devices usually expose drive/gain, tone/EQ and level. Bass overdrives are special because they often expose an explicit parallel clean/dirty control:
+
+| Model | Live model ID | Key parameters |
+|---|---:|---|
+| `Douglas MT 3K` | 3000 | DRIVE, GROWL, MIDBOOST, TONE, LEVEL, **BLEND** |
+| `BDDI` | 3001 | **BLEND**, PRESENCE, DRIVE, LEVEL, TREBLE, BASS |
+| `Douglas Vintage MT` | 3006 | DRIVE, ERA, LEVEL, **BLEND** |
+| `Exotic Bass Z Boost` | 3007 | GAIN, BASS, TREBLE, VOLUME |
+
+For these bass overdrives, `BLEND` normally controls the clean/processed balance exposed by that model. It is the main way to add grind while retaining low-end fundamentals. Start from the Factory preset's topology, then adjust blend by ear or measurement for the instrument; do not assume a guitar overdrive's level/tone behavior transfers to bass.
+
+Guitar overdrives and fuzzes may have no blend at all. When there is no blend, preserve clean low end by using a parallel row/splitter or a separate clean path. `Fuzz Pi`, `Soviet Fuzz`, `Green 808`, `Brit Governor`, `Myth Drive`, `Rodent Drive` and model-specific plugin drives are controlled by their own parameter sets.
+
+Use native scene bypass for “drive off/on” scenes. Use blend or gain scene parameters when the scene is meant to move continuously from clean to dirty.
+
+### Amplifier
+
+AMP models are organized as Guitar Amplifier and Bass Amplifier in the live catalog. Common parameters are gain/volume, bass, middle, treble, presence, master/output; bass and special amps add channel, shift, ultra, frequency or built-in EQ controls.
+
+Use amp controls in this order:
+
+1. Choose the amp family and channel for the intended role.
+2. Set gain/master for the basic distortion and headroom.
+3. Set EQ for the instrument and cab.
+4. Set output separately from tone so scene level changes do not silently change saturation.
+5. Use scene-mode parameters only when the musical change needs a continuous amp change.
+
+Bass-specific examples include Brit Bass 50, CA 400+ Ch1/Ch2, Amped Super Valve, Watt Bass Mod and Bassman-derived amps. Guitar examples include Brit Plexi, Brit 2203, US Twin, US Super Reverb and plugin-specific amps.
+
+### Cabinet and IR
+
+CAB blocks are special full-screen editors in the Manual. The live runtime block commonly exposes two mic slots with bypass, IR selector, level, pan/balance, distance, position, phase, grid mode, HPF, LPF and output volume. Factory cabs frequently expose 22 runtime parameters.
+
+Use a cab after an amp unless the chosen topology intentionally uses a DI/parallel path. Use mic position/distance/HPF/LPF to shape the cab; do not compensate every mismatch with a post-EQ. Use `qc.params()` to inspect runtime parameters and `qc.cab()` for the named mic controls.
+
+Bass Factory examples favor 8x10, Bassman 4x10, 2x10 and modern bass cabs. Guitar Factory examples span 1x10, 1x12, 2x12 and 4x12 families. The correct choice depends on the amp, instrument and monitoring output.
+
+### EQ and filters
+
+Use Graphic-9/Bass Graphic-9 for fixed frequency shaping and Parametric-3/Parametric-8 for frequency, Q, gain and filter-type control. `Bass Graphic-9` includes 32 Hz through 5 kHz bands plus HPF/LPF; the general Graphic-9 has a different band map.
+
+Bass practice:
+
+- Use HPF to remove unusable subsonic energy.
+- Control low-mid buildup after choosing amp/cab.
+- Use upper-mid/high bands for pick attack and definition.
+- Keep a clean path when an overdrive path is heavily filtered.
+
+Guitar practice:
+
+- Use low/high cuts after high-gain amp/cab or wet effects when needed.
+- Use parametric cuts to control resonances before increasing presence or treble.
+
+Do not copy EQ numbers between guitar and bass or between different cabs without checking the live model range and the monitoring chain.
+
+### Modulation
+
+Chorus, flanger, phaser, vibe, vibrato and tremolo usually expose `MIX` plus rate/depth/sync/type/output controls. Place modulation after amp/cab for a post-amp studio effect, or before the amp when intentionally changing how the amp reacts.
+
+Factory patterns:
+
+- Guitar: `Strat Ambience`, `Airy Reverbs`, `Swiss Knife` and `Nashville Session` use modulation on dedicated or late paths.
+- Bass: `California Bass 400`, `Duff Bass`, `Triple Bass` and `Snakehair Bassmix` use chorus/modulation as a scene or separate path rather than permanently washing the fundamental.
+
+### Delay
+
+Delay models expose `MIX`, delay time or sync note, feedback, filters/tone, modulation and trails. Use delay late in the chain or on a wet row. Use scene bypass or mix changes for dry/lead/ambient roles. A delay `MIX` is wet/dry balance, not the same semantic as a bass overdrive `BLEND`.
+
+### Reverb
+
+Reverb models expose `MIX`, decay, pre-delay, high/low pass or damping, modulation and trails. Use short Room/Spring for space, Plate/Hall for larger tails, and Shimmer/Cave/large halls for intentional ambient scenes. Filter the reverb return to prevent low-frequency mud, especially on bass.
+
+### Pitch, octave and synth
+
+Pitch controls vary. Poly Octaver (18004) uses DRY/OCT/SUB. Wham (18006) has both MIX and BLEND. Plini Octaver uses DI LEVEL/UP/DOWN. Inspect each control separately. Use them before the amp when the amp should distort the generated octave, or after the amp for a cleaner layered effect. Verify tracking on the actual instrument; bass Factory presets often reserve octave for named scenes rather than leaving it permanently enabled.
+
+### Wah and filter
+
+Use Bass Wah/Bass Auto Wah for bass-specific ranges. Guitar Crying Wah/Bad Horse/Petrucci Wah have different ranges and response. Auto-wah devices expose sensitivity/attack/decay; manually controlled wahs expose position/range/Q. Put wah before drive when you want the amp/drive to react to the sweep; place it later for a cleaner filtered effect.
+
+### Splitter, mixer and utility
+
+The Manual defines splitter/mixer paths: Manual UI rows 1/3 are Path A and 2/4 are Path B. SDK coordinates are 0/2 and 1/3 respectively. Splitter types include Balance, A/B and Crossover; mixer controls include path levels, pans, phase and mixer level. Use a splitter for clean/dirty, high/low, dual amp, or wet/dry designs. Use mixer readback to confirm path levels and phase.
+
+Utilities include Gain, Volume, Doubler, Adaptive Gate, Plugin Blend and Transparent Blend. `Plugin Blend` and `Transparent Blend` have explicit `BLEND` and `BLEND LEVEL`; these are routing/utility blends, not overdrive clean/dirty blends. Always use the parameter name and block category to interpret a blend.
+
+## How to choose a device in practice
+
+1. Search the live ModelRepo by category and name.
+2. Read all parameter names, ranges, units, step names and tooltips.
+3. Check the Manual category section for placement/routing semantics.
+4. Search the live Factory Library for that model and inspect its block order, row, scenes and bypass.
+5. Decide whether the desired change is tonal (continuous parameter), structural (row/split/mixer), or stateful (bypass/scene/stomp).
+6. Build the smallest test recipe, verify the device readback, and use audio measurement if the decision is about sound rather than storage.
+
+## Groundtruth boundary
+
+A parameter called `BLEND` is not automatically a universal clean/dirty knob. For bass overdrive models it commonly expresses the intended clean/processed mix; for utility, pitch, modulation, delay, reverb, cab room mix and compressor mix it has a different signal-flow meaning. The live ModelRepo, Manual category semantics and Factory placement together determine how to use it.
+
+
+## Model-specific blend evidence
+
+| Control | Catalog range | Required interpretation |
+|---|---|---|
+| Douglas MT 3K / BDDI / Douglas Vintage MT BLEND | 0-10, no unit | Clean/processed balance is a model-use interpretation. Confirm processing and endpoints with the exact tooltip or audio. |
+| Compressor MIX | Model-specific, commonly percent | Parallel compression. Inspect exact model endpoints. |
+| Delay/reverb/modulation MIX | Model-specific | Effect blend. Inspect MIX LAW when present. |
+| PCOM Default Cabsim ROOM MIX | 0-100%, hidden | Room contribution. Hidden catalog presence alone does not prove a visible control or working host write. |
+| Plugin Blend / Transparent Blend BLEND | 0-100% | Inspect SOURCE, input selection, BLEND LEVEL and delay together. |
+| Wham MIX / BLEND | Both 0-100% | Read both tooltips to establish their individual signal relationships. |
+
+The SDK parser and cached device-models.json omit XML tooltip attributes. Obtain missing tooltips from raw ModelRepo XML or the device/Cortex Control editor. Record the model/control and actual tooltip before claiming exact semantics.
+
+Factory placement descriptions inherit the raw-evidence limitations in the Factory references. Default scenes, topology and bypass require fresh per-slot exports.
+
+## Manual use by task
+
+Read Input/Output for gain, clipping, routing and phantom-power UI behavior. Inspect live IOSettings and implemented SDK fields for host controls. Read Splitter/Mixer for levels, pans, phase, crossover and merging, then inspect recalled lane controls. Side-chain sources must precede the controlled block, with two side-chain devices per row pair.
+
+Combine compressor/cab Manual semantics with model metadata and runtime parameters. For MIDI check USB/channel/Thru and duplicate-PC settings against CC/PC tables. Tuner CC45 controls visible open/close. Tempo GLOBAL/PRESET host write support requires separate verification. Looper X operations require the documented block/state and CC values. Manual descriptions establish UI and MIDI meanings. Host write claims require an implemented operation with its specific readback or hardware record.
