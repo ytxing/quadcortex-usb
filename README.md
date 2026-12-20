@@ -2,7 +2,7 @@
 
 Control a Quad Cortex through the Python SDK, CLI or Grid Control web console. The project targets CorOS 4.2.0 and includes preset building, catalog search, DI recording and audio rendering.
 
-[SDK API](skills/quadcortex-control/references/api-reference.md) · [Device guide](skills/quadcortex-control/references/device-use-guide.md) · [Tone tuning](skills/quadcortex-control/references/tone-tuning-evidence.md) · [Bass Factory presets](skills/quadcortex-control/references/bass-factory-reference.md) · [Hardware verification](docs/hardware-verification.md)
+[SDK API](skills/quadcortex-control/references/api-reference.md) · [Device guide](skills/quadcortex-control/references/device-use-guide.md) · [Plugin devices](skills/quadcortex-control/references/plugin-devices-reference.md) · [Tone tuning](skills/quadcortex-control/references/tone-tuning-evidence.md) · [Bass Factory presets](skills/quadcortex-control/references/bass-factory-reference.md) · [Hardware verification](docs/hardware-verification.md)
 
 The API distinguishes working-preset edits from device-global settings. Preset edits affect the current working preset until saved. MIDI and I/O settings are global and can persist immediately. A `save` writes the current working preset to a device slot; `build` verifies the live grid, saves to the requested slot, then recalls and verifies it. Device writes are not automatic when entering the context manager.
 

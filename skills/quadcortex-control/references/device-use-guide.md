@@ -1,8 +1,8 @@
 # Device use guide: guitar and bass
 
-> Version scope and source status were recorded on 2026-12-20 in [the skill-wide version inventory](version-status.md). Apply its update reminder when a relevant version or source changes.
+> Version scope and source status were recorded on 2026-12-20; plugin-device candidate guidance was added 2026-12-21, in [the skill-wide version inventory](version-status.md). Apply its update reminder when a relevant version or source changes.
 
-This guide applies to both guitar and bass. It is not a list of fixed knob presets. Use the Manual for category and routing semantics, the live ModelRepo for exact parameter names/ranges/tooltips, and Factory presets for placement and scene precedent.
+This guide applies to both guitar and bass. It is not a list of fixed knob presets. Use the Manual for category and routing semantics, the live ModelRepo for exact parameter names/ranges/tooltips, and Factory presets for placement and scene precedent. For plugin devices, read `plugin-devices-reference.md` for official descriptions and published inventory; on-device plugin preset libraries under `/opt/neuraldsp/Plugins/<plugin>/...` provide additional precedent. If the live devices, on-device Captures and plugins have no suitable candidate, search Cortex Cloud read-only and give the user direct product links to download themselves; see the Cloud fallback section in `SKILL.md`.
 
 ## The three evidence layers
 
@@ -128,10 +128,10 @@ Utilities include Gain, Volume, Doubler, Adaptive Gate, Plugin Blend and Transpa
 
 ## How to choose a device in practice
 
-1. Search the live ModelRepo by category and name.
+1. Search the live ModelRepo by category and name, including the user's installed plugin models (non-factory models carrying `plugin_id`/`sku`) alongside Factory models; do not limit the candidate list to built-in Factory devices.
 2. Read all parameter names, ranges, units, step names and tooltips.
 3. Check the Manual category section for placement/routing semantics.
-4. Search the live Factory Library for that model and inspect its block order, row, scenes and bypass.
+4. Search the live Factory Library for that factory model, or the read-only plugin preset library under `/opt/neuraldsp/Plugins/<plugin>/...` for a plugin model, and inspect its block order, row, scenes and bypass.
 5. Decide whether the desired change is tonal (continuous parameter), structural (row/split/mixer), or stateful (bypass/scene/stomp).
 6. Build the smallest test recipe, verify the device readback, and use audio measurement if the decision is about sound rather than storage.
 

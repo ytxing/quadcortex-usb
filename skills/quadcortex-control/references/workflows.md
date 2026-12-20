@@ -54,6 +54,44 @@ Recall changes active working state and can discard unsaved edits. Snapshot firs
 
 Read `references/tone-tuning-evidence.md` before tuning a tone or rendering audio. Name the claim and acceptance condition first; freeze chain, EQ, compression and drive values before any loudness calibration; choose clips by actual instrument/use and report fallbacks; establish the hottest headroom candidate before applying dominance; reuse one render for LUFS, peak, clipping, centroid and band shares; treat source-preset equality as a prediction until final confirmation; cache anchors only when preset, clip content, duration, sample rate, endpoint/path, firmware and measurement implementation match; re-render only changed scenes or unresolved candidates. Own-DI program loudness is the arithmetic mean of integrated LUFS across reported scene × clip samples and needs at least two clips for a preset-level claim (RHCP John Universal ≈ −26 LUFS on BlackCat DI), with deliberate small scene weights inside a preset (clean −0.5 LU, edge ≈ mean, leads +0.5–0.7 LU, total spread ≤ ~1.5 LU; guideline, not universal target). Put scene trims on the Row Lane Output `VOLUME` (scene-mode, nominally dB-linear; LUFS delta is approximate under gating) via public `qc.set_lane_volume_scenes(...)`, not Compressor OUTPUT. On-device plugin preset libraries (`/opt/neuraldsp/Plugins/...`) are read-only precedent for plugin-owned tones and carry their own row-2 output trims.
 
+## Generic preset workflow tool (`qc_flow.py`) and lean iteration
+
+Checked 2026-12-21 on CorOS 4.2.0 / slot 66 (9C). `qc_flow.py` at the workspace root replaces one-off per-preset scripts; it is recipe- and slot-driven (nothing about a specific preset or slot is hard-coded). Mirrored copies live in `scripts/qc_flow.py` and `scripts/run_qc_retry.ps1` in this skill.
+
+| Subcommand | What it does | Restore / verification |
+|---|---|---|
+| `build --recipe FILE --position N [--folder F] [--out-dir D] [--force]` | `qc.build()` (live grid, scene params, labels, save, recall, full compare), then `post_build_block_params` (capture/asset block params such as capture `VOLUME`), Stomp assignments/labels (a footswitch may own several blocks via `"blocks"`), scene-mode `lane_output.values_db`, a second save/recall/full compare, short `CPULoad` (0.5 s) + `CompilerInhibitedModules`, live slot table readback. Refuses a slot occupied by another preset name unless `--force`. | Snapshots working preset to `<out-dir>/before-build-snapshot.json`; writes `<out-dir>/build-report.json`. |
+| `render --position N --scenes all\|0,1,7\|A,C\|labels --clips ... --seconds S --out-dir D [--stage S] [--tag T]` | Recalls the saved slot first (never renders a stale/staged working clone), stages the USB 5/6 loopback clone, renders one or more clips/scenes, writes LUFS/peak/clipping/centroid/band shares and `summary.json`. | Always recalls saved slot + `require_content` compare in `finally`; retries a missed recall confirmation. |
+| `tune --position N --plan plan.json` | Per-step working-memory edits (`sets: [[row,col,param,value],...]`) and scene bypass flips (`flip: [[row,col],...]`), staged render, restores saved slot. | Same restore/compare pattern as `render`. |
+| `balance --recipe FILE --summary summary.json [--targets=-26.5,...] [--apply]` | Offline: computes `target − measured` from `scene_aggregate` 3-clip means and current `lane_output.values_db`; only scenes present in the summary change. Without `--targets` uses `recipe.lane_output.targets_mean_lufs`. Negative targets need the equals form. | `--apply` rewrites `lane_output.values_db` and its note; does not bump revision. |
+| `verify --recipe FILE --position N [--out FILE]` | Read-only readback: `inspect`, lane trims, Stomp assignments/labels, slot table around the destination, final pointer/scene; optional `readback_checks` dumps scene-mode parameters. | Exits non-zero when checks fail. |
+
+```powershell
+python qc_flow.py build  --recipe tones/jonny-universal.json --position 66 --out-dir data/builds/jonny
+python qc_flow.py render --position 66 --scenes 6 --clips BlackCat_bridge_dyn_medium.wav --seconds 5 --out-dir data/renders-jonny --stage cal
+python qc_flow.py balance --recipe tones/jonny-universal.json --summary data/renders-jonny/cal/summary.json --apply
+python qc_flow.py verify --recipe tones/jonny-universal.json --position 66
+powershell -File run_qc_retry.ps1 -Log data\builds\run.log -Script qc_flow.py -ScriptArgs "verify --recipe tones/jonny-universal.json --position 66"
+```
+
+`run_qc_retry.ps1` (workspace root) wraps any command and retries every 3 s (default 60 attempts) on: another local tool session holding the device lock, missing WASAPI 5+6 endpoints, device not found, CorOS negotiation failure, a missed recall confirmation, an incomplete 4x8 preset read, or a missing model catalog.
+
+Lean iteration rules (frozen design):
+- Build once with provisional trims, render only the changed scenes, `balance --apply`, rebuild, then spot-check only the changed scenes (1 clip for an estimate, 3 clips for delivery). Do not rerun a full 8×3 matrix when only Lane Output trims changed; reuse earlier 3-clip means for untouched scenes as the anchor record. Full 24-render matrix only when structure/EQ/drive changes or at delivery.
+- Headroom: render `BlackCat_bridge_open_strum_max.wav` only on the highest-risk scenes (heavy/Whammy), not all 8.
+- Stomp and Whammy pitch tests are reusable evidence: do not repeat unchanged toggles or the 220 Hz Wham sine check; test only a new/changed switch use.
+- No separate verify/digest pass after a `build` report unless a new readback is needed; `build` already records save/recall/compare, Stomp labels, lane values, slots and compiler state.
+- A single `render` clip costs ~7 s audio wait (0.2 s scene settle + clip + 0.35 s tail + 0.6 s post guard) plus ~5–8 s session/restore/compare; batching scenes+clips in one `render` call avoids paying connect/recall/compare (and the ~1.7 s asset directory preflight in `build`) per clip.
+
+Observed operational pitfalls (2026-12-21):
+- After `list_directory()` (including the capture asset preflight inside `qc.build()`), the next `get_current_preset()` can return an incomplete preset once and raise "Device did not return a complete 4x8 preset". `qc_flow.py build` wraps `qc.preset` with a short retry (`robust_preset`); raw `qc.build()` with asset blocks can fail spuriously at that read.
+- Split/merge geometry: with `splits: [{"row": 2, "start": 0, "end": 6}]` the merge column 6 behaves as the mixer column — a delay block placed at row 2 col 6 stayed in the AC30 branch and was muted by the branch Volume on the heavy branch (render identical to dry heavy). Post-merge blocks must sit at col 7 (or move the merge earlier). Row 3 blocks at cols 0–5 belong to the second branch; col 7 is shared after merge.
+- A missed recall confirmation ("device did not confirm recall") can occur once after a long staged render; retry once before assuming failure (`recall_saved`).
+- `CPULoad` telemetry frequently returns no samples; keep the window short (0.5 s) and rely on `CompilerInhibitedModules` readback.
+- `qc.build()` plus post-build edits (capture params, Stomps, Lane Output) currently needs two save/recall/compare cycles; a single-save custom build is possible future work (not implemented in `qc_flow.py`).
+
+Evidence status: `verify` and `render` were smoke-tested through `qc_flow.py` on slot 66 on 2026-12-21 (verify ok; 3 s render restored saved slot equal, scene A); `balance` was tested offline against a real summary; `build` and `tune` reuse SDK calls already exercised by the validated `jonny_build.py` / `jonny_tune.py` scripts but were not separately re-run through `qc_flow.py` on hardware yet.
+
 ## Shared Web device session
 
 Start the local backend with `python -m web.backend.server --port 8765` and connect its real-device session. `connect_extended()` and the public `quadcortex.connect()` entry point reuse that connected session through `qc_web_client`. The backend owns USB across client exits and browser-tab closure. Use the explicit Disconnect action to release USB. `connect_extended(direct=True)` is reserved for backend ownership or deliberate direct operation. If no connected real-device backend exists, the default entry point uses direct USB.

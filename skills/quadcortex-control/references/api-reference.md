@@ -77,6 +77,24 @@ with connect() as qc:
 
 Verified on the recorded CorOS 4.2.0 unit on 2026-12-20 (direct USB, backend disconnected): `reboot` (value 1) made preset reads fail after 6.4 s and removed the device from USB enumeration; the unit re-enumerated after ~87 s with the same preset, pointer and scene and `power_option=WAKE_UP`. `shutdown` (value 0) also made reads fail and removed the device, and it had not re-enumerated after 32 s (unit observed powered off). `standby` (value 2) read back `power_option=STANDBY` within 0.5 s while status reads still returned the same preset and scene; a host `WAKE_UP` write then returned `power_option=WAKE_UP` within 0.5 s with the same preset, pointer and scene. Save working changes first; after `shutdown` the unit needs its physical power button, and a cold boot can take roughly 30 s to re-enumerate plus negotiation time; after `reboot` allow roughly 1.5 minutes before reconnecting. No shutdown CLI example is included because it would power off a connected unit; use this action only when that is the explicit intent.
 
+## Cloud fallback search (HTTPS, no USB)
+
+When local Factory/plugin devices, on-device Captures, and plugin libraries have no suitable candidate, search Cortex Cloud read-only:
+
+```powershell
+qc-mcp cloud search --json --category captures --query "BD-2" --page 0
+qc-mcp cloud search --json --category presets --query "clean" --page 0
+qc-mcp cloud status --verify --json
+```
+
+Python: `CloudClient().search(category="captures", query="BD-2", page=0, size=20)` (allowed filters include `captureVersion`, `deviceType`, `instrumentType`, `minGain`, `maxGain`, `featured`; `scope="downloaded"` lists download history). Report each candidate with name, author, metadata and a direct link:
+
+- Capture: `https://cloud.neuraldsp.com/cloud/neural-capture/view/<productId>`
+- Preset: `https://cloud.neuraldsp.com/cloud/preset/view/<productId>`
+- Download history pages: `https://cloud.neuraldsp.com/cloud/profile/downloaded-captures`, `https://cloud.neuraldsp.com/cloud/profile/downloaded-presets`
+
+Ask the user to download through Cortex Cloud web and then finish the device-side download on the QC or in Cortex Control. `queue_download` / the web Download icon only set `marked_as_download` on the account; they do not put the item on the device. `qc.list_directory(refresh=True)` / `qc-mcp search_directory(..., refresh=True)` only refresh the USB directory readback after the device sync. No supported operation triggers QC-side cloud download; never send raw `CloudProduct`, `ProcessDownloadsQueue`, or `CloudLogin` messages (they caused the QC to go offline on 2026-12-21).
+
 ## CLI argument shape
 
 All `qc-control` operations take one JSON object through `--args` or `--args @file.json`:
