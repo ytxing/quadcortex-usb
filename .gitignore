@@ -9,6 +9,7 @@ build/
 
 # Local device state, recordings and external datasets
 .qc-opencode-*.jsonl
+.qc-opencode-api.json
 rig.json
 tones/
 data/*
@@ -18,6 +19,9 @@ data/*
 !data/official-devices.csv
 !data/hardware-verification/
 data/hardware-verification/*
-!data/hardware-verification/*/
-data/hardware-verification/*/*
-!data/hardware-verification/*/report.json
+!data/hardware-verification/1797741569312516400/
+!data/hardware-verification/1797752072988583700/
+data/hardware-verification/1797741569312516400/*
+data/hardware-verification/1797752072988583700/*
+!data/hardware-verification/1797741569312516400/report.json
+!data/hardware-verification/1797752072988583700/report.json

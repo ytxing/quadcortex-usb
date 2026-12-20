@@ -187,10 +187,14 @@ def main():
     parser.add_argument("--slot", default="5H")
     parser.add_argument("--out", default="data/renders")
     parser.add_argument("--clips", nargs="+", default=["Mayer - Guitar.wav"])
+    parser.add_argument("--di-dir", default="data/tone3000-di",
+                        help="DI library folder with wav/ and analysis.json (e.g. data/di-own)")
     parser.add_argument("--seconds", type=float, default=7.0)
     parser.add_argument("--scenes", default="ABCDEFGH")
     parser.add_argument("--restore", default="5G")
     args = parser.parse_args()
+    global DI_DIR
+    DI_DIR = (ROOT / args.di_dir).resolve()
     recipe = json.loads((ROOT / args.recipe).read_text(encoding="utf-8"))
     out_dir = (ROOT / args.out).resolve()
     out_dir.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,57 @@
+# Version scope and reference inventory
+
+Recorded on 2026-12-20. This inventory covers the entire `quadcortex-control` skill. Source timestamps below retain their original UTC timezone. Local package versions describe this working checkout. Unreleased source changes also need review when package version numbers stay the same.
+
+## Recorded components and sources
+
+| Component or source | Recorded version or observation | Evidence and scope |
+|---|---|---|
+| Quad Cortex / CorOS | 4.2.0, protocol 4.2 | `docs/hardware-verification.md`, retained hardware reports and the connected-device reads during the 2026-12-20 web verification |
+| Cortex Control | 4.2.0 | Local application identified itself as Quad Cortex Control v4.2.0 during the 2026-12-20 UI inspection |
+| Local Python SDK | `quadcortex-usb` 0.1.0 | `pyproject.toml` and local `.venv` package metadata, with current working-tree extensions |
+| USB/backend dependencies | `pyquadcortex` 0.40.0, `qc-mcp` 0.6.0 | Installed package metadata. `pyproject.toml` pins `qc-mcp` source revision `00132d284c34e5ef472a2559d7c14201005e9982` |
+| User manual | Quad Cortex User Manual 4.2.0 | Archived `docs/quad-cortex-manual-4.2.0.md` and `.html` |
+| Device ModelRepo cache | CorOS 4.2.0, schema 1, 651 models | `data/device-models.json`, `checked_at` 2026-12-19T19:32:04+00:00. Use a fresh live lookup for task-specific IDs and parameters |
+| Published device-list cache | Schema 1, 703 records, latest listed CorOS 4.2.0 | `data/official-devices.json`, `checked_at` 2026-12-19T20:15:41+00:00. `latest_listed_coros` records the versions mentioned by catalog entries. The page has no recorded release version |
+| Factory Library | Observed under CorOS 4.2.0, directory with 256 entries | Historical reference notes and directory cache. Raw exports supporting the structural survey are unavailable |
+| User/imported presets, Captures and IRs | Per-file and per-device observations | `data/reference-presets/`, backups and the live directory. A shared library release version is unknown |
+| Virtual Device Presets | CorOS 4.2.0 / protocol 4.2, two Factory entry loads checked on 2026-12-20 | `data/builds/virtual-device-preset-probe.json`. The reference records the tested models, entry IDs, restoration and remaining limits |
+| Recording and rendering | `sounddevice` 0.5.6, NumPy 2.5.5, local `qc_record_di.py` and `qc_render.py` | 32 own-DI takes, 48 kHz / 24-bit mono, zero clipped samples, and the dated four-scene render matrix. Listening quality and full rendering workflow remain unverified |
+| Web console | Local package 0.1.0, React 19.3.1, Mantine 9.9.1, Vite 8.4.4 | `web/package.json`, `web/pnpm-lock.yaml` and the production build. Browser demo and device reads verified on 2026-12-20. Hardware writes through the web interface remain unverified |
+
+## Every skill reference and its evidence
+
+| Reference | Version scope and evidence to revisit | Corresponding workspace material |
+|---|---|---|
+| `groundtruth.md` | CorOS 4.2.0 source hierarchy, source dates and evidence qualifications | Manual, catalog caches, retained device and hardware records |
+| `api-reference.md` | Local SDK 0.1.0 with CorOS 4.2.0 / protocol 4.2, including working-tree API extensions | `docs/api-reference.md`, `qc_extended.py`, `qc_extended_build.py`, public package and CLI |
+| `device-use-guide.md` | Manual 4.2.0 category/routing semantics, live model metadata and qualified Factory precedent | `docs/device-use-guide.md` |
+| `factory-reference.md` | CorOS 4.2.0 historical Factory survey, with structural details awaiting fresh per-slot verification | `docs/factory-preset-reference.md`, directory cache and future retained exports |
+| `bass-factory-reference.md` | Same Factory survey and evidence limits, applied to bass examples | `docs/bass-factory-reference.md` |
+| `workflows.md` | CorOS 4.2.0 operating guidance derived from qualified Factory observations | SDK behavior, factory references and hardware verification records |
+| `preset-reference.md` | Individual user/imported export provenance and compatibility, with release version unknown | `data/reference-presets/` and task-specific backups |
+| `virtual-device-presets.md` | Manual 4.2.0 and the two-entry hardware probe dated 2026-12-20 | `data/builds/virtual-device-preset-probe.json`, module-preset SDK methods and Scene/Stomp checks |
+| `own-di-recording.md` | Manual 4.2.0 USB channel meanings and dated live recording evidence | `docs/di-recording-plan.md`, `qc_record_di.py`, `qc_render.py`, current `data/di-own` index |
+| `version-status.md` | This component and reference inventory, recorded 2026-12-20 | Skill entrypoint, all reference files, installed copies and matching documentation |
+
+
+## Record review summary
+
+The retained hardware records contain the 16-case acceptance run, an earlier failed/intermediate regression sequence, and the corrected 9-case regression run. Only the final 16/16 and 9/9 runs are current acceptance evidence. Earlier failures are retained as repair history. All final runs report exact restoration of preset content and pointer, scene and global state.
+
+The own-DI index contains 32 takes across the recorded BlackCat pickup and technique combinations. The render matrix uses tones/di-render-4gain.json and records four scene roles without clipping. The matrix shows output order depends on pickup and playing dynamics, so scene trims are recipe-specific.
+
+The Virtual Device Preset evidence covers two Factory module loads and restoration. The web evidence covers simulated HTTP/browser behavior, production build and read-only device integration. It does not cover real-device writes through the browser.
+
+The skill has been updated with these scopes. No firmware, manual, package or ModelRepo revision newer than the recorded CorOS 4.2.0 / SDK 0.1.0 inventory was observed in these records. Historical references to a numbered tone revision are descriptive archive names, not a second project version.
+
+The review also includes `docs/function-coverage-4.2.0.md`, `docs/hardware-verification.md`, the archived manual, README web guidance and the relevant verification scripts. Historical results retain their original firmware and tested-operation scope. Broader compatibility requires corresponding evidence.
+
+## Detecting updates and maintaining copies
+
+During ordinary work, compare available device/app versions, package metadata, source revisions and reference/catalog metadata with the recorded values. For unversioned sources, use their recorded dates, provenance and actual content or behavior changes. A fresh fetch timestamp alone establishes a fetch date. An unavailable source leaves its current upstream status unknown.
+
+On discovering an update or an older-device mismatch, tell the user which recorded value differs and ask whether to review and update the entire skill and its references. Include SDK, manual, model metadata, all preset references, performance controls, audio workflows, web behavior and verification coverage in that offer. Continue unaffected authorized work. Review approval authorizes the documentation review within the user's scope. Device writes and other consequential actions retain their existing authorization requirements.
+
+After an approved review, record the versions actually checked and update affected instructions, examples and verification qualifications together. Keep the repository skill and the installed `~/.agents/skills/quadcortex-control/` and `~/.codex/skills/quadcortex-control/` copies synchronized. Update paired documentation for changed references. Preserve newer unrelated local edits when synchronizing.
+

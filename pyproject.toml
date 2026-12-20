@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "quadcortex-usb"
-version = "0.1.0"
+dynamic = ["version"]
 description = "Python SDK and CLI for direct Quad Cortex USB control and verified CorOS 4.2 workflows"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -24,8 +24,11 @@ qc-control = "qc_control:cli"
 packages = ["quadcortex"]
 py-modules = [
     "qc_bypass", "qc_catalog", "qc_control", "qc_device", "qc_extended",
-    "qc_extended_build", "qc_render", "qc_tone", "qc_tool",
+    "qc_extended_build", "qc_record_di", "qc_render", "qc_tone", "qc_tool", "qc_web_client",
 ]
+
+[tool.setuptools.dynamic]
+version = {attr = "quadcortex.__version__"}
 
 [tool.setuptools.package-data]
 quadcortex = ["data/*.json", "native/*.dll"]

@@ -1,11 +1,19 @@
 ---
 name: quadcortex-control
-description: Operate, inspect, build, verify, and document Quad Cortex presets through the local Python USB SDK. Use when a task involves direct Cortex control, CorOS preset editing, scene/routing/MIDI/I/O changes, or reconciling the local manual, official device list, on-device ModelRepo, and preset references.
+description: Operate, inspect, build, verify, and document Quad Cortex presets through the local Python USB SDK, and record the user's own dry DI takes for tone work. Use when a task involves direct Cortex control, CorOS preset editing, scene/routing/MIDI/I/O changes, recording own DI / 直通干声 / guided playing takes, or reconciling the local manual, official device list, on-device ModelRepo, and preset references.
 ---
 
 # Quad Cortex control
 
 Use this skill as an evidence-led operating guide for the `quadcortex-usb` project in the current workspace. The target workspace contains `qc_extended.py`, `qc_extended_build.py`, `qc_control.py`, `qc_catalog.py`, `data/`, `docs/`, and `tests/`.
+
+## Version tracking and update review
+
+The recorded device scope is CorOS **4.2.0**, protocol **4.2**. The local SDK is `quadcortex-usb` **0.1.0** with `pyquadcortex` **0.40.0** and `qc-mcp` **0.6.0**. The skill and reference inventory was checked on **2026-12-20**. Read [references/version-status.md](references/version-status.md) for component versions, source dates, reference coverage and verification limits.
+
+Compare versions encountered during the task with that record. A newly observed CorOS, protocol, Cortex Control, SDK/dependency, manual, ModelRepo, official catalog or Factory Library revision triggers a reminder asking whether the user wants an overall review and update of this skill and its references. Changed reference files, API behavior or evidence can trigger the same reminder when a source has no version number. Explain the observed change and affected sources. A suitable reminder is “发现版本或资料更新，是否对整个 Quad Cortex skill、全部参考资料和验证记录做一次整体审视更新？” Ask once per newly observed change in the current conversation.
+
+The review covers the skill entrypoint, every reference, corresponding `docs/` files, installed skill copies, SDK/API and parameter conversions, catalogs and preset examples, Scene/Stomp and routing behavior, recording/rendering guidance, the web interface and hardware evidence. Preserve source-specific evidence dates and unknowns. Update recorded compatibility after the corresponding review and verification. The reminder requests a review decision and leaves unaffected authorized work available.
 
 Read only the reference needed for the current branch:
 
@@ -13,9 +21,11 @@ Read only the reference needed for the current branch:
 - Read `references/api-reference.md` before choosing a Python or CLI operation. Read `references/device-use-guide.md` when deciding how a guitar or bass device/category, Blend/Mix parameter, amp/cab/drive/EQ/effect should be used.
 - Read `references/factory-reference.md` when designing from the device Factory Library. Read `references/bass-factory-reference.md` when the instrument or target is bass. Read `references/preset-reference.md` only when the task explicitly asks for user/imported preset precedent.
 - Read `references/workflows.md` before a live edit, build, save, recall, restore, MIDI change, or I/O change.
+- Read `references/own-di-recording.md` when recording the user's own guitar DI / dry takes, guiding a take-by-take playing session with cue beeps, or comparing tone changes against `data/di-own`.
 
 ## Operating sequence
 
+0. Before any tone design, preset tuning, audio rendering, or tone comparison, ask which guitar (and pickup position if relevant) the user is playing. Check the answer against `rig.json` and the DI index `data/di-own/analysis.json`. If the guitar is not on record there, say so plainly and ask whether to record DI calibration takes for it first (`references/own-di-recording.md`). Record newly confirmed guitars/pickup states in `rig.json`.
 1. Identify the evidence branch: manual requirement, official product/model naming, live device capability, preset precedent, or measured hardware behavior. Do not use one source as a substitute for another.
 2. Inspect before editing. Use `qc-control devices`, `qc-control status`, `qc-control params`, `qc-control io_settings`, `qc-control midi_settings`, or `qc-control list_directory` as appropriate. For Python use `with quadcortex.connect() as qc:`.
 3. Snapshot the working preset before a live mutation. Confirm the active preset position and scene. For a multi-operation task, keep the original protobuf snapshot and original pointer until final verification.
@@ -46,10 +56,29 @@ A live control task is complete only when the requested state is read back, any 
 
 ## Maintenance and build inheritance
 
-Skill references are maintained sources. docs/bass-factory-reference.md and docs/device-use-guide.md are synchronized mirrors. docs/factory-preset-reference.md summarizes references/factory-reference.md. Update corresponding copies together.
+Maintain the API map, bass Factory reference and device use guide in `references/`. The corresponding files in `docs/` link here. Offline tests validate CLI examples directly from `references/api-reference.md`. Keep the shorter `docs/factory-preset-reference.md` summary consistent with `references/factory-reference.md`.
 
 Factory structure notes currently lack raw exports and require fresh verification. Snapshot before recall and use restore(snapshot_path) afterward.
 
 build inherits undeclared preset metadata including tempo, volume/pan and preset MIDI Out. Inspect these before construction. Full recall comparison verifies complete constructed state, except that a Factory-pointer save into a user slot may record the narrow CorOS `author_name`/`author_id`/`tags` rewrite while comparing every other field strictly. restore_working is Python-only. restore(path) restores original pointer, unsaved content and scene through Python or CLI. Recall-based restoration at a Factory pointer requires exact content; `RecallPreset` staging of differing unsaved Factory content cannot preserve the preset name.
 
-docs/api-reference.md is a synchronized mirror of references/api-reference.md and supplies portable offline example validation. Update both copies together.
+references/own-di-recording.md is mirrored in the repo skill folder and `~/.agents/skills/quadcortex-control/`; docs/di-recording-plan.md is the repo-facing recording plan. Update mirrors together and keep the technique table consistent with `TECHNIQUES` in `qc_record_di.py`.
+
+
+## Virtual Device Presets and performance controls
+
+Read `references/virtual-device-presets.md` when selecting reusable module settings. During tone design, inspect the compatible module's live Factory Virtual Device Presets as candidate starting settings, then tune for the instrument and signal chain.
+
+Every playable tone must have usable Scene and Stomp configurations. Verify switch assignments, readable names, latching/momentary behavior, and useful parameter values when a previously bypassed effect is enabled. Keep amp/cab routing coherent in both modes. Verify mode readback and all eight scenes, then save, recall and compare the complete preset. Report physical footswitch and listening checks separately when unavailable.
+
+## Current evidence summary
+
+The recorded CorOS 4.2.0 / protocol 4.2 unit passed the complete 16-case hardware acceptance run and the corrected 9-case regression run. The regression covers full preset save/recall comparison, Factory-pointer snapshot restoration, the explicit Factory restore path, the narrow Factory-to-user metadata rewrite, and the unsaved Factory staging name limitation. Each run restored the original preset, pointer, scene and global state. This supports the tested SDK and CLI operations on that unit and firmware.
+
+The web console has offline backend, browser and production-build coverage. Hardware checks established device enumeration, readback and SDK changes reflected in the Web session. Web writes have not received a separate end-to-end hardware acceptance run. Do not claim browser writes as hardware verified.
+
+The own-DI collection contains 32 mono 48 kHz / 24-bit takes with no clipped samples. Current render evidence covers the four-scene di-render-4gain recipe across BlackCat neck, bridge, harmonics and maximum open-strum material. The bridge medium-dynamics run measures A/B/C/D RMS of -33.25/-31.55/-30.49/-28.04 dBFS and shows pickup and playing dynamics change the level order. Use the measurements to guide comparisons, not as a universal loudness target.
+
+The Virtual Device Preset probe verified two Factory loads, VCA Comp Funk Comp and Brit Plexi Clean, with restoration. Other models, user module-preset save/default/delete, global settings presets and sonic results remain unverified.
+
+Known boundaries remain power-cycle persistence, firmware updates, Cloud, full-device backup restore, Capture training, physical pedal calibration, Tuner writes, global I/O writes, external MIDI reception and audio listening evaluation.

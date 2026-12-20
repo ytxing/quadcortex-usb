@@ -9,10 +9,11 @@ QuadCortex = ExtendedQuadCortex
 
 @contextmanager
 def connect(device_id=None):
-    """Open one direct USB-HID session and close it on context exit.
+    """Reuse Grid Control’s active device session or open USB HID directly.
 
     When multiple devices are connected, pass ``device_id`` from
-    :func:`connected_devices`. Opening a session holds the project's USB lock.
+    :func:`connected_devices`. The session owner holds the USB
+    lock. Context exit closes only a directly opened connection.
     On Windows shared access beside Cortex Control requires that the selected QC
     be the only connected unit; with multiple units the app must release HID.
     """

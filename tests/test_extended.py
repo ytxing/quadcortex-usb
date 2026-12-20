@@ -302,7 +302,7 @@ class ExtendedTests(unittest.TestCase):
         self.assertGreater(len(official["records"]), 100)
         with self.assertRaises(ValueError): DeviceCatalog.model("Graphic-9")
         self.assertIn("params", DeviceCatalog.model(4002))
-        with tempfile.TemporaryDirectory() as directory, patch("quadcortex.catalog.DATA", Path(directory)):
+        with tempfile.TemporaryDirectory() as directory, patch("qc_catalog.DATA", Path(directory)):
             self.assertGreater(len(DeviceCatalog.official_devices()["records"]), 100)
 
     def test_tuner_writes_require_hidden_state_opt_in(self):
@@ -616,7 +616,7 @@ class ExtendedTests(unittest.TestCase):
         import json
         import re
         import qc_control
-        reference = Path(__file__).resolve().parents[1] / "docs" / "api-reference.md"
+        reference = Path(__file__).resolve().parents[1] / "skills/quadcortex-control/references/api-reference.md"
         examples = re.findall(r"qc-control (\w+) --args '([^']+)'", reference.read_text(encoding="utf8"))
         self.assertGreaterEqual(len(examples), 3)
         for action, arguments in examples:

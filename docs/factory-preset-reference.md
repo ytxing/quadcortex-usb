@@ -2,6 +2,8 @@ Historical summary. Raw Factory exports and matching structural report are unava
 
 # Factory preset reference on the connected Quad Cortex
 
+> Version scope and source status were recorded on 2026-12-20 in [the skill-wide version inventory](../skills/quadcortex-control/references/version-status.md). Apply its update reminder when a relevant version or source changes.
+
 The directory cache records a Factory Library on CorOS 4.2.0. It contains one factory folder, `/opt/neuraldsp/Factory Library`, with 256 preset files. The survey and restoration lack retained raw evidence. All structure descriptions below are historical unverified notes. Directory identity evidence is data/directories/e808732a47f9418ffbbb.json.
 
 Selected structure:

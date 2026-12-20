@@ -1,5 +1,7 @@
 # SDK API map
 
+> Version scope and source status were recorded on 2026-12-20 in [the skill-wide version inventory](version-status.md). Apply its update reminder when a relevant version or source changes.
+
 ## Read-only inspection
 
 ```python

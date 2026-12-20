@@ -281,8 +281,14 @@ def same_value(actual, expected):
 
 
 @contextmanager
-def connect_extended(device_id=None):
+def connect_extended(device_id=None, *, direct=False):
     """Select a physical unit and negotiate its CorOS protocol generation."""
+    if not direct:
+        from qc_web_client import connected_backend
+        remote = connected_backend(device_id)
+        if remote is not None:
+            yield remote
+            return
     with device_lock():
         devices = backend.list_devices()
         if device_id is None:

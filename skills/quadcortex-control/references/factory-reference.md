@@ -1,5 +1,7 @@
 # Factory preset reference
 
+> Version scope and source status were recorded on 2026-12-20 in [the skill-wide version inventory](version-status.md). Apply its update reminder when a relevant version or source changes.
+
 This file uses only the connected device's **Factory Library** as preset precedent. It does not treat `data/reference-presets/*.json` as factory groundtruth. Those files are user/imported/reference exports and remain useful only when a task explicitly asks for non-factory examples.
 
 ## How the factory evidence was collected

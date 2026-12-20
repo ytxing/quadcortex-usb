@@ -1,5 +1,7 @@
 # Cortex 实际验收
 
+> Version scope and source status were recorded on 2026-12-20 in [the skill-wide version inventory](../skills/quadcortex-control/references/version-status.md). Apply its update reminder when a relevant version or source changes.
+
 以连接的完整尺寸 Quad Cortex、CorOS 4.2.0、协议 4.2 做了实际 USB 写入和回读：
 
 - 完整验收：**16/16 通过**，记录在 `data/hardware-verification/1797741569312516400/report.json`，当时离线回归为 20/20；脚本为 `tests/hardware_verify.py`。

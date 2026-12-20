@@ -1,5 +1,7 @@
 # Device use guide: guitar and bass
 
+> Version scope and source status were recorded on 2026-12-20 in [the skill-wide version inventory](version-status.md). Apply its update reminder when a relevant version or source changes.
+
 This guide applies to both guitar and bass. It is not a list of fixed knob presets. Use the Manual for category and routing semantics, the live ModelRepo for exact parameter names/ranges/tooltips, and Factory presets for placement and scene precedent.
 
 ## The three evidence layers
@@ -132,6 +134,16 @@ Utilities include Gain, Volume, Doubler, Adaptive Gate, Plugin Blend and Transpa
 4. Search the live Factory Library for that model and inspect its block order, row, scenes and bypass.
 5. Decide whether the desired change is tonal (continuous parameter), structural (row/split/mixer), or stateful (bypass/scene/stomp).
 6. Build the smallest test recipe, verify the device readback, and use audio measurement if the decision is about sound rather than storage.
+
+## Block gain staging and toggle consistency
+
+Set each block's own gain/output/mix so bypassing or engaging that block changes the preset output loudness only modestly (aim for roughly 1 LU or less where the block's job allows it). Do not hide a large block-level boost or drop behind the final Graphic-9 OUTPUT, preset Volume, or another master/output trim. A final trim is for small residuals after block gain staging, not for making a quiet Fuzz or a hot Capture usable.
+
+Measure block loudness consistency with an own-DI render of the same phrase with the block active and bypassed in the same scene (compare integrated LUFS and active RMS, plus centroid/band shares when the block also changes tone). A Stomp footswitch toggles scene-local bypass, so test every scene/context where that switch may be pressed; a block that behaves correctly only in its default scene is not gain-staged.
+
+- When a block's output sounds worse adjusted (for example, changing a Capture's VOLUME changes how hard the following amp is driven, or raising a Fuzz output changes its saturation), leave that tone-defining control at its best-sounding value and place the level correction in the next neutral stage (an amp's OUTPUT before a linear cab/IR, or another transparent post stage), not in the final output trim.
+- When clean and lead branches have very different natural loudness, balance the branches at their own amp OUTPUT stages (per scene or per branch) and keep the final Graphic-9 OUTPUT flat; otherwise a Stomp switch or scene change inherits a master trim that only matched the other branch.
+- Check every effect that can be switched in Stomp mode (compressor, DS2/capture, Fuzz, Chorus, Delay, Room, EQ) both on and off. Measured examples from the 2026-12-20 RHCP John Universal analysis: lowering DS2 Capture VOLUME by 6 dB lowered final output only 0.82 LUFS and moved centroid +70 Hz (bypassing Fuzz Pi in Fuzz Lead made it 2.56 dB RMS louder; changing Fuzz VOLUME 6.5 to 4.0 cost 3.94 dB RMS); the cabinets' +6 dB OUTPUT VOLUME changed A/E output by about 5.8-6.0 dB when reset to 0 dB. Correct these at the block stage that owns the gain, not with per-scene final output trims.
 
 ## Groundtruth boundary
 

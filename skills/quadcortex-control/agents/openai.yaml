@@ -1,7 +1,7 @@
 interface:
   display_name: "Quad Cortex Control"
-  short_description: "Operate and verify Quad Cortex presets"
-  default_prompt: "Use $quadcortex-control to inspect, edit, or verify a Quad Cortex preset with grounded manual and device evidence."
+  short_description: "Operate, verify, and record Quad Cortex presets and DI"
+  default_prompt: "Use $quadcortex-control to inspect, edit, or verify a Quad Cortex preset, or record dry DI takes, with grounded manual and device evidence."
 
 policy:
   allow_implicit_invocation: true

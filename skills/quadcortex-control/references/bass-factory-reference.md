@@ -2,6 +2,8 @@ Evidence status: raw Factory preset exports and the matching structural investig
 
 # Bass Factory preset reference
 
+> Version scope and source status were recorded on 2026-12-20 in [the skill-wide version inventory](version-status.md). Apply its update reminder when a relevant version or source changes.
+
 This reference uses only the connected device's `/opt/neuraldsp/Factory Library` on CorOS 4.2.0. The directory contains 256 factory files; 26 names contain bass (case-insensitive), and 49 directory records have instrument=2. The selected samples below come from historical survey notes. Their recalled structures and original-state restoration have no retained raw evidence. Reverify each structure before use.
 
 ## Representative bass presets

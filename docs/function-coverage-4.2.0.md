@@ -1,5 +1,7 @@
 # CorOS 4.2.0 功能核对
 
+> Version scope and source status were recorded on 2026-12-20 in [the skill-wide version inventory](../skills/quadcortex-control/references/version-status.md). Apply its update reminder when a relevant version or source changes.
+
 最新硬件验收见 [hardware-verification.md](hardware-verification.md)：本轮 16 项控制/存储实测通过，20 项离线回归通过。下表“本轮未实测”中与该验收清单重叠的旧说明，以验收记录为准；未列入硬件验收的功能仍不能外推为实测支持。
 
 核对日期为 2026 年 12 月 20 日。依据为本地 `quad-cortex-manual-4.2.0.md`、本机已安装的 `pyquadcortex 0.40.0` 源码，以及当前项目的代码和已有实测记录。
@@ -33,7 +35,7 @@ SDK 包将数据写到源码树 `data/`，或安装后当前 OS 的用户数据�
 | 箱体完整编辑 | `cab(row,column,mic,position,distance,pan,microphone,level_raw)` 与运行时参数表 | ModelRepo 继承解析为常用箱体参数补出名称；当前连接设备返回 22 个运行时参数。常用项可按设备实际命名编辑，其余动态参数按索引编辑。SDK 本轮硬件验证只读。 |
 | 参数真实单位与旋钮曲线 | 库提供 `Parameter.to_normalized` / `set_param(real=...)`，项目对部分旋钮使用测得的 raw 值 | 全设备的 dB、频率、时间、增益旋钮尚未逐项校准。库的线性范围转换无法替代实际 taper，当前配方中的校准值只适用于已测的控件。参数回读一致只能确认存储值，不能确认音频效果正确。 |
 | 四行网格、并联、多输入输出 | `qc_extended_build` 支持四行坐标、路由和 split geometry | 核对目前覆盖指定行/口及拆分点；没有自动设计 sidechain/mixer 结构。离线测试使用合成数据，未在硬件上构建新 preset。 |
-| 已购插件模型、Neural Capture、IR 的配方构建 | `build` 可选择目录里的模型、Capture V1/V2 与 IR | 预检资产 key 并在清空 live grid 前确认设备已有且名称不冲突；需要手工提供设备目录 key。代码已实现、测试离线。 |
+| 已购插件模型、Neural Capture、IR 的配方构建 | `build` 可选择目录里的模型、两代 Capture 与 IR | 预检资产 key 并在清空 live grid 前确认设备已有且名称不冲突；需要手工提供设备目录 key。代码已实现、测试离线。 |
 | 常用设备参数预设 | `presets`, `load_device_preset`, `save_device_preset`, `load_settings_preset` | Virtual Device 和 Global EQ/I/O Settings preset 的列出/载入/保存入口存在。单个块参数保存与设备实际回读尚未在本机逐项实测；编辑、试用和删除工作流不完整。 |
 | 对现有音色进行单参数微调 | `qc-control params/set/bypass/undo/save` | 参数 API 与 CLI 已提供；参数回读一致不证明声音符合预期。 |
 | 构建中断后的恢复 | `snapshot`, `restore`, `build` | 新的多行构建在保存前错误时尝试恢复原工作 preset；保存请求发出后不会盲目恢复/重试，需检查 slot 状态。快照仅含当前 working preset，非整机备份。 |
@@ -64,7 +66,7 @@ SDK 包将数据写到源码树 `data/`，或安装后当前 OS 的用户数据�
 | Setlist、目录和批量管理，1426–1664 行 | `list_directory`, `save`, `build`, `assets` | 可读取设备目录并指定保存 folder/position；还缺 Setlist 新建/删除/复制、批量移动/收藏、Capture/IR 嵌套文件夹和链接管理。原 `qc slots/build` 命令仍固定使用 My Presets。 |
 | Capture 与 IR 库，1488–1538 行 | 可列出并加载设备已有的 Capture / IR | 从电脑导入 WAV、管理库文件和传输文件的完整流程缺失。|
 | 插件 XML 导入及附带 IR，2822–2848 行 | 无完整导入工作流 | 不能把桌面插件 XML 及其关联 IR 直接交给当前工具导入。 |
-| Neural Capture V1/V2 创建，1666–1812、2728–2820 行 | 有状态/对话消息与已有 Capture 加载 | 缺少校准、录制、训练、A/B、保存的完整工作流。V2 包含云端训练依赖。`show_capture_dialog` 本身不能完成 Capture。 |
+| 两代 Neural Capture 创建，1666–1812、2728–2820 行 | 有状态/对话消息与已有 Capture 加载 | 缺少校准、录制、训练、A/B、保存的完整工作流。第二代需要云端训练。`show_capture_dialog` 本身不能完成 Capture。 |
 | 本地整机备份恢复，2850–2878 行 | schema 有 `LocalBackup`，没有完整客户端实现 | 当前快照只包含单个 preset，缺少全部 Presets、Captures、IR、Setlists 和配置的备份恢复。 |
 | Cortex Cloud、账户、下载上传、云备份，2415–2425 行及第 5/11 章 | schema 有部分消息，库没有完整服务客户端 | 当前项目没有 Cloud 登录、检索、下载上传或云备份恢复。 |
 | 插件许可证管理，1816–1866 行 | 可读目录中的插件条目；schema 有 `License` | 缺少账户关联、授权、安装和状态管理流程，目录里出现条目不能证明已授权。 |

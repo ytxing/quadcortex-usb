@@ -1,4 +1,1 @@
-pyquadcortex==0.40.0
-qc-mcp[midi] @ git+https://github.com/lexasoft123/qc-mcp.git@00132d284c34e5ef472a2559d7c14201005e9982
-numpy>=1.26
-sounddevice>=0.5
+-e .[audio]
