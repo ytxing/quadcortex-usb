@@ -35,6 +35,8 @@ with connect_extended() as qc:
 
 This example requires model 1093 at row 0 column 5. Inspect the working grid before choosing coordinates. IDs are returned strings and are device observations. `load_device_preset(row, column, preset_id)` checks the entry against the target block's model. Its returned parameter dictionary alone does not verify the complete edit. Inspect every stored scene value because `display` can describe scene zero.
 
+Observed 2026-12-20: all 21 `Archetype: John Mayer X` plugin models (amps, cabs, overdrives, compressor, delays, tremolo, reverbs, filter) return only one factory entry, named `Neural DSP® Default`. Query one representative model before iterating all models; for plugin-owned tone precedent, use the on-device plugin preset library instead (`references/tone-tuning-evidence.md`).
+
 For construction, load the chosen module preset before applying final per-scene values, bypass states and expression settings. Compare all eight scenes afterward. Persist retained changes with the enclosing user preset's save and complete recall comparison. The JSON builder currently has no module-preset loading step. Apply it explicitly before final tuning and retain the resulting values.
 
 `save_device_preset(row, column, name, default=False)` creates a reusable module entry. Setting a default affects later device insertion and parameter reset. Saving, default changes, rename and deletion were outside this probe.

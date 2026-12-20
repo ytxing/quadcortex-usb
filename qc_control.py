@@ -14,7 +14,7 @@ ACTIONS = (
     "build", "restore", "io", "global_eq", "stomp", "midi_out", "undo", "tempo",
     "set_scene", "set_default_scene", "scene_label", "copy_scene", "mode", "expression", "expression_bypass", "stomp_label", "tuner",
     "tempo_settings", "set_tempo_param", "tempo_option", "io_settings",
-    "midi_pc", "list_directory",
+    "midi_pc", "list_directory", "read_save_folder", "set_lane_volume_scenes", "power",
 )
 
 

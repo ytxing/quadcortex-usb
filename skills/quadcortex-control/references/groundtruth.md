@@ -12,6 +12,7 @@ Use the source that answers the question. Keep these layers separate.
 | Live directory | `qc.list_directory(refresh=True)` / transport `File READ` | Existing preset, Capture, and IR files and their exact keys/names | That a key can be used on another unit or that an asset sounds appropriate |
 | Preset precedent | `data/reference-presets/*.json`, backups, build reports | How existing presets actually use blocks, routes, scene modes, bypass, tempo, and default scenes | Official intent, safety, or universal best practice |
 | Hardware evidence | `data/hardware-verification/*/report.json`, `data/bypass-probe.json`, fresh readback | What this unit accepted and what was restored at a particular time | Behavior after power cycle, other firmware, audio quality, or other devices |
+| Own-DI render measurement | `data/renders-*/`, `data/renders-mayer/`, measurement scripts and `references/tone-tuning-evidence.md` | Measured loudness (LUFS/RMS/peak/clipping/crest) and spectrum (centroid/band shares) of a specific recipe, DI clip, guitar and firmware | Subjective sound quality, listening preference, or a universal loudness target for other guitars/rigs; render evidence covers only the clips actually rendered |
 
 ## Reconciliation rules
 

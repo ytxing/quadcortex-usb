@@ -180,6 +180,52 @@ class VerifiedTransport(QuadCortex):
             return result
 
 
+_DIRECTORY_KINDS = ("presets", "irs", "captures")
+
+
+def _require_directory(directory):
+    if not isinstance(directory, dict):
+        raise RuntimeError("Device directory readback is not an object")
+    for kind in _DIRECTORY_KINDS:
+        folders = directory.get(kind)
+        if not isinstance(folders, list):
+            raise RuntimeError(f"Device directory readback is missing {kind}")
+        for folder in folders:
+            if (not isinstance(folder, dict) or not isinstance(folder.get("files"), list)
+                    or not isinstance(folder.get("key"), str)):
+                raise RuntimeError(f"Device directory readback has an incomplete {kind} folder")
+            for item in folder["files"]:
+                if (not isinstance(item, dict) or not isinstance(item.get("key"), str)
+                        or not isinstance(item.get("name"), str)):
+                    raise RuntimeError(f"Device directory readback has an incomplete {kind} file")
+
+
+def _valid_directory(directory):
+    try:
+        _require_directory(directory)
+    except RuntimeError:
+        return False
+    return True
+
+
+def _directory_identity(directory):
+    folders, entries = set(), set()
+    for kind in _DIRECTORY_KINDS:
+        for folder in directory[kind]:
+            folders.add((kind, folder["key"]))
+            for item in folder["files"]:
+                entries.add((kind, folder["key"], item.get("index"),
+                             item.get("key"), item.get("name")))
+    return folders, entries
+
+
+def _directory_missing(previous, candidate):
+    """Count cached folders/files absent from a candidate listing (not just sizes)."""
+    old_folders, old_entries = _directory_identity(previous)
+    new_folders, new_entries = _directory_identity(candidate)
+    return len(old_folders - new_folders) + len(old_entries - new_entries)
+
+
 def plain(message):
     return MessageToDict(message, preserving_proto_field_name=True)
 
@@ -356,6 +402,27 @@ class ExtendedQuadCortex:
         if value is None:
             raise RuntimeError(f"No {message} state received")
         return plain(value)
+
+    _POWER_OPTIONS = {"shutdown": "SHUTDOWN", "reboot": "REBOOT", "standby": "STANDBY"}
+
+    def power(self, action):
+        """Send the device power command (GeneralSettings.power_option).
+
+        The device treats power_option as a command rather than a setting.
+        Shutdown and reboot are not acknowledged; standby is reported back as a
+        GeneralSettings push. Host-triggered power commands have offline tests
+        only in this project; save working changes before calling.
+        """
+        if not isinstance(action, str) or action not in self._POWER_OPTIONS:
+            raise ValueError("action must be shutdown, reboot or standby")
+        cls = P.message_class("GeneralSettings")
+        enum = cls.DESCRIPTOR.fields_by_name["power_option"].enum_type
+        value = enum.values_by_name[self._POWER_OPTIONS[action]].number
+        message = cls(action=P.ACTION["UPDATE"], request_id=self.transport.next_request_id())
+        message.power_option = value
+        self.transport.send("GeneralSettings", message)
+        return {"action": action, "power_option": int(value), "acknowledged": False,
+                "scope": "device power command; save working changes first"}
 
     def set_scene(self, scene):
         if type(scene) is not int or not 0 <= scene < 8:
@@ -712,12 +779,59 @@ class ExtendedQuadCortex:
         device_id = self.transport.device_id
         key = hashlib.sha256(str(device_id).encode()).hexdigest()[:20]
         path = DATA / "directories" / f"{key}.json"
-        if refresh or not path.exists():
+        previous = None
+        if path.exists():
+            try:
+                previous = json.loads(path.read_text(encoding="utf-8"))["directory"]
+            except (OSError, ValueError, KeyError, TypeError):
+                previous = None
+        if not _valid_directory(previous):
+            previous = None
+        if refresh or previous is None:
             result = self.transport.list_directory()
+            _require_directory(result)
+            if previous is not None:
+                # transport.list_directory ends the File READ stream after a quiet
+                # gap, which can truncate a listing. Missing cached identities may
+                # also be a legitimate deletion or rename, and equal counts do not
+                # prove completeness. Confirm with one wider quiet window; accept a
+                # stable result, and keep the richer result if the retry recovers more.
+                missing = _directory_missing(previous, result)
+                for _ in range(2):
+                    if missing == 0:
+                        break
+                    time.sleep(0.5)
+                    retry = self.transport.list_directory(quiet_ms=5000)
+                    _require_directory(retry)
+                    retry_missing = _directory_missing(previous, retry)
+                    if retry_missing < missing:
+                        result, missing = retry, retry_missing
+                    elif retry_missing == missing:
+                        break
             snapshot = {"checked_at": now(), "device_id": device_id, "directory": result}
             write_json(path, snapshot)
             return result
-        return json.loads(path.read_text(encoding="utf-8"))["directory"]
+        return previous
+
+    def read_save_folder(self, folder=USER_FOLDER):
+        """Read the live verified 256-slot table of a writable setlist folder (read-only)."""
+        if not isinstance(folder, str) or not folder:
+            raise ValueError("folder must be a non-empty setlist folder key")
+        return self.transport._read_save_folder(folder)
+
+    def set_lane_volume_scenes(self, row, changes, *, expected=None):
+        """Set scene-mode Row Lane Output VOLUME; transport validates, checks expected and reads back."""
+        if isinstance(changes, dict):
+            normalized = {}
+            for scene, value in changes.items():
+                if isinstance(scene, str):
+                    try:
+                        scene = int(scene)
+                    except ValueError:
+                        pass
+                normalized[scene] = value
+            changes = normalized
+        return self.transport.set_lane_volume_scenes(row, changes, expected=expected)
 
     def telemetry(self, message="CPULoad", seconds=1.0):
         if message not in {"CPULoad", "IOMeter", "GridModelMeter"} or not 0 < seconds <= 10:

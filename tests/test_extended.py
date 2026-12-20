@@ -305,6 +305,126 @@ class ExtendedTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory, patch("qc_catalog.DATA", Path(directory)):
             self.assertGreater(len(DeviceCatalog.official_devices()["records"]), 100)
 
+    def test_power_sends_validated_general_settings_command(self):
+        transport = Mock()
+        transport.next_request_id.return_value = 77
+        qc = ExtendedQuadCortex(transport)
+        for action, value in {"shutdown": 0, "reboot": 1, "standby": 2}.items():
+            transport.send.reset_mock()
+            result = qc.power(action)
+            self.assertEqual(result["action"], action)
+            self.assertEqual(result["power_option"], value)
+            self.assertFalse(result["acknowledged"])
+            transport.send.assert_called_once()
+            command, message = transport.send.call_args.args
+            self.assertEqual(command, "GeneralSettings")
+            self.assertEqual(message.action, P.ACTION["UPDATE"])
+            self.assertEqual(message.request_id, 77)
+            self.assertEqual(int(message.power_option), value)
+        transport.send.reset_mock()
+        for bad in ["wake_up", "SHUTDOWN", "", None, 0, ["shutdown"]]:
+            with self.subTest(action=bad), self.assertRaises(ValueError):
+                qc.power(bad)
+        transport.send.assert_not_called()
+
+    def test_read_save_folder_is_public_and_validates_folder(self):
+        transport = Mock()
+        records = [{"index": i} for i in range(256)]
+        transport._read_save_folder.return_value = records
+        qc = ExtendedQuadCortex(transport)
+        self.assertEqual(qc.read_save_folder("/media/p4/Presets/My Presets"), records)
+        transport._read_save_folder.assert_called_once_with("/media/p4/Presets/My Presets")
+        for bad in ["", None, 1]:
+            with self.subTest(folder=bad), self.assertRaises(ValueError):
+                qc.read_save_folder(bad)
+
+    def test_list_directory_retries_truncated_stream_and_keeps_cache_on_bad_shape(self):
+        def folder(files):
+            return {"key": "f", "name": "My Presets", "is_factory": False, "is_downloads": False,
+                    "is_user_default": False, "files": files}
+        files = [{"index": i, "name": f"p{i}", "key": f"k{i}"} for i in range(4)]
+        complete = {"presets": [folder(files)], "irs": [], "captures": []}
+        truncated = {"presets": [folder(files[:1])], "irs": [], "captures": []}
+        with tempfile.TemporaryDirectory() as directory, patch("qc_extended.DATA", Path(directory)):
+            transport = Mock(device_id="dev")
+            transport.list_directory.side_effect = [complete, truncated, complete]
+            qc = ExtendedQuadCortex(transport)
+            self.assertEqual(qc.list_directory(refresh=True), complete)
+            self.assertEqual(qc.list_directory(refresh=True), complete)
+            self.assertEqual(transport.list_directory.call_count, 3)
+            self.assertEqual(transport.list_directory.call_args_list[2].kwargs, {"quiet_ms": 5000})
+            self.assertEqual(qc.list_directory(), complete)
+            transport.list_directory.side_effect = None
+            transport.list_directory.return_value = {"presets": "broken"}
+            with self.assertRaisesRegex(RuntimeError, "incomplete|missing|not an object"):
+                qc.list_directory(refresh=True)
+            self.assertEqual(qc.list_directory(), complete)
+
+    def test_list_directory_recovers_from_corrupt_cache_and_accepts_real_changes(self):
+        import hashlib
+
+        def folder(files):
+            return {"key": "f", "name": "My Presets", "is_factory": False, "is_downloads": False,
+                    "is_user_default": False, "files": files}
+        files = [{"index": i, "name": f"p{i}", "key": f"k{i}"} for i in range(4)]
+        complete = {"presets": [folder(files)], "irs": [], "captures": []}
+        deleted = {"presets": [folder(files[:3])], "irs": [], "captures": []}
+        replaced = {"presets": [folder(files[:2] + [{"index": 3, "name": "new", "key": "k9"}])],
+                    "irs": [], "captures": []}
+        with tempfile.TemporaryDirectory() as directory, patch("qc_extended.DATA", Path(directory)):
+            transport = Mock(device_id="dev")
+            transport.list_directory.return_value = complete
+            qc = ExtendedQuadCortex(transport)
+            self.assertEqual(qc.list_directory(), complete)
+            cache = Path(directory) / "directories" / (
+                hashlib.sha256(b"dev").hexdigest()[:20] + ".json")
+            for corrupt in ["{broken", "[]", '{"directory": {"presets": "broken"}}',
+                            '{"directory": {"presets": [{"key": "f", "files": [1]}], "irs": [], "captures": []}}']:
+                with self.subTest(corrupt=corrupt):
+                    cache.write_text(corrupt, encoding="utf-8")
+                    transport.list_directory.reset_mock()
+                    transport.list_directory.return_value = complete
+                    self.assertEqual(qc.list_directory(), complete)
+                    transport.list_directory.assert_called_once_with()
+            # A legitimate deletion still updates the cache after one wider-window check.
+            transport.list_directory.reset_mock()
+            transport.list_directory.side_effect = [deleted, deleted]
+            with patch("qc_extended.time.sleep") as sleep:
+                self.assertEqual(qc.list_directory(refresh=True), deleted)
+            sleep.assert_called_once_with(0.5)
+            transport.list_directory.assert_any_call(quiet_ms=5000)
+            self.assertEqual(transport.list_directory.call_count, 2)
+            self.assertEqual(qc.list_directory(), deleted)
+            # Same total size but a replaced entry is also a real change, not proof of completeness.
+            transport.list_directory.reset_mock()
+            transport.list_directory.side_effect = [replaced, replaced]
+            with patch("qc_extended.time.sleep"):
+                self.assertEqual(qc.list_directory(refresh=True), replaced)
+            self.assertEqual(transport.list_directory.call_count, 2)
+            self.assertEqual(qc.list_directory(), replaced)
+            # A malformed retry must not overwrite the last good cache.
+            transport.list_directory.reset_mock()
+            transport.list_directory.side_effect = [deleted, {"presets": "broken"}]
+            with patch("qc_extended.time.sleep"), self.assertRaisesRegex(RuntimeError, "missing|incomplete"):
+                qc.list_directory(refresh=True)
+            self.assertEqual(qc.list_directory(), replaced)
+
+    def test_set_lane_volume_scenes_proxy_keeps_transport_validation(self):
+        transport = Mock()
+        values = [0.557308, 0.468846, 0.595962, 0.4725, 0.543269, 0.493077, 0.541923, 0.580769]
+        transport.set_lane_volume_scenes.return_value = values
+        qc = ExtendedQuadCortex(transport)
+        pointer = {"folder_key": "/media/p4/Presets/My Presets", "position": 65, "is_factory": False}
+        self.assertEqual(qc.set_lane_volume_scenes(2, {"0": 0.557308, 1: 0.468846}, expected=pointer),
+                         values)
+        transport.set_lane_volume_scenes.assert_called_once_with(
+            2, {0: 0.557308, 1: 0.468846}, expected=pointer)
+        transport.set_lane_volume_scenes.reset_mock()
+        transport.set_lane_volume_scenes.side_effect = QCError("specify normalized Volume values")
+        with self.assertRaisesRegex(QCError, "normalized Volume"):
+            qc.set_lane_volume_scenes(2, {"0": 2.0}, expected=pointer)
+        self.assertIn("set_lane_volume_scenes", __import__("qc_control").ACTIONS)
+
     def test_tuner_writes_require_hidden_state_opt_in(self):
         qc = ExtendedQuadCortex(Mock())
         with self.assertRaisesRegex(ValueError, "hidden engaged state"):

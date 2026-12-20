@@ -52,15 +52,22 @@ def request(path, payload=None, *, timeout=300):
 
 
 class RemoteTransport:
+    METHODS = {'require_setlist_position', 'get_setlist_position', 'recall_verified',
+               'confirm_scene', 'read_state', 'add_block', 'delete_block', 'unassign_stomp'}
+
     def __init__(self, client):
         self.client = client
 
     def __getattr__(self, name):
-        if name in {'require_setlist_position', 'get_setlist_position', 'recall_verified',
-                    'confirm_scene', 'read_state', 'add_block', 'delete_block',
-                    'unassign_stomp'}:
+        if name in self.METHODS:
             return lambda *args, **kwargs: self.client.call('transport.' + name, args, kwargs)
-        return self.client.metadata[name]
+        metadata = self.client.metadata
+        if name in metadata:
+            return metadata[name]
+        raise AttributeError(
+            f'transport.{name} is not exposed by the Grid Control web backend; '
+            'use a public ExtendedQuadCortex method, or disconnect Grid Control and '
+            'call connect_extended(direct=True)')
 
 
 class RemoteQuadCortex:

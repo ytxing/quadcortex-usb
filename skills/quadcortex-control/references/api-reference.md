@@ -17,9 +17,29 @@ with connect() as qc:
     qc.tempo_settings()
     qc.telemetry("CPULoad", seconds=1)
     qc.list_directory(refresh=True)
+    qc.read_save_folder()
 ```
 
 `DeviceCatalog.model("Graphic-9")` intentionally raises because multiple exact models exist. Use the live numeric ID. `qc.params(row, column)` includes runtime parameter count, scene values, dynamic options, catalog metadata, and display conversion where available. A cabinet can have more runtime parameters than the inherited catalog exposes.
+
+`qc.read_save_folder(folder=...)` reads the live, verified 256-slot table of a writable setlist folder (`/media/p4/Presets/My Presets` by default) without editing or saving the preset. Use it, not the cached directory listing, to check whether a save slot is empty. `qc.list_directory(refresh=True)` recovers from a corrupt cache (malformed JSON or shape) by refetching, rejects a malformed device result without overwriting the cache, and compares folder/file identities (not just entry counts) against the previous cache. If cached entries are missing, it confirms with one wider quiet window; a stable smaller/different listing is accepted as a legitimate deletion or replacement, while a richer retry replaces a truncated one. The first refresh with no valid cached snapshot still relies on the device stream ending after its quiet window.
+
+## Plugin preset precedent and scene-mode lane output
+
+```python
+# Plugin presets are read-only directory entries; take the exact key from qc.list_directory().
+bp, ptr = qc.transport.recall_verified(
+    plugin_key="/opt/neuraldsp/Plugins/Archetype: John Mayer X/John Mayer/Gravity Clean.pb")
+# Staging a plugin clone through restore_working rewrites oldest/modified version 3.0.0 -> 4.2.0
+# and drops the working name (observed 2026-12-20).
+# Scene-mode Row Lane Output VOLUME (model 23000 param 0; wire value = (dB + 40) / 52):
+from pyquadcortex import db_to_lane_level
+qc.set_lane_volume_scenes(
+    2, {scene: db_to_lane_level(db) for scene, db in enumerate(dbs)},
+    expected=qc.transport.require_setlist_position())
+```
+
+`qc.set_lane_volume_scenes(row, changes, expected=pointer)` is the public `ExtendedQuadCortex` proxy for the transport method. It normalizes decimal JSON scene keys, then delegates to the transport so the transport's range validation, expected-pointer check and all-eight-value readback are preserved (confirmed on slot 65, 2026-12-20). It is available directly, through CLI `qc-control set_lane_volume_scenes`, and through the shared Grid Control Web backend `/api/sdk` allowlist. In the Web backend it is a mutation: the backend takes its device lock, validates the session, requires the pre-write snapshot and marks the session dirty. Raw `transport.set_lane_volume_scenes` is not exposed on `RemoteTransport`; use the public proxy. `qc.build()` does not write Lane Output controls: apply scene trims after build and before the final save. The trim is nominally dB-linear, but integrated LUFS is only approximately linear under gating. `references/tone-tuning-evidence.md` records the loudness anchor and trim placement rules.
 
 ## Working preset edits
 
@@ -51,6 +71,12 @@ with connect() as qc:
 
 `io_settings()` reads global I/O settings. `io()` edits them. `midi_settings()` edits global MIDI settings. `midi_out` edits preset MIDI Out configuration and requires preset save for persistence. `midi_cc`, numeric-program `midi_pc`, and `looper` send through the 4.2 MIDI backend and require the current MIDI-over-USB/Thru/channel state to permit the operation. `configure_tuner` has an explicit hidden-state opt-in. Global edits do not need preset save and can affect the player's setup immediately.
 
+## Device power command
+
+`qc.power("shutdown" | "reboot" | "standby")` (CLI action `power`) sends the protocol's `GeneralSettings.power_option` command through the transport. It is local-only: the Web `/api/sdk` allowlist excludes `power`. Shutdown and reboot are not acknowledged by the device; standby is reported back as a `GeneralSettings` push, and a sleeping unit keeps its USB session alive (`power_option=2`, waking pushes `3`).
+
+Verified on the recorded CorOS 4.2.0 unit on 2026-12-20 (direct USB, backend disconnected): `reboot` (value 1) made preset reads fail after 6.4 s and removed the device from USB enumeration; the unit re-enumerated after ~87 s with the same preset, pointer and scene and `power_option=WAKE_UP`. `shutdown` (value 0) also made reads fail and removed the device, and it had not re-enumerated after 32 s (unit observed powered off). `standby` and `WAKE_UP` writes remain untested. Save working changes first; after `shutdown` the unit needs its physical power button, and after `reboot` allow roughly 1.5 minutes before reconnecting. No shutdown CLI example is included because it would power off a connected unit; use this action only when that is the explicit intent.
+
 ## CLI argument shape
 
 All `qc-control` operations take one JSON object through `--args` or `--args @file.json`:
@@ -59,6 +85,8 @@ All `qc-control` operations take one JSON object through `--args` or `--args @fi
 qc-control params --args '{"row":0,"column":3}'
 qc-control set --args '{"row":0,"column":3,"param":"GAIN","value":2.8}'
 qc-control midi_pc --args '{"slot":"5G","bank_lsb":1,"channel":1,"mini":false}'
+qc-control read_save_folder --args '{"folder":"/media/p4/Presets/My Presets"}'
+qc-control set_lane_volume_scenes --args '{"row":2,"changes":{"0":0.557308}}'
 ```
 
 The `qc` command retains official catalog sync/search, status, slots, and the older single-row recipe builder. Use the version-aware `qc-control build`/Python `qc.build` for new multi-row work.

@@ -16,6 +16,7 @@ import unittest
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from types import SimpleNamespace
+from unittest.mock import Mock
 
 from qc_extended import catalog
 from qc_mcp import protocol as P
@@ -155,6 +156,71 @@ class DeviceFlowTests(unittest.TestCase):
         self.assertTrue(app.session_view()['dirty'])
         self.assertAlmostEqual(app.get_params(0, 1)['parameters'][0]['current'], 4.2)
         app.disconnect({})
+
+    def test_sdk_exposes_read_save_folder_as_a_read(self):
+        from qc_web_client import decode
+        qc = FakeDeviceQC()
+        records = [{"index": i, "name": "", "key": "", "is_readonly": False} for i in range(256)]
+        qc.read_save_folder = Mock(return_value=records)
+        app, _ = self.make_app(qc)
+        connected = self.connect_device(app)
+        payload = {'method': 'read_save_folder', 'args': ['/media/p4/Presets/My Presets'],
+                   'kwargs': {}, 'session': connected['session']['connected_at']}
+        result = decode(app.sdk(payload)['result'])
+        self.assertEqual(result, records)
+        qc.read_save_folder.assert_called_once_with('/media/p4/Presets/My Presets')
+        self.assertEqual(qc.snapshot_calls, 0)
+        self.assertFalse(app.session_view()['dirty'])
+        with self.assertRaises(ApiError):
+            app.sdk(payload | {'method': 'transport._read_save_folder'})
+        app.disconnect({})
+
+    def test_sdk_rejects_device_power_command(self):
+        qc = FakeDeviceQC()
+        app, _ = self.make_app(qc)
+        connected = self.connect_device(app)
+        payload = {'method': 'power', 'args': ['shutdown'], 'kwargs': {},
+                   'session': connected['session']['connected_at']}
+        with self.assertRaises(ApiError) as caught:
+            app.sdk(payload)
+        self.assertIn('Unsupported SDK operation', caught.exception.message)
+        app.disconnect({})
+
+    def test_sdk_exposes_set_lane_volume_scenes_as_mutation(self):
+        from qc_web_client import decode
+        qc = FakeDeviceQC()
+        values = [0.557308, 0.468846, 0.595962, 0.4725, 0.543269, 0.493077, 0.541923, 0.580769]
+        qc.set_lane_volume_scenes = Mock(side_effect=lambda **kwargs: qc.events.append('lane') or values)
+        app, _ = self.make_app(qc)
+        connected = self.connect_device(app)
+        pointer = dict(qc.demo.position)
+        payload = {'method': 'set_lane_volume_scenes', 'args': [], 'kwargs': {
+            'row': 2, 'changes': {'0': 0.557308, '1': 0.468846}, 'expected': pointer},
+            'session': connected['session']['connected_at']}
+        result = decode(app.sdk(payload)['result'])
+        self.assertEqual(result, values)
+        qc.set_lane_volume_scenes.assert_called_once_with(
+            row=2, changes={'0': 0.557308, '1': 0.468846}, expected=pointer)
+        self.assertEqual(qc.snapshot_calls, 1)
+        self.assertEqual(qc.events, ['snapshot', 'lane'])
+        self.assertTrue(app.session_view()['dirty'])
+        with self.assertRaises(ApiError) as caught:
+            app.sdk(payload | {'session': 'previous-session'})
+        self.assertEqual(caught.exception.status, 409)
+        with self.assertRaises(ApiError):
+            app.sdk(payload | {'method': 'transport.set_lane_volume_scenes'})
+        qc.set_lane_volume_scenes.assert_called_once()
+        app.disconnect({})
+
+    def test_remote_transport_reports_unexposed_methods(self):
+        from qc_web_client import RemoteTransport
+        client = SimpleNamespace(metadata={'firmware': '4.2.0', 'device_id': 'dev'})
+        transport = RemoteTransport(client)
+        self.assertEqual(transport.firmware, '4.2.0')
+        with self.assertRaisesRegex(AttributeError, 'not exposed'):
+            transport._read_save_folder
+        with self.assertRaisesRegex(AttributeError, 'not exposed'):
+            transport.set_lane_volume_scenes
 
     def test_module_revision_tracks_parameter_changes_only(self):
         qc = FakeDeviceQC()

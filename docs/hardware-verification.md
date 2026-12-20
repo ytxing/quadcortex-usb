@@ -44,6 +44,14 @@
 
 最终独立重读核对：Factory 槽 38、场景 0、模式 1（可选模式 `[0,1,2]`）、完整 protobuf 哈希 `e4696b1d1d772cb6fc423f7b22367971c77cb2f04341aff0510926a9a6461a31`，全局 I/O/MIDI/tuner 未变；My Presets 除槽 255 外无变化，槽 255 名称精确为 `SDK Hardware Verify`、可写、输出关闭。
 
+## 电源命令实测（2026-12-20）
+
+在同一台 CorOS 4.2.0 设备上，通过直连 `ExtendedQuadCortex.power()` 发送 `GeneralSettings.power_option` 命令（Web 后端已断开，`power` 不在 `/api/sdk` 白名单）：
+
+- `reboot`（值 1）：发送前当前预设为 `RHCP John Universal`（My Presets 位置 64，场景 0，`power_option=WAKE_UP`），已保存快照 `data/snapshots/power-test-before.json`。发送后 0.4 秒起的预设读取失败（6.4 秒超时），USB 枚举消失；约 87 秒后设备重新枚举，预设、位置、场景与 `power_option=WAKE_UP` 均与重启前一致。
+- `shutdown`（值 0）：发送后预设读取同样失败，USB 消失，32 秒内未重新枚举，设备实际处于关机状态；重新开机需要按机身电源键。
+- `standby`（值 2）与 `WAKE_UP` 写入未测试。
+
 ## 实测修正
 
 1. MIDI Out 的包装层曾把已编码字段再交给要求语义消息的后端，现已修正。回归测试补足消息格式检查。

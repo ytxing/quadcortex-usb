@@ -668,10 +668,13 @@ class GridControlApp:
                             {"method", "args", "kwargs", "session"})
         name = body['method']
         reads = {'status', 'params', 'preset', 'scene', 'read', 'telemetry', 'presets',
-                 'assets', 'list_directory', 'io_settings', 'tempo_settings', 'tuner',
-                 'snapshot', 'metadata', 'model_repo', 'transport.require_setlist_position',
+                 'assets', 'list_directory', 'read_save_folder', 'io_settings', 'tempo_settings',
+                 'tuner', 'snapshot', 'metadata', 'model_repo', 'transport.require_setlist_position',
                  'transport.get_setlist_position', 'transport.read_state'}
-        allowed = set(ACTIONS) | reads | {'restore_working', 'transport.recall_verified',
+        # Device power commands stay local-only: never expose them on the
+        # network-facing SDK dispatch.
+        allowed = (set(ACTIONS) - {'power'}) | reads | {'restore_working',
+                                             'transport.recall_verified',
                                              'transport.confirm_scene', 'transport.add_block',
                                              'transport.delete_block', 'transport.unassign_stomp'}
         if not isinstance(name, str) or name not in allowed:

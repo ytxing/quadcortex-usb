@@ -1,0 +1,100 @@
+{
+ "neck": [
+  {
+   "scene": 0,
+   "label": "Gravity Clean",
+   "lufs": -28.98,
+   "expected_neck": -28.9,
+   "delta": -0.08,
+   "mean_target": -26.5,
+   "peak": -18.11,
+   "clipped": 0,
+   "centroid": 470.8
+  },
+  {
+   "scene": 1,
+   "label": "Slow Dancing",
+   "lufs": -29.18,
+   "expected_neck": -29.18,
+   "delta": 0.0,
+   "mean_target": -26.5,
+   "peak": -17.72,
+   "clipped": 0,
+   "centroid": 459.9
+  },
+  {
+   "scene": 2,
+   "label": "Tremolo Clean",
+   "lufs": -28.09,
+   "expected_neck": -27.97,
+   "delta": -0.12,
+   "mean_target": -26.5,
+   "peak": -16.26,
+   "clipped": 0,
+   "centroid": 379.7
+  },
+  {
+   "scene": 3,
+   "label": "Edge Breakup",
+   "lufs": -26.43,
+   "expected_neck": -26.43,
+   "delta": 0.0,
+   "mean_target": -26.0,
+   "peak": -19.32,
+   "clipped": 0,
+   "centroid": 479.2
+  },
+  {
+   "scene": 4,
+   "label": "Gravity Lead",
+   "lufs": -26.28,
+   "expected_neck": -26.29,
+   "delta": 0.01,
+   "mean_target": -25.3,
+   "peak": -18.77,
+   "clipped": 0,
+   "centroid": 503.2
+  },
+  {
+   "scene": 5,
+   "label": "Gravity OD",
+   "lufs": -25.55,
+   "expected_neck": -25.59,
+   "delta": 0.04,
+   "mean_target": -25.3,
+   "peak": -20.31,
+   "clipped": 0,
+   "centroid": 506.7
+  },
+  {
+   "scene": 6,
+   "label": "Belief Lead",
+   "lufs": -25.22,
+   "expected_neck": -25.24,
+   "delta": 0.02,
+   "mean_target": -25.3,
+   "peak": -20.19,
+   "clipped": 0,
+   "centroid": 487.3
+  },
+  {
+   "scene": 7,
+   "label": "Ambient Clean",
+   "lufs": -27.89,
+   "expected_neck": -28.03,
+   "delta": 0.14,
+   "mean_target": -26.5,
+   "peak": -17.12,
+   "clipped": 0,
+   "centroid": 458.3
+  }
+ ],
+ "strum": [
+  {
+   "scene": 0,
+   "lufs": -20.91,
+   "peak": -13.41,
+   "clipped": 0
+  }
+ ]
+}
