@@ -403,18 +403,19 @@ class ExtendedQuadCortex:
             raise RuntimeError(f"No {message} state received")
         return plain(value)
 
-    _POWER_OPTIONS = {"shutdown": "SHUTDOWN", "reboot": "REBOOT", "standby": "STANDBY"}
+    _POWER_OPTIONS = {"shutdown": "SHUTDOWN", "reboot": "REBOOT", "standby": "STANDBY",
+                      "wake_up": "WAKE_UP"}
 
     def power(self, action):
         """Send the device power command (GeneralSettings.power_option).
 
         The device treats power_option as a command rather than a setting.
-        Shutdown and reboot are not acknowledged; standby is reported back as a
-        GeneralSettings push. Host-triggered power commands have offline tests
-        only in this project; save working changes before calling.
+        Standby keeps the USB session alive and wake_up wakes a standby unit;
+        shutdown and reboot drop USB without an acknowledgement. Save working
+        changes before calling.
         """
         if not isinstance(action, str) or action not in self._POWER_OPTIONS:
-            raise ValueError("action must be shutdown, reboot or standby")
+            raise ValueError("action must be shutdown, reboot, standby or wake_up")
         cls = P.message_class("GeneralSettings")
         enum = cls.DESCRIPTOR.fields_by_name["power_option"].enum_type
         value = enum.values_by_name[self._POWER_OPTIONS[action]].number

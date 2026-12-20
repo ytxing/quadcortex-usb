@@ -50,7 +50,8 @@
 
 - `reboot`（值 1）：发送前当前预设为 `RHCP John Universal`（My Presets 位置 64，场景 0，`power_option=WAKE_UP`），已保存快照 `data/snapshots/power-test-before.json`。发送后 0.4 秒起的预设读取失败（6.4 秒超时），USB 枚举消失；约 87 秒后设备重新枚举，预设、位置、场景与 `power_option=WAKE_UP` 均与重启前一致。
 - `shutdown`（值 0）：发送后预设读取同样失败，USB 消失，32 秒内未重新枚举，设备实际处于关机状态；重新开机需要按机身电源键。
-- `standby`（值 2）与 `WAKE_UP` 写入未测试。
+- `standby`（值 2）：发送后 0.5 秒读回 `power_option=STANDBY`，USB 会话保持，`status()` 仍返回原预设 `RHCP John Universal` 与场景 0；随后主机写入 `WAKE_UP`（值 3，`qc.power("wake_up")`），0.5 秒后读回 `power_option=WAKE_UP`，预设、位置、场景不变。
+- 冷开机（`shutdown` 后按机身电源键）：约 25 秒后 USB 重新枚举，连接与预设就绪还需约 10 秒；关机状态必须按机身电源键才能恢复。
 
 ## 实测修正
 

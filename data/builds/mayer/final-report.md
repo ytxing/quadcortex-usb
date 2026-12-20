@@ -50,9 +50,9 @@ Scene A toggles were measured on the rev 2 saved preset (3 s neck DI, baseline �
 
 Scene loudness trim: row 2 Lane Output VOLUME, scene-mode: **−11.02 / −15.62 / −9.01 / −15.43 / −11.75 / −14.36 / −11.82 / −9.80 dB**.
 
-Three-clip-mean targets (derived from the rev 4-untrimmed three-clip offsets plus the rev 3 trims; not directly re-rendered as a rev 3 three-clip matrix): clean A/B/C/H −26.5, edge D −26.0, leads E/F/G −25.3 LUFS → target preset mean −26.0 LUFS, scene spread 1.2 LU (RHCP preset itself spans ≈0.6 LU).
+Three-clip-mean targets: clean A/B/C/H −26.5, edge D −26.0, leads E/F/G −25.3 LUFS → target preset mean −26.0 LUFS, scene spread 1.2 LU (RHCP preset itself spans ≈0.6 LU). Rev 3 is now measured as a complete three-clip matrix in `data/renders-mayer/rev3-full-matrix/summary.json` (8 scenes × neck `dyn_medium`, bridge `dyn_medium`, neck `lead_bend_vibrato`, 5 s; the 8 neck rows are reused from `rev3-final`, plus 16 new renders).
 
-Rev 3 verification (1 representative clip, neck dyn_medium 5 s; `data/renders-mayer/rev3-final/summary.json`):
+Rev 3 neck `dyn_medium` check (reused in the complete matrix; 5 s; `data/renders-mayer/rev3-final/summary.json`):
 
 | Scene | neck dyn_medium LUFS (expected) | delta | peak dBFS | centroid Hz |
 |---|---|---|---|---|
@@ -64,6 +64,8 @@ Rev 3 verification (1 representative clip, neck dyn_medium 5 s; `data/renders-ma
 | F | −25.55 (−25.59) | +0.04 | −20.31 | 506.7 |
 | G | −25.22 (−25.24) | +0.02 | −20.19 | 487.3 |
 | H | −27.89 (−28.03) | +0.14 | −17.12 | 458.3 |
+
+Rev 3 complete three-clip calibration (`data/renders-mayer/rev3-full-matrix/summary.json`, saved slot 65 staged unsaved over USB 5/6): three-clip means **A −26.60, B −26.52, C −26.58, D −25.48, E −25.34, F −25.33, G −25.26, H −26.41 LUFS** vs targets A/B/C/H −26.5, D −26.0, E/F/G −25.3; preset mean −25.94 LUFS, scene spread 1.34 LU. Seven scenes are within 0.10 LU; **D is +0.52 LU above its −26.0 target** (rev 4-untrimmed D mean −10.26 + trim −15.43 gives a linear expectation of −25.69; measured −25.48; not re-trimmed). Across all 24 rev 3 renders on the three clips: max peak **−14.06 dBFS** (scene H, neck lead bend vibrato), **0 clipped samples**. Lane Output row 2 scene-mode `VOLUME` read back exactly −11.02 / −15.62 / −9.01 / −15.43 / −11.75 / −14.36 / −11.82 / −9.80 dB; saved slot 65 recalled to scene A with complete protobuf equality; no save occurred. Full per-clip centroid/band shares are in `summary.json` and `README.md`.
 
 Scene A peak check (scene A was the highest-peak scene in the rev 2 max-strum matrix; bridge open-strum max, 5 s): LUFS −20.91, peak **−13.41 dBFS**, 0 clipped samples (rev 2 scene A was −6.87 dBFS). Only this scene/clip was rendered on max-strum in rev 3; other rev 3 scenes were not measured on this clip, so this does not assert zero clipping on every rev 3 scene.
 
@@ -77,3 +79,5 @@ Reference renders of John Mayer's plugin presets with the same BlackCat neck cli
 - Note: at session start the active working preset had unsaved differences vs stored slot 64 (row 0 col 4 Chorus bypass in scene C and tempoProgramData[0] 1.0 vs 0.4); stored slot 64 was intact and the working preset now equals the saved preset at 9B.
 - Not verified: subjective listening, physical footswitches, power-cycle persistence, expression pedal, web UI write path.
 - MIDI Out/global I/O untouched. Preset tempo inherited 120 BPM. Doubler not included.
+
+User decision after reviewing the measurements: retain the current preset, including scene D at +0.52 LU relative to its original target. No further Lane Output adjustment is requested. Subjective listening remains unverified in this record.

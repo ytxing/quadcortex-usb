@@ -1,0 +1,1307 @@
+{
+ "created_at": "2026-12-20T15:42:11+00:00",
+ "purpose": "Complete rev 3 saved slot 65 (9B) John Mayer Universal 8-scene calibration: reuse rev3-final neck dyn_medium renders, add bridge dyn_medium and neck lead_bend_vibrato renders, verify 3-clip scene targets and row 2 Lane Output scene trims.",
+ "clips": [
+  "BlackCat_neck_dyn_medium.wav",
+  "BlackCat_bridge_dyn_medium.wav",
+  "BlackCat_neck_lead_bend_vibrato.wav"
+ ],
+ "seconds": 5.0,
+ "reused_dir": "data/renders-mayer/rev3-final",
+ "mean_targets_lufs": {
+  "A": -26.5,
+  "B": -26.5,
+  "C": -26.5,
+  "D": -26.0,
+  "E": -25.3,
+  "F": -25.3,
+  "G": -25.3,
+  "H": -26.5
+ },
+ "web_backend_before": {
+  "reachable": true,
+  "state": "disconnected",
+  "mode": null,
+  "error": null,
+  "dirty": false,
+  "snapshot_path": null,
+  "device": null,
+  "connected_at": null,
+  "demo": false
+ },
+ "new_renders": [
+  {
+   "scene_index": 0,
+   "scene": "A",
+   "scene_label": "Gravity Clean",
+   "clip": "BlackCat_bridge_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_A_Gravity_Clean.wav",
+   "lufs_integrated_mid": -24.62,
+   "stereo_active_rms_dbfs": -27.49,
+   "stereo_peak_dbfs": -15.81,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 12.1,
+   "centroid_hz": 692.0,
+   "bands": {
+    "lowmid_125_500_pct": 44.7,
+    "mid_500_2k_pct": 50.7,
+    "high_2k_8k_pct": 4.5,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": -0.162,
+   "pre_peak_dbfs": -138.47,
+   "pre_rms_dbfs": -143.18
+  },
+  {
+   "scene_index": 0,
+   "scene": "A",
+   "scene_label": "Gravity Clean",
+   "clip": "BlackCat_neck_lead_bend_vibrato.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_A_Gravity_Clean.wav",
+   "lufs_integrated_mid": -26.19,
+   "stereo_active_rms_dbfs": -29.41,
+   "stereo_peak_dbfs": -16.4,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 13.1,
+   "centroid_hz": 776.2,
+   "bands": {
+    "lowmid_125_500_pct": 54.0,
+    "mid_500_2k_pct": 33.3,
+    "high_2k_8k_pct": 12.0,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": 0.16,
+   "pre_peak_dbfs": -69.7,
+   "pre_rms_dbfs": -77.43
+  },
+  {
+   "scene_index": 1,
+   "scene": "B",
+   "scene_label": "Slow Dancing",
+   "clip": "BlackCat_bridge_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_B_Slow_Dancing.wav",
+   "lufs_integrated_mid": -23.85,
+   "stereo_active_rms_dbfs": -26.53,
+   "stereo_peak_dbfs": -14.97,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 11.99,
+   "centroid_hz": 620.8,
+   "bands": {
+    "lowmid_125_500_pct": 34.3,
+    "mid_500_2k_pct": 65.1,
+    "high_2k_8k_pct": 0.6,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": 0.0,
+   "pre_peak_dbfs": -240.0,
+   "pre_rms_dbfs": -240.0
+  },
+  {
+   "scene_index": 1,
+   "scene": "B",
+   "scene_label": "Slow Dancing",
+   "clip": "BlackCat_neck_lead_bend_vibrato.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_B_Slow_Dancing.wav",
+   "lufs_integrated_mid": -26.52,
+   "stereo_active_rms_dbfs": -29.29,
+   "stereo_peak_dbfs": -14.95,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 14.6,
+   "centroid_hz": 651.9,
+   "bands": {
+    "lowmid_125_500_pct": 45.0,
+    "mid_500_2k_pct": 51.2,
+    "high_2k_8k_pct": 3.7,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": 0.0,
+   "pre_peak_dbfs": -91.43,
+   "pre_rms_dbfs": -98.64
+  },
+  {
+   "scene_index": 2,
+   "scene": "C",
+   "scene_label": "Tremolo Clean",
+   "clip": "BlackCat_bridge_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_C_Tremolo_Clean.wav",
+   "lufs_integrated_mid": -25.11,
+   "stereo_active_rms_dbfs": -27.78,
+   "stereo_peak_dbfs": -17.0,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 11.04,
+   "centroid_hz": 476.3,
+   "bands": {
+    "lowmid_125_500_pct": 73.4,
+    "mid_500_2k_pct": 25.1,
+    "high_2k_8k_pct": 1.3,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": -0.09,
+   "pre_peak_dbfs": -138.47,
+   "pre_rms_dbfs": -141.48
+  },
+  {
+   "scene_index": 2,
+   "scene": "C",
+   "scene_label": "Tremolo Clean",
+   "clip": "BlackCat_neck_lead_bend_vibrato.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_C_Tremolo_Clean.wav",
+   "lufs_integrated_mid": -26.53,
+   "stereo_active_rms_dbfs": -29.12,
+   "stereo_peak_dbfs": -16.73,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 12.6,
+   "centroid_hz": 507.6,
+   "bands": {
+    "lowmid_125_500_pct": 77.1,
+    "mid_500_2k_pct": 17.5,
+    "high_2k_8k_pct": 4.8,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": 0.755,
+   "pre_peak_dbfs": -70.5,
+   "pre_rms_dbfs": -79.13
+  },
+  {
+   "scene_index": 3,
+   "scene": "D",
+   "scene_label": "Edge Breakup",
+   "clip": "BlackCat_bridge_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_D_Edge_Breakup.wav",
+   "lufs_integrated_mid": -24.9,
+   "stereo_active_rms_dbfs": -27.67,
+   "stereo_peak_dbfs": -17.31,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 10.77,
+   "centroid_hz": 687.5,
+   "bands": {
+    "lowmid_125_500_pct": 50.9,
+    "mid_500_2k_pct": 44.4,
+    "high_2k_8k_pct": 4.7,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": -0.05,
+   "pre_peak_dbfs": -240.0,
+   "pre_rms_dbfs": -240.0
+  },
+  {
+   "scene_index": 3,
+   "scene": "D",
+   "scene_label": "Edge Breakup",
+   "clip": "BlackCat_neck_lead_bend_vibrato.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_D_Edge_Breakup.wav",
+   "lufs_integrated_mid": -25.1,
+   "stereo_active_rms_dbfs": -28.36,
+   "stereo_peak_dbfs": -17.61,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 11.09,
+   "centroid_hz": 849.7,
+   "bands": {
+    "lowmid_125_500_pct": 51.9,
+    "mid_500_2k_pct": 33.7,
+    "high_2k_8k_pct": 14.1,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": 0.089,
+   "pre_peak_dbfs": -79.43,
+   "pre_rms_dbfs": -88.67
+  },
+  {
+   "scene_index": 4,
+   "scene": "E",
+   "scene_label": "Gravity Lead",
+   "clip": "BlackCat_bridge_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_E_Gravity_Lead.wav",
+   "lufs_integrated_mid": -24.41,
+   "stereo_active_rms_dbfs": -27.47,
+   "stereo_peak_dbfs": -18.36,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 9.21,
+   "centroid_hz": 719.8,
+   "bands": {
+    "lowmid_125_500_pct": 33.7,
+    "mid_500_2k_pct": 62.4,
+    "high_2k_8k_pct": 3.7,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": -0.059,
+   "pre_peak_dbfs": -138.47,
+   "pre_rms_dbfs": -143.02
+  },
+  {
+   "scene_index": 4,
+   "scene": "E",
+   "scene_label": "Gravity Lead",
+   "clip": "BlackCat_neck_lead_bend_vibrato.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_E_Gravity_Lead.wav",
+   "lufs_integrated_mid": -25.32,
+   "stereo_active_rms_dbfs": -28.56,
+   "stereo_peak_dbfs": -17.94,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 10.63,
+   "centroid_hz": 750.5,
+   "bands": {
+    "lowmid_125_500_pct": 45.6,
+    "mid_500_2k_pct": 44.5,
+    "high_2k_8k_pct": 8.3,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": 0.005,
+   "pre_peak_dbfs": -64.38,
+   "pre_rms_dbfs": -71.68
+  },
+  {
+   "scene_index": 5,
+   "scene": "F",
+   "scene_label": "Gravity OD",
+   "clip": "BlackCat_bridge_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_F_Gravity_OD.wav",
+   "lufs_integrated_mid": -25.08,
+   "stereo_active_rms_dbfs": -28.3,
+   "stereo_peak_dbfs": -19.51,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 8.79,
+   "centroid_hz": 741.4,
+   "bands": {
+    "lowmid_125_500_pct": 29.8,
+    "mid_500_2k_pct": 66.0,
+    "high_2k_8k_pct": 4.0,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": -0.0,
+   "pre_peak_dbfs": -138.47,
+   "pre_rms_dbfs": -143.22
+  },
+  {
+   "scene_index": 5,
+   "scene": "F",
+   "scene_label": "Gravity OD",
+   "clip": "BlackCat_neck_lead_bend_vibrato.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_F_Gravity_OD.wav",
+   "lufs_integrated_mid": -25.36,
+   "stereo_active_rms_dbfs": -28.46,
+   "stereo_peak_dbfs": -18.83,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 9.63,
+   "centroid_hz": 695.1,
+   "bands": {
+    "lowmid_125_500_pct": 41.5,
+    "mid_500_2k_pct": 51.6,
+    "high_2k_8k_pct": 5.0,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": -0.041,
+   "pre_peak_dbfs": -59.51,
+   "pre_rms_dbfs": -68.96
+  },
+  {
+   "scene_index": 6,
+   "scene": "G",
+   "scene_label": "Belief Lead",
+   "clip": "BlackCat_bridge_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_G_Belief_Lead.wav",
+   "lufs_integrated_mid": -25.14,
+   "stereo_active_rms_dbfs": -28.2,
+   "stereo_peak_dbfs": -20.23,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 7.97,
+   "centroid_hz": 674.7,
+   "bands": {
+    "lowmid_125_500_pct": 38.7,
+    "mid_500_2k_pct": 57.8,
+    "high_2k_8k_pct": 3.5,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": -0.04,
+   "pre_peak_dbfs": -240.0,
+   "pre_rms_dbfs": -240.0
+  },
+  {
+   "scene_index": 6,
+   "scene": "G",
+   "scene_label": "Belief Lead",
+   "clip": "BlackCat_neck_lead_bend_vibrato.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_G_Belief_Lead.wav",
+   "lufs_integrated_mid": -25.43,
+   "stereo_active_rms_dbfs": -28.43,
+   "stereo_peak_dbfs": -19.82,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 8.62,
+   "centroid_hz": 640.4,
+   "bands": {
+    "lowmid_125_500_pct": 50.9,
+    "mid_500_2k_pct": 44.6,
+    "high_2k_8k_pct": 4.1,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": 0.173,
+   "pre_peak_dbfs": -60.99,
+   "pre_rms_dbfs": -70.68
+  },
+  {
+   "scene_index": 7,
+   "scene": "H",
+   "scene_label": "Ambient Clean",
+   "clip": "BlackCat_bridge_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_H_Ambient_Clean.wav",
+   "lufs_integrated_mid": -25.09,
+   "stereo_active_rms_dbfs": -28.02,
+   "stereo_peak_dbfs": -14.22,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 13.8,
+   "centroid_hz": 543.4,
+   "bands": {
+    "lowmid_125_500_pct": 68.5,
+    "mid_500_2k_pct": 29.5,
+    "high_2k_8k_pct": 2.0,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": -0.502,
+   "pre_peak_dbfs": -138.47,
+   "pre_rms_dbfs": -169.85
+  },
+  {
+   "scene_index": 7,
+   "scene": "H",
+   "scene_label": "Ambient Clean",
+   "clip": "BlackCat_neck_lead_bend_vibrato.wav",
+   "clip_seconds": 5.0,
+   "captured_seconds": 5.35,
+   "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_H_Ambient_Clean.wav",
+   "lufs_integrated_mid": -26.25,
+   "stereo_active_rms_dbfs": -29.72,
+   "stereo_peak_dbfs": -14.06,
+   "clipped_samples_stereo": 0,
+   "stereo_crest_db": 15.66,
+   "centroid_hz": 825.0,
+   "bands": {
+    "lowmid_125_500_pct": 56.6,
+    "mid_500_2k_pct": 29.5,
+    "high_2k_8k_pct": 13.8,
+    "air_8k_20k_pct": 0.0
+   },
+   "rms_lr_delta_db": 0.524,
+   "pre_peak_dbfs": -55.12,
+   "pre_rms_dbfs": -63.62
+  }
+ ],
+ "error": null,
+ "audio_devices": {
+  "out": {
+   "index": 28,
+   "name": "Quad Cortex (5+6) (Quad Cortex)",
+   "hostapi": "Windows WASAPI",
+   "max_input_channels": 0,
+   "max_output_channels": 2,
+   "default_samplerate": 48000.0
+  },
+  "in": {
+   "index": 36,
+   "name": "Quad Cortex (5+6) (Quad Cortex)",
+   "hostapi": "Windows WASAPI",
+   "max_input_channels": 2,
+   "max_output_channels": 0,
+   "default_samplerate": 48000.0
+  }
+ },
+ "preflight": {
+  "status": {
+   "preset": "RHCP John Universal",
+   "position": {
+    "folder_key": "/media/p4/Presets/My Presets",
+    "position": 64,
+    "is_factory": false,
+    "is_downloads": false,
+    "downloads_key": "",
+    "is_plugin": false,
+    "plugin_key": ""
+   },
+   "scene": 0,
+   "coros": "4.2.0",
+   "protocol": "4.2",
+   "device_name": "BOSS GT2000"
+  },
+  "working_name": "RHCP John Universal",
+  "working_sha256": "c13d3cde52a563fb61eda4604bd250c40f48af543b736bdad071a85a2e34e1d5",
+  "scene_before": 0,
+  "started_on_slot_65_john_mayer": false,
+  "original_snapshot": {
+   "path": "E:\\Users\\ytxing\\Documents\\ChatGPT\\QUADCORTEX\\data\\renders-mayer\\rev3-full-matrix\\before-original-state-snapshot.json",
+   "scope": "working preset, not a whole-device backup"
+  },
+  "working_differed_from_saved": true,
+  "snapshot": {
+   "path": "E:\\Users\\ytxing\\Documents\\ChatGPT\\QUADCORTEX\\data\\renders-mayer\\rev3-full-matrix\\before-snapshot.json",
+   "scope": "working preset, not a whole-device backup"
+  },
+  "saved_sha256": "9f224074dc2ef943ef16a18c51e5069ff483dfccb6047d34a2981b9645afe233"
+ },
+ "directory_before": {
+  "64": {
+   "index": 64,
+   "name": "RHCP John Universal",
+   "key": "/media/p4/Presets/My Presets/RHCP John Universal.pb",
+   "date_ms": 1797772970000,
+   "is_readonly": false
+  },
+  "65": {
+   "index": 65,
+   "name": "John Mayer Universal",
+   "key": "/media/p4/Presets/My Presets/John Mayer Universal.pb",
+   "date_ms": 1797779581000,
+   "is_readonly": false
+  }
+ },
+ "scene_labels": [
+  "Gravity Clean",
+  "Slow Dancing",
+  "Tremolo Clean",
+  "Edge Breakup",
+  "Gravity Lead",
+  "Gravity OD",
+  "Belief Lead",
+  "Ambient Clean"
+ ],
+ "lane_output": {
+  "row": 2,
+  "param": "VOLUME",
+  "scene_mode": true,
+  "expected_db": [
+   -11.02,
+   -15.62,
+   -9.01,
+   -15.43,
+   -11.75,
+   -14.36,
+   -11.82,
+   -9.8
+  ],
+  "readback_raw": [
+   0.557308,
+   0.468846,
+   0.595962,
+   0.4725,
+   0.543269,
+   0.493077,
+   0.541923,
+   0.580769
+  ],
+  "readback_db": [
+   -11.02,
+   -15.62,
+   -9.01,
+   -15.43,
+   -11.75,
+   -14.36,
+   -11.82,
+   -9.8
+  ],
+  "ok": true
+ },
+ "reused_neck_renders": [
+  {
+   "scene_index": 0,
+   "scene": "A",
+   "scene_label": "Gravity Clean",
+   "clip": "BlackCat_neck_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_A_Gravity_Clean.wav",
+   "lufs_integrated_mid": -28.98,
+   "stereo_peak_dbfs": -18.11,
+   "clipped_samples_stereo": 0,
+   "centroid_hz": 470.8,
+   "bands": {
+    "lowmid_125_500_pct": 79.0,
+    "mid_500_2k_pct": 18.5,
+    "high_2k_8k_pct": 2.4,
+    "air_8k_20k_pct": 0.0
+   },
+   "wav_remeasured_lufs": -28.98,
+   "wav_remeasured_peak_dbfs": -18.11,
+   "wav_remeasured_centroid_hz": 470.9,
+   "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+  },
+  {
+   "scene_index": 1,
+   "scene": "B",
+   "scene_label": "Slow Dancing",
+   "clip": "BlackCat_neck_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_B_Slow_Dancing.wav",
+   "lufs_integrated_mid": -29.18,
+   "stereo_peak_dbfs": -17.72,
+   "clipped_samples_stereo": 0,
+   "centroid_hz": 459.9,
+   "bands": {
+    "lowmid_125_500_pct": 68.9,
+    "mid_500_2k_pct": 30.4,
+    "high_2k_8k_pct": 0.7,
+    "air_8k_20k_pct": 0.0
+   },
+   "wav_remeasured_lufs": -29.19,
+   "wav_remeasured_peak_dbfs": -17.72,
+   "wav_remeasured_centroid_hz": 460.0,
+   "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+  },
+  {
+   "scene_index": 2,
+   "scene": "C",
+   "scene_label": "Tremolo Clean",
+   "clip": "BlackCat_neck_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_C_Tremolo_Clean.wav",
+   "lufs_integrated_mid": -28.09,
+   "stereo_peak_dbfs": -16.26,
+   "clipped_samples_stereo": 0,
+   "centroid_hz": 379.7,
+   "bands": {
+    "lowmid_125_500_pct": 91.6,
+    "mid_500_2k_pct": 7.5,
+    "high_2k_8k_pct": 0.9,
+    "air_8k_20k_pct": 0.0
+   },
+   "wav_remeasured_lufs": -28.1,
+   "wav_remeasured_peak_dbfs": -16.26,
+   "wav_remeasured_centroid_hz": 379.7,
+   "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+  },
+  {
+   "scene_index": 3,
+   "scene": "D",
+   "scene_label": "Edge Breakup",
+   "clip": "BlackCat_neck_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_D_Edge_Breakup.wav",
+   "lufs_integrated_mid": -26.43,
+   "stereo_peak_dbfs": -19.32,
+   "clipped_samples_stereo": 0,
+   "centroid_hz": 479.2,
+   "bands": {
+    "lowmid_125_500_pct": 80.5,
+    "mid_500_2k_pct": 16.6,
+    "high_2k_8k_pct": 2.9,
+    "air_8k_20k_pct": 0.0
+   },
+   "wav_remeasured_lufs": -26.43,
+   "wav_remeasured_peak_dbfs": -19.32,
+   "wav_remeasured_centroid_hz": 479.2,
+   "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+  },
+  {
+   "scene_index": 4,
+   "scene": "E",
+   "scene_label": "Gravity Lead",
+   "clip": "BlackCat_neck_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_E_Gravity_Lead.wav",
+   "lufs_integrated_mid": -26.28,
+   "stereo_peak_dbfs": -18.77,
+   "clipped_samples_stereo": 0,
+   "centroid_hz": 503.2,
+   "bands": {
+    "lowmid_125_500_pct": 69.6,
+    "mid_500_2k_pct": 28.3,
+    "high_2k_8k_pct": 2.0,
+    "air_8k_20k_pct": 0.0
+   },
+   "wav_remeasured_lufs": -26.29,
+   "wav_remeasured_peak_dbfs": -18.78,
+   "wav_remeasured_centroid_hz": 503.2,
+   "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+  },
+  {
+   "scene_index": 5,
+   "scene": "F",
+   "scene_label": "Gravity OD",
+   "clip": "BlackCat_neck_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_F_Gravity_OD.wav",
+   "lufs_integrated_mid": -25.55,
+   "stereo_peak_dbfs": -20.31,
+   "clipped_samples_stereo": 0,
+   "centroid_hz": 506.7,
+   "bands": {
+    "lowmid_125_500_pct": 64.0,
+    "mid_500_2k_pct": 34.2,
+    "high_2k_8k_pct": 1.7,
+    "air_8k_20k_pct": 0.0
+   },
+   "wav_remeasured_lufs": -25.55,
+   "wav_remeasured_peak_dbfs": -20.31,
+   "wav_remeasured_centroid_hz": 506.7,
+   "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+  },
+  {
+   "scene_index": 6,
+   "scene": "G",
+   "scene_label": "Belief Lead",
+   "clip": "BlackCat_neck_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_G_Belief_Lead.wav",
+   "lufs_integrated_mid": -25.22,
+   "stereo_peak_dbfs": -20.19,
+   "clipped_samples_stereo": 0,
+   "centroid_hz": 487.3,
+   "bands": {
+    "lowmid_125_500_pct": 68.6,
+    "mid_500_2k_pct": 29.8,
+    "high_2k_8k_pct": 1.5,
+    "air_8k_20k_pct": 0.0
+   },
+   "wav_remeasured_lufs": -25.23,
+   "wav_remeasured_peak_dbfs": -20.19,
+   "wav_remeasured_centroid_hz": 487.3,
+   "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+  },
+  {
+   "scene_index": 7,
+   "scene": "H",
+   "scene_label": "Ambient Clean",
+   "clip": "BlackCat_neck_dyn_medium.wav",
+   "clip_seconds": 5.0,
+   "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_H_Ambient_Clean.wav",
+   "lufs_integrated_mid": -27.89,
+   "stereo_peak_dbfs": -17.12,
+   "clipped_samples_stereo": 0,
+   "centroid_hz": 458.3,
+   "bands": {
+    "lowmid_125_500_pct": 86.5,
+    "mid_500_2k_pct": 10.7,
+    "high_2k_8k_pct": 2.7,
+    "air_8k_20k_pct": 0.0
+   },
+   "wav_remeasured_lufs": -27.89,
+   "wav_remeasured_peak_dbfs": -17.12,
+   "wav_remeasured_centroid_hz": 458.3,
+   "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+  }
+ ],
+ "restore": {
+  "attempted": true,
+  "ok": true,
+  "method": "recall_verified slot 65 + set_scene(0)",
+  "compared": {},
+  "recalled_equals_saved": true,
+  "saved_sha256_before": "9f224074dc2ef943ef16a18c51e5069ff483dfccb6047d34a2981b9645afe233",
+  "recalled_sha256_after": "9f224074dc2ef943ef16a18c51e5069ff483dfccb6047d34a2981b9645afe233",
+  "pointer_after": {
+   "folder_key": "/media/p4/Presets/My Presets",
+   "position": 65,
+   "is_factory": false,
+   "is_downloads": false,
+   "downloads_key": "",
+   "is_plugin": false,
+   "plugin_key": ""
+  },
+  "pointer_ok": true,
+  "scene_after": 0,
+  "scene_ok": true,
+  "status_after": {
+   "preset": "John Mayer Universal",
+   "position": {
+    "folder_key": "/media/p4/Presets/My Presets",
+    "position": 65,
+    "is_factory": false,
+    "is_downloads": false,
+    "downloads_key": "",
+    "is_plugin": false,
+    "plugin_key": ""
+   },
+   "scene": 0,
+   "coros": "4.2.0",
+   "protocol": "4.2"
+  },
+  "lane_output_after": {
+   "row": 2,
+   "param": "VOLUME",
+   "scene_mode": true,
+   "expected_db": [
+    -11.02,
+    -15.62,
+    -9.01,
+    -15.43,
+    -11.75,
+    -14.36,
+    -11.82,
+    -9.8
+   ],
+   "readback_raw": [
+    0.557308,
+    0.468846,
+    0.595962,
+    0.4725,
+    0.543269,
+    0.493077,
+    0.541923,
+    0.580769
+   ],
+   "readback_db": [
+    -11.02,
+    -15.62,
+    -9.01,
+    -15.43,
+    -11.75,
+    -14.36,
+    -11.82,
+    -9.8
+   ],
+   "ok": true
+  },
+  "directory_after": {
+   "64": {
+    "index": 64,
+    "name": "RHCP John Universal",
+    "key": "/media/p4/Presets/My Presets/RHCP John Universal.pb",
+    "date_ms": 1797772970000,
+    "is_readonly": false
+   },
+   "65": {
+    "index": 65,
+    "name": "John Mayer Universal",
+    "key": "/media/p4/Presets/My Presets/John Mayer Universal.pb",
+    "date_ms": 1797779581000,
+    "is_readonly": false
+   }
+  },
+  "slot_directory_check_available": true,
+  "slot65_unchanged": true,
+  "slot64_unchanged": true
+ },
+ "web_backend_after": {
+  "reachable": true,
+  "state": "disconnected",
+  "mode": null,
+  "error": null,
+  "dirty": false,
+  "snapshot_path": null,
+  "device": null,
+  "connected_at": null,
+  "demo": false
+ },
+ "scene_matrix": {
+  "A": {
+   "label": "Gravity Clean",
+   "mean_target_lufs": -26.5,
+   "clips": {
+    "neck_dyn_medium": {
+     "lufs": -28.98,
+     "peak_dbfs": -18.11,
+     "clipped_samples": 0,
+     "centroid_hz": 470.8,
+     "bands": {
+      "lowmid_125_500_pct": 79.0,
+      "mid_500_2k_pct": 18.5,
+      "high_2k_8k_pct": 2.4,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_A_Gravity_Clean.wav",
+     "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+    },
+    "bridge_dyn_medium": {
+     "lufs": -24.62,
+     "peak_dbfs": -15.81,
+     "clipped_samples": 0,
+     "centroid_hz": 692.0,
+     "bands": {
+      "lowmid_125_500_pct": 44.7,
+      "mid_500_2k_pct": 50.7,
+      "high_2k_8k_pct": 4.5,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_A_Gravity_Clean.wav",
+     "source": "new rev3-full-matrix render"
+    },
+    "neck_lead_bend_vibrato": {
+     "lufs": -26.19,
+     "peak_dbfs": -16.4,
+     "clipped_samples": 0,
+     "centroid_hz": 776.2,
+     "bands": {
+      "lowmid_125_500_pct": 54.0,
+      "mid_500_2k_pct": 33.3,
+      "high_2k_8k_pct": 12.0,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_A_Gravity_Clean.wav",
+     "source": "new rev3-full-matrix render"
+    }
+   },
+   "n_clips": 3,
+   "mean_lufs": -26.6,
+   "delta_mean_vs_target": -0.1,
+   "max_peak_dbfs": -15.81,
+   "clipped_samples": 0,
+   "mean_centroid_hz": 646.3,
+   "mean_bands": {
+    "lowmid_125_500_pct": 59.2,
+    "mid_500_2k_pct": 34.2,
+    "high_2k_8k_pct": 6.3,
+    "air_8k_20k_pct": 0.0
+   }
+  },
+  "B": {
+   "label": "Slow Dancing",
+   "mean_target_lufs": -26.5,
+   "clips": {
+    "neck_dyn_medium": {
+     "lufs": -29.18,
+     "peak_dbfs": -17.72,
+     "clipped_samples": 0,
+     "centroid_hz": 459.9,
+     "bands": {
+      "lowmid_125_500_pct": 68.9,
+      "mid_500_2k_pct": 30.4,
+      "high_2k_8k_pct": 0.7,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_B_Slow_Dancing.wav",
+     "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+    },
+    "bridge_dyn_medium": {
+     "lufs": -23.85,
+     "peak_dbfs": -14.97,
+     "clipped_samples": 0,
+     "centroid_hz": 620.8,
+     "bands": {
+      "lowmid_125_500_pct": 34.3,
+      "mid_500_2k_pct": 65.1,
+      "high_2k_8k_pct": 0.6,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_B_Slow_Dancing.wav",
+     "source": "new rev3-full-matrix render"
+    },
+    "neck_lead_bend_vibrato": {
+     "lufs": -26.52,
+     "peak_dbfs": -14.95,
+     "clipped_samples": 0,
+     "centroid_hz": 651.9,
+     "bands": {
+      "lowmid_125_500_pct": 45.0,
+      "mid_500_2k_pct": 51.2,
+      "high_2k_8k_pct": 3.7,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_B_Slow_Dancing.wav",
+     "source": "new rev3-full-matrix render"
+    }
+   },
+   "n_clips": 3,
+   "mean_lufs": -26.52,
+   "delta_mean_vs_target": -0.02,
+   "max_peak_dbfs": -14.95,
+   "clipped_samples": 0,
+   "mean_centroid_hz": 577.5,
+   "mean_bands": {
+    "lowmid_125_500_pct": 49.4,
+    "mid_500_2k_pct": 48.9,
+    "high_2k_8k_pct": 1.7,
+    "air_8k_20k_pct": 0.0
+   }
+  },
+  "C": {
+   "label": "Tremolo Clean",
+   "mean_target_lufs": -26.5,
+   "clips": {
+    "neck_dyn_medium": {
+     "lufs": -28.09,
+     "peak_dbfs": -16.26,
+     "clipped_samples": 0,
+     "centroid_hz": 379.7,
+     "bands": {
+      "lowmid_125_500_pct": 91.6,
+      "mid_500_2k_pct": 7.5,
+      "high_2k_8k_pct": 0.9,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_C_Tremolo_Clean.wav",
+     "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+    },
+    "bridge_dyn_medium": {
+     "lufs": -25.11,
+     "peak_dbfs": -17.0,
+     "clipped_samples": 0,
+     "centroid_hz": 476.3,
+     "bands": {
+      "lowmid_125_500_pct": 73.4,
+      "mid_500_2k_pct": 25.1,
+      "high_2k_8k_pct": 1.3,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_C_Tremolo_Clean.wav",
+     "source": "new rev3-full-matrix render"
+    },
+    "neck_lead_bend_vibrato": {
+     "lufs": -26.53,
+     "peak_dbfs": -16.73,
+     "clipped_samples": 0,
+     "centroid_hz": 507.6,
+     "bands": {
+      "lowmid_125_500_pct": 77.1,
+      "mid_500_2k_pct": 17.5,
+      "high_2k_8k_pct": 4.8,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_C_Tremolo_Clean.wav",
+     "source": "new rev3-full-matrix render"
+    }
+   },
+   "n_clips": 3,
+   "mean_lufs": -26.58,
+   "delta_mean_vs_target": -0.08,
+   "max_peak_dbfs": -16.26,
+   "clipped_samples": 0,
+   "mean_centroid_hz": 454.5,
+   "mean_bands": {
+    "lowmid_125_500_pct": 80.7,
+    "mid_500_2k_pct": 16.7,
+    "high_2k_8k_pct": 2.3,
+    "air_8k_20k_pct": 0.0
+   }
+  },
+  "D": {
+   "label": "Edge Breakup",
+   "mean_target_lufs": -26.0,
+   "clips": {
+    "neck_dyn_medium": {
+     "lufs": -26.43,
+     "peak_dbfs": -19.32,
+     "clipped_samples": 0,
+     "centroid_hz": 479.2,
+     "bands": {
+      "lowmid_125_500_pct": 80.5,
+      "mid_500_2k_pct": 16.6,
+      "high_2k_8k_pct": 2.9,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_D_Edge_Breakup.wav",
+     "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+    },
+    "bridge_dyn_medium": {
+     "lufs": -24.9,
+     "peak_dbfs": -17.31,
+     "clipped_samples": 0,
+     "centroid_hz": 687.5,
+     "bands": {
+      "lowmid_125_500_pct": 50.9,
+      "mid_500_2k_pct": 44.4,
+      "high_2k_8k_pct": 4.7,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_D_Edge_Breakup.wav",
+     "source": "new rev3-full-matrix render"
+    },
+    "neck_lead_bend_vibrato": {
+     "lufs": -25.1,
+     "peak_dbfs": -17.61,
+     "clipped_samples": 0,
+     "centroid_hz": 849.7,
+     "bands": {
+      "lowmid_125_500_pct": 51.9,
+      "mid_500_2k_pct": 33.7,
+      "high_2k_8k_pct": 14.1,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_D_Edge_Breakup.wav",
+     "source": "new rev3-full-matrix render"
+    }
+   },
+   "n_clips": 3,
+   "mean_lufs": -25.48,
+   "delta_mean_vs_target": 0.52,
+   "max_peak_dbfs": -17.31,
+   "clipped_samples": 0,
+   "mean_centroid_hz": 672.1,
+   "mean_bands": {
+    "lowmid_125_500_pct": 61.1,
+    "mid_500_2k_pct": 31.6,
+    "high_2k_8k_pct": 7.2,
+    "air_8k_20k_pct": 0.0
+   }
+  },
+  "E": {
+   "label": "Gravity Lead",
+   "mean_target_lufs": -25.3,
+   "clips": {
+    "neck_dyn_medium": {
+     "lufs": -26.28,
+     "peak_dbfs": -18.77,
+     "clipped_samples": 0,
+     "centroid_hz": 503.2,
+     "bands": {
+      "lowmid_125_500_pct": 69.6,
+      "mid_500_2k_pct": 28.3,
+      "high_2k_8k_pct": 2.0,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_E_Gravity_Lead.wav",
+     "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+    },
+    "bridge_dyn_medium": {
+     "lufs": -24.41,
+     "peak_dbfs": -18.36,
+     "clipped_samples": 0,
+     "centroid_hz": 719.8,
+     "bands": {
+      "lowmid_125_500_pct": 33.7,
+      "mid_500_2k_pct": 62.4,
+      "high_2k_8k_pct": 3.7,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_E_Gravity_Lead.wav",
+     "source": "new rev3-full-matrix render"
+    },
+    "neck_lead_bend_vibrato": {
+     "lufs": -25.32,
+     "peak_dbfs": -17.94,
+     "clipped_samples": 0,
+     "centroid_hz": 750.5,
+     "bands": {
+      "lowmid_125_500_pct": 45.6,
+      "mid_500_2k_pct": 44.5,
+      "high_2k_8k_pct": 8.3,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_E_Gravity_Lead.wav",
+     "source": "new rev3-full-matrix render"
+    }
+   },
+   "n_clips": 3,
+   "mean_lufs": -25.34,
+   "delta_mean_vs_target": -0.04,
+   "max_peak_dbfs": -17.94,
+   "clipped_samples": 0,
+   "mean_centroid_hz": 657.8,
+   "mean_bands": {
+    "lowmid_125_500_pct": 49.6,
+    "mid_500_2k_pct": 45.1,
+    "high_2k_8k_pct": 4.7,
+    "air_8k_20k_pct": 0.0
+   }
+  },
+  "F": {
+   "label": "Gravity OD",
+   "mean_target_lufs": -25.3,
+   "clips": {
+    "neck_dyn_medium": {
+     "lufs": -25.55,
+     "peak_dbfs": -20.31,
+     "clipped_samples": 0,
+     "centroid_hz": 506.7,
+     "bands": {
+      "lowmid_125_500_pct": 64.0,
+      "mid_500_2k_pct": 34.2,
+      "high_2k_8k_pct": 1.7,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_F_Gravity_OD.wav",
+     "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+    },
+    "bridge_dyn_medium": {
+     "lufs": -25.08,
+     "peak_dbfs": -19.51,
+     "clipped_samples": 0,
+     "centroid_hz": 741.4,
+     "bands": {
+      "lowmid_125_500_pct": 29.8,
+      "mid_500_2k_pct": 66.0,
+      "high_2k_8k_pct": 4.0,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_F_Gravity_OD.wav",
+     "source": "new rev3-full-matrix render"
+    },
+    "neck_lead_bend_vibrato": {
+     "lufs": -25.36,
+     "peak_dbfs": -18.83,
+     "clipped_samples": 0,
+     "centroid_hz": 695.1,
+     "bands": {
+      "lowmid_125_500_pct": 41.5,
+      "mid_500_2k_pct": 51.6,
+      "high_2k_8k_pct": 5.0,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_F_Gravity_OD.wav",
+     "source": "new rev3-full-matrix render"
+    }
+   },
+   "n_clips": 3,
+   "mean_lufs": -25.33,
+   "delta_mean_vs_target": -0.03,
+   "max_peak_dbfs": -18.83,
+   "clipped_samples": 0,
+   "mean_centroid_hz": 647.7,
+   "mean_bands": {
+    "lowmid_125_500_pct": 45.1,
+    "mid_500_2k_pct": 50.6,
+    "high_2k_8k_pct": 3.6,
+    "air_8k_20k_pct": 0.0
+   }
+  },
+  "G": {
+   "label": "Belief Lead",
+   "mean_target_lufs": -25.3,
+   "clips": {
+    "neck_dyn_medium": {
+     "lufs": -25.22,
+     "peak_dbfs": -20.19,
+     "clipped_samples": 0,
+     "centroid_hz": 487.3,
+     "bands": {
+      "lowmid_125_500_pct": 68.6,
+      "mid_500_2k_pct": 29.8,
+      "high_2k_8k_pct": 1.5,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_G_Belief_Lead.wav",
+     "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+    },
+    "bridge_dyn_medium": {
+     "lufs": -25.14,
+     "peak_dbfs": -20.23,
+     "clipped_samples": 0,
+     "centroid_hz": 674.7,
+     "bands": {
+      "lowmid_125_500_pct": 38.7,
+      "mid_500_2k_pct": 57.8,
+      "high_2k_8k_pct": 3.5,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_G_Belief_Lead.wav",
+     "source": "new rev3-full-matrix render"
+    },
+    "neck_lead_bend_vibrato": {
+     "lufs": -25.43,
+     "peak_dbfs": -19.82,
+     "clipped_samples": 0,
+     "centroid_hz": 640.4,
+     "bands": {
+      "lowmid_125_500_pct": 50.9,
+      "mid_500_2k_pct": 44.6,
+      "high_2k_8k_pct": 4.1,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_G_Belief_Lead.wav",
+     "source": "new rev3-full-matrix render"
+    }
+   },
+   "n_clips": 3,
+   "mean_lufs": -25.26,
+   "delta_mean_vs_target": 0.04,
+   "max_peak_dbfs": -19.82,
+   "clipped_samples": 0,
+   "mean_centroid_hz": 600.8,
+   "mean_bands": {
+    "lowmid_125_500_pct": 52.7,
+    "mid_500_2k_pct": 44.1,
+    "high_2k_8k_pct": 3.0,
+    "air_8k_20k_pct": 0.0
+   }
+  },
+  "H": {
+   "label": "Ambient Clean",
+   "mean_target_lufs": -26.5,
+   "clips": {
+    "neck_dyn_medium": {
+     "lufs": -27.89,
+     "peak_dbfs": -17.12,
+     "clipped_samples": 0,
+     "centroid_hz": 458.3,
+     "bands": {
+      "lowmid_125_500_pct": 86.5,
+      "mid_500_2k_pct": 10.7,
+      "high_2k_8k_pct": 2.7,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "data/renders-mayer/rev3-final/wav/rev3_BlackCat_neck_dyn_medium_H_Ambient_Clean.wav",
+     "source": "reused rev3-final summary; bands and centroid check re-measured from archived WAV"
+    },
+    "bridge_dyn_medium": {
+     "lufs": -25.09,
+     "peak_dbfs": -14.22,
+     "clipped_samples": 0,
+     "centroid_hz": 543.4,
+     "bands": {
+      "lowmid_125_500_pct": 68.5,
+      "mid_500_2k_pct": 29.5,
+      "high_2k_8k_pct": 2.0,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_bridge_dyn_medium_H_Ambient_Clean.wav",
+     "source": "new rev3-full-matrix render"
+    },
+    "neck_lead_bend_vibrato": {
+     "lufs": -26.25,
+     "peak_dbfs": -14.06,
+     "clipped_samples": 0,
+     "centroid_hz": 825.0,
+     "bands": {
+      "lowmid_125_500_pct": 56.6,
+      "mid_500_2k_pct": 29.5,
+      "high_2k_8k_pct": 13.8,
+      "air_8k_20k_pct": 0.0
+     },
+     "wav": "wav/rev3full_BlackCat_neck_lead_bend_vibrato_H_Ambient_Clean.wav",
+     "source": "new rev3-full-matrix render"
+    }
+   },
+   "n_clips": 3,
+   "mean_lufs": -26.41,
+   "delta_mean_vs_target": 0.09,
+   "max_peak_dbfs": -14.06,
+   "clipped_samples": 0,
+   "mean_centroid_hz": 608.9,
+   "mean_bands": {
+    "lowmid_125_500_pct": 70.5,
+    "mid_500_2k_pct": 23.2,
+    "high_2k_8k_pct": 6.2,
+    "air_8k_20k_pct": 0.0
+   }
+  }
+ },
+ "summary": {
+  "complete_3clip_matrix": true,
+  "all_scenes_mean_of_3clip_means_lufs": -25.94,
+  "scene_spread_lu": 1.34,
+  "max_scene_mean_delta_vs_target": 0.52,
+  "max_peak_dbfs": -14.06,
+  "total_clipped_samples": 0,
+  "lane_output_ok": true,
+  "lane_output_after_restore_ok": true,
+  "restore_ok": true,
+  "web_backend_disconnected_after": true
+ },
+ "ok": true,
+ "finished_at": "2026-12-20T15:44:25+00:00"
+}

@@ -309,7 +309,7 @@ class ExtendedTests(unittest.TestCase):
         transport = Mock()
         transport.next_request_id.return_value = 77
         qc = ExtendedQuadCortex(transport)
-        for action, value in {"shutdown": 0, "reboot": 1, "standby": 2}.items():
+        for action, value in {"shutdown": 0, "reboot": 1, "standby": 2, "wake_up": 3}.items():
             transport.send.reset_mock()
             result = qc.power(action)
             self.assertEqual(result["action"], action)
@@ -322,7 +322,7 @@ class ExtendedTests(unittest.TestCase):
             self.assertEqual(message.request_id, 77)
             self.assertEqual(int(message.power_option), value)
         transport.send.reset_mock()
-        for bad in ["wake_up", "SHUTDOWN", "", None, 0, ["shutdown"]]:
+        for bad in ["WAKE_UP", "sleep", "", None, 0, ["shutdown"]]:
             with self.subTest(action=bad), self.assertRaises(ValueError):
                 qc.power(bad)
         transport.send.assert_not_called()
